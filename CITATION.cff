@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use or cite this strategy, please cite it as below."
+title: "National Digital Transformation Strategy — Madagascar (open source edition)"
+authors:
+  - family-names: "Ramarolahy"
+    given-names: "Liva"
+    email: "liva.ramarolahy@gmail.com"
+  - name: "The NDTS Madagascar contributors"
+type: report
+license: CC-BY-4.0
+version: "0.1.0"
+date-released: 2026-12-03
+keywords:
+  - Madagascar
+  - digital transformation
+  - public policy
+  - digital public infrastructure

@@ -1,0 +1,260 @@
+# asciidoctor-pdf theme for the NDTS.
+# Reference: https://docs.asciidoctor.org/pdf-converter/latest/theme/
+# Palette and type are documented in assets/themes/README.md.
+extends: default
+
+# ---------------------------------------------------------------- palette
+# Colours drawn from Madagascar's landscapes. Use the tokens below ($palette-…),
+# never raw hex values, elsewhere in this file.
+palette:
+  terracotta-600: '#C2410C'     # Highlands
+  terracotta-700: '#B84724'
+  canopy-green-600: '#059669'   # Eastern forest
+  canopy-green-700: '#15803D'
+  dune-beige-50: '#F8F3EC'      # Western desert
+  dune-beige-200: '#E5D5BE'
+  dune-beige-400: '#D4A373'
+  lagoon-azure-50: '#E0F2FE'    # Ocean
+  lagoon-azure-600: '#0284C7'
+  lagoon-azure-800: '#0F4C81'
+  deep-slate-900: '#0F172A'
+  white: '#FFFFFF'
+
+# ---------------------------------------------------------------- fonts
+font:
+  catalog:
+    merge: true
+    Barlow Semi Condensed:
+      normal: BarlowSemiCondensed-Regular.ttf
+      italic: BarlowSemiCondensed-Italic.ttf
+      bold: BarlowSemiCondensed-SemiBold.ttf
+      bold_italic: BarlowSemiCondensed-SemiBoldItalic.ttf
+    Barlow Semi Condensed Medium:
+      normal: BarlowSemiCondensed-Medium.ttf
+      italic: BarlowSemiCondensed-MediumItalic.ttf
+      bold: BarlowSemiCondensed-Bold.ttf
+      bold_italic: BarlowSemiCondensed-BoldItalic.ttf
+    Bricolage Grotesque:
+      normal: BricolageGrotesque-Regular.ttf
+      italic: BricolageGrotesque-Regular.ttf
+      bold: BricolageGrotesque-Bold.ttf
+      bold_italic: BricolageGrotesque-Bold.ttf
+    Bricolage Grotesque ExtraBold:
+      normal: BricolageGrotesque-ExtraBold.ttf
+      italic: BricolageGrotesque-ExtraBold.ttf
+      bold: BricolageGrotesque-ExtraBold.ttf
+      bold_italic: BricolageGrotesque-ExtraBold.ttf
+    # Fallback for glyphs Barlow/Bricolage lack (arrows, rare symbols)
+    Noto Sans:
+      normal: NotoSans-Regular.ttf
+      italic: NotoSans-Italic.ttf
+      bold: NotoSans-Bold.ttf
+      bold_italic: NotoSans-BoldItalic.ttf
+    Noto Sans Math:
+      normal: NotoSansMath-Regular.ttf
+      italic: NotoSansMath-Regular.ttf
+      bold: NotoSansMath-Regular.ttf
+      bold_italic: NotoSansMath-Regular.ttf
+  fallbacks: [Noto Sans, Noto Sans Math]
+
+# ---------------------------------------------------------------- page & base
+page:
+  size: A4
+  margin: [2.2cm, 2.1cm, 2.4cm, 2.1cm]
+base:
+  font-family: Barlow Semi Condensed
+  font-size: 11
+  line-height: 1.4
+  font-color: $palette-deep-slate-900
+  text-align: left
+prose:
+  margin-bottom: 9
+
+# ---------------------------------------------------------------- headings
+heading:
+  font-family: Bricolage Grotesque
+  font-style: bold
+  font-color: $palette-lagoon-azure-800
+  line-height: 1.15
+  margin-top: 14
+  margin-bottom: 8
+  h2:
+    font-family: Bricolage Grotesque ExtraBold
+    font-size: 26
+    font-color: $palette-lagoon-azure-800
+  h3:
+    font-size: 17
+    font-color: $palette-terracotta-700
+  h4:
+    font-size: 13.5
+    font-color: $palette-canopy-green-700
+  h5:
+    font-size: 11.5
+    font-color: $palette-deep-slate-900
+chapter:
+  break-before: always
+
+# ---------------------------------------------------------------- title page
+title-page:
+  align: left
+  background-color: $palette-dune-beige-50
+  title:
+    top: 30%
+    font-family: Bricolage Grotesque ExtraBold
+    font-size: 38
+    font-color: $palette-lagoon-azure-800
+    line-height: 1.05
+  subtitle:
+    font-family: Bricolage Grotesque
+    font-style: bold
+    font-size: 19
+    font-color: $palette-terracotta-600
+    margin-top: 10
+  authors:
+    margin-top: 26
+    font-family: Barlow Semi Condensed Medium
+    font-size: 12
+    font-color: $palette-deep-slate-900
+  revision:
+    font-color: $palette-lagoon-azure-600
+    font-size: 11
+
+# ---------------------------------------------------------------- inline
+link:
+  font-color: $palette-lagoon-azure-600
+codespan:
+  font-color: $palette-terracotta-700
+  background-color: $palette-dune-beige-50
+mark:
+  background-color: $palette-dune-beige-200
+
+# ---------------------------------------------------------------- blocks
+code:
+  background-color: $palette-dune-beige-50
+  border-color: $palette-dune-beige-200
+  font-color: $palette-deep-slate-900
+quote:
+  font-color: $palette-lagoon-azure-800
+  border-color: $palette-terracotta-600
+  border-left-width: 3
+  cite:
+    font-color: $palette-terracotta-700
+sidebar:
+  background-color: $palette-dune-beige-50
+  border-color: $palette-dune-beige-400
+  title:
+    font-color: $palette-terracotta-700
+example:
+  background-color: $palette-white
+  border-color: $palette-dune-beige-200
+admonition:
+  column-rule-color: $palette-dune-beige-400
+  label:
+    font-family: Bricolage Grotesque
+    font-style: bold
+  icon:
+    note:
+      stroke-color: $palette-lagoon-azure-600
+    tip:
+      stroke-color: $palette-canopy-green-600
+    important:
+      stroke-color: $palette-terracotta-600
+    warning:
+      stroke-color: $palette-terracotta-700
+    caution:
+      stroke-color: $palette-terracotta-700
+caption:
+  font-family: Barlow Semi Condensed Medium
+  font-style: italic
+  font-color: $palette-lagoon-azure-800
+
+# ---------------------------------------------------------------- tables
+table:
+  border-color: $palette-dune-beige-400
+  grid-color: $palette-dune-beige-200
+  border-width: 0.6
+  cell-padding: [4, 6, 4, 6]
+  head:
+    background-color: $palette-lagoon-azure-800
+    font-color: $palette-white
+    font-family: Barlow Semi Condensed
+    font-style: bold
+  body:
+    stripe-background-color: $palette-dune-beige-50
+
+# ---------------------------------------------------------------- lists, toc
+list:
+  item-spacing: 4
+ulist:
+  marker:
+    font-color: $palette-terracotta-600
+olist:
+  marker:
+    font-color: $palette-terracotta-700
+toc:
+  font-color: $palette-deep-slate-900
+  dot-leader:
+    font-color: $palette-dune-beige-400
+  h2:
+    font-style: bold
+    font-color: $palette-lagoon-azure-800
+  title:
+    font-color: $palette-lagoon-azure-800
+
+# ---------------------------------------------------------------- status badges
+# Used by the compiler: [.status-known]# … #, [.status-assumed]#Assumed#, etc.
+role:
+  status-known:
+    font-family: Barlow Semi Condensed Medium
+    border-offset: 1.5
+    border-radius: 2
+    font-style: bold
+    font-size: 0.82em
+    font-color: $palette-white
+    background-color: $palette-canopy-green-600
+  status-assumed:
+    font-family: Barlow Semi Condensed Medium
+    border-offset: 1.5
+    border-radius: 2
+    font-style: bold
+    font-size: 0.82em
+    font-color: $palette-terracotta-700
+    background-color: $palette-dune-beige-200
+  status-decided:
+    font-family: Barlow Semi Condensed Medium
+    border-offset: 1.5
+    border-radius: 2
+    font-style: bold
+    font-size: 0.82em
+    font-color: $palette-lagoon-azure-800
+    background-color: $palette-lagoon-azure-50
+  status-unknown:
+    font-family: Barlow Semi Condensed Medium
+    border-offset: 1.5
+    border-radius: 2
+    font-style: bold
+    font-size: 0.82em
+    font-color: $palette-white
+    background-color: $palette-terracotta-600
+
+# ---------------------------------------------------------------- running content
+header:
+  height: 1.3cm
+  border-width: 0
+footer:
+  height: 1.5cm
+  font-family: Barlow Semi Condensed Medium
+  font-size: 9
+  font-color: $palette-lagoon-azure-800
+  border-color: $palette-dune-beige-400
+  border-width: 0.5
+  recto:
+    left:
+      content: '{document-title}'
+    right:
+      content: '*{page-number}*'
+  verso:
+    left:
+      content: '*{page-number}*'
+    right:
+      content: '{revnumber}'

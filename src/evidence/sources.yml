@@ -1,0 +1,240 @@
+# Bibliography: every source a claim in src/ may cite.
+# Fields: title, author, year, url, accessed (YYYY-MM-DD, when a person last opened it),
+#         type (dataset|report|law|decree|article|statistics|other), licence, verified, note.
+# v0.1: every entry was carried over from the 2026 draft (v3) and is unverified.
+# A person must open each source, confirm the figure, then set verified: true and accessed.
+
+un-wpp-2024:
+  title: World Population Prospects 2024
+  author: United Nations, Department of Economic and Social Affairs, Population Division
+  year: 2024
+  url: https://population.un.org/wpp/
+  accessed: ''
+  type: dataset
+  verified: false
+  note: Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.
+gsma-intelligence-2025:
+  title: 'GSMA Intelligence: Madagascar market data (connections, network coverage)'
+  author: GSMA Intelligence
+  year: 2025
+  url: https://www.gsmaintelligence.com/
+  accessed: ''
+  type: dataset
+  verified: false
+  note: Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.
+gsma-2024:
+  title: GSMA consumer and mobile connectivity data for Madagascar (smartphone ownership)
+  author: GSMA
+  year: 2024
+  url: https://www.gsma.com/
+  accessed: ''
+  type: report
+  verified: false
+  note: Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.
+gsma-tax:
+  title: GSMA analysis of taxation of mobile services in Madagascar
+  author: GSMA
+  year: ''
+  url: ''
+  accessed: ''
+  type: report
+  verified: false
+  note: Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.
+madagascar-tax-code:
+  title: 'Code général des impôts (Madagascar): VAT and excise on mobile services'
+  author: Republic of Madagascar, Ministry of Economy and Finance
+  year: ''
+  url: ''
+  accessed: ''
+  type: law
+  verified: false
+  note: Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.
+datareportal-2025-madagascar:
+  title: 'Digital 2025: Madagascar'
+  author: DataReportal / Kepios
+  year: 2025
+  url: https://datareportal.com/reports/digital-2025-madagascar
+  accessed: ''
+  type: report
+  verified: false
+  note: Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.
+itu-ict-prices-2023:
+  title: 'ICT price baskets: mobile data cost as a share of GNI per capita'
+  author: International Telecommunication Union
+  year: 2023
+  url: https://www.itu.int/en/ITU-D/Statistics/
+  accessed: ''
+  type: dataset
+  verified: false
+  note: Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.
+wb-wdi-electricity:
+  title: 'World Development Indicators: Access to electricity (% of population), Madagascar'
+  author: World Bank
+  year: 2025
+  url: https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MG
+  accessed: ''
+  type: dataset
+  verified: false
+  note: v3 cites 'IMF / World Bank, 2025' for about 36%. Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.
+ifc-mobile-money-2025:
+  title: IFC and industry data on mobile money accounts in Madagascar
+  author: International Finance Corporation; industry sources
+  year: 2025
+  url: ''
+  accessed: ''
+  type: report
+  verified: false
+  note: Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.
+wb-prodigy:
+  title: Madagascar Digital Governance and Identification Management System Project (PRODIGY)
+  author: World Bank
+  year: 2026
+  url: https://projects.worldbank.org/
+  accessed: ''
+  type: report
+  verified: false
+  note: Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.
+isoc-pulse-2025:
+  title: 'Internet Resilience Index: Madagascar'
+  author: Internet Society Pulse
+  year: 2025
+  url: https://pulse.internetsociety.org/
+  accessed: ''
+  type: dataset
+  verified: false
+  note: Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.
+ncsi-2025:
+  title: National Cyber Security Index
+  author: e-Governance Academy Foundation
+  year: 2025
+  url: https://ncsi.ega.ee/
+  accessed: ''
+  type: dataset
+  verified: false
+  note: Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.
+itu-gci:
+  title: Global Cybersecurity Index
+  author: International Telecommunication Union
+  year: 2024
+  url: https://www.itu.int/en/ITU-D/Cybersecurity/Pages/global-cybersecurity-index.aspx
+  accessed: ''
+  type: report
+  verified: false
+  note: v3 reports a score of '3.4 out of 10'; the GCI does not normally use a 10-point scale. Check the figure and the scale. Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.
+un-egov-2024:
+  title: United Nations E-Government Survey 2024
+  author: United Nations, Department of Economic and Social Affairs
+  year: 2024
+  url: https://publicadministration.desa.un.org/
+  accessed: ''
+  type: report
+  verified: false
+  note: Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.
+undp-dra-2025:
+  title: 'Digital Readiness Assessment: Madagascar'
+  author: United Nations Development Programme
+  year: 2025
+  url: https://www.undp.org/digital
+  accessed: ''
+  type: report
+  verified: false
+  note: Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.
+instat-national-statistics:
+  title: National statistics on rural population, employment and poverty
+  author: INSTAT (Institut National de la Statistique de Madagascar)
+  year: ''
+  url: https://www.instat.mg/
+  accessed: ''
+  type: statistics
+  verified: false
+  note: v3 gives these figures without a precise source. Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.
+refoundation-roadmap-2026:
+  title: Refoundation roadmap (political transition)
+  author: Presidency of the Republic of Madagascar
+  year: 2026
+  url: ''
+  accessed: ''
+  type: other
+  verified: false
+  note: 'v3: published February 2026; facts on the transition to be confirmed by the Presidency. Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.'
+nds-2023-2028:
+  title: National Digital Strategy 2023–2028
+  author: Republic of Madagascar, ministry in charge of digital
+  year: 2023
+  url: ''
+  accessed: ''
+  type: report
+  verified: false
+  note: Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.
+law-2014-data-protection:
+  title: Law on the protection of personal data (2014)
+  author: Republic of Madagascar
+  year: 2014
+  url: ''
+  accessed: ''
+  type: law
+  verified: false
+  note: Law number and date of promulgation to be added. Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.
+laws-2014-cyber-etransactions:
+  title: Laws on cybersecurity/cybercrime and on electronic transactions (2014–2018 wave)
+  author: Republic of Madagascar
+  year: ''
+  url: ''
+  accessed: ''
+  type: law
+  verified: false
+  note: Law numbers to be added. Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.
+law-2026-birth-registration:
+  title: Law on mass birth registration (May 2026)
+  author: Republic of Madagascar
+  year: 2026
+  url: ''
+  accessed: ''
+  type: law
+  verified: false
+  note: Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.
+wb-jirama-2025:
+  title: World Bank financing for JIRAMA governance and financial sustainability (USD 100 million)
+  author: World Bank
+  year: 2025
+  url: https://projects.worldbank.org/
+  accessed: ''
+  type: report
+  verified: false
+  note: Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.
+ega-rahaka:
+  title: e-Governance Academy support to the Rahaka data-exchange system (audit and training)
+  author: e-Governance Academy (Estonia)
+  year: ''
+  url: https://ega.ee/
+  accessed: ''
+  type: report
+  verified: false
+  note: Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.
+energy-pilots-industry:
+  title: Industry reports on solar-plus-storage projects in Madagascar (Ivato industrial park; graphite mine)
+  author: Project developers and operators
+  year: ''
+  url: ''
+  accessed: ''
+  type: article
+  verified: false
+  note: Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.
+china-digital-cooperation-2025:
+  title: Official publications on China's digital-economy cooperation memorandums and Digital Silk Road e-commerce partnerships
+  author: Government of the People's Republic of China
+  year: 2025
+  url: ''
+  accessed: ''
+  type: other
+  verified: false
+  note: 'v3: 26 memorandums and 33 partnerships by August 2025; to be re-checked. Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.'
+brics-digital-economy-wg:
+  title: BRICS Digital Economy Working Group documents
+  author: BRICS
+  year: ''
+  url: ''
+  accessed: ''
+  type: other
+  verified: false
+  note: Carried over from the 2026 draft (v3). Edition, figure and URL not yet checked against the original.

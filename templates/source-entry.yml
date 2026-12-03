@@ -1,0 +1,9 @@
+# Copy into src/evidence/sources.yml
+short-key-year:
+  title: ""
+  author: ""
+  year: 2026
+  url: ""
+  accessed: YYYY-MM-DD
+  type: report            # dataset | report | law | decree | article | statistics | other
+  licence: ""

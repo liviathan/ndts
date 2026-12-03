@@ -1,0 +1,72 @@
+# The reader's document. The compiler writes one AsciiDoc file per chapter, in this order.
+# `sources` lists src/ paths (files or folders) that feed the chapter.
+# `purpose` tells the compiler what the chapter must achieve for the reader.
+title: "National Digital Transformation Strategy"
+subtitle: "A Platform State for Madagascar, 2027–2040"
+edition: "0.1 (draft for review)"
+maintainer: "Liva Ramarolahy <liva.ramarolahy@gmail.com>"
+chapters:
+  - id: 00-reading-guide
+    title: "How to read this strategy"
+    purpose: "Explain the four claim statuses, that v0.1 is AI-drafted and unverified, how the Canvas is organised, and how to review or contact the maintainer."
+    sources: [src/README.md, src/chain/01-diagnose.md, src/people/stakeholders-ownership/maintainer.md]
+  - id: 01-executive-summary
+    title: "Executive summary"
+    purpose: "The ambition, the problem, the three answers (doctrine, Authority, platform), the conditions, the phases, headline targets and the decisions asked of Government, in three pages or fewer."
+    sources: [src/decisions/0001-platform-state.md, src/decisions/0002-digital-transformation-authority.md, src/decisions/0003-national-digital-platform.md, src/direction/target-states/, src/means/pathways/government-decisions.md, src/people/assumptions-risks/authority-survives-transition.md]
+  - id: 02-the-challenge
+    title: "The nature of the challenge"
+    purpose: "The Frame: which parts are technical and which adaptive, how uncertain the situation is, the change load in 2027, the horizon and reversibility."
+    sources: [src/frame/]
+  - id: 03-where-we-stand
+    title: "Where Madagascar stands"
+    purpose: "The measured current state, the gap between coverage and use, and why three earlier waves stalled."
+    sources: [src/direction/current-state/]
+  - id: 04-the-platform-state
+    title: "The core choices: a Platform State"
+    purpose: "The doctrine, the Authority, the five building blocks, the sequence of conditions, the partnership order and its safeguards, and what Madagascar will not do."
+    sources: [src/decisions/]
+  - id: 05-where-we-are-going
+    title: "Where we are going and why it matters"
+    purpose: "Targets at three levels (full potential, committed, floor) and the value for each group, including where value can leak."
+    sources: [src/direction/target-states/, src/direction/value-beneficiaries/]
+  - id: 06-constraints-and-resources
+    title: "What limits us and what we can draw on"
+    purpose: "Constraints by firmness and role (including safeguards to keep), assets, partners, financing and capacity to absorb change."
+    sources: [src/means/constraints/, src/means/resources-capacity/]
+  - id: 07-what-we-will-do
+    title: "What we will do, and in what order"
+    purpose: "Operations grouped into pathways: first 100 days, Phase 1 milestones and gates, later phases, legal, energy and affordability pathways, the fallback and the protected core."
+    sources: [src/means/pathways/, src/means/operations/, src/portfolio/]
+  - id: 08-institutions-and-people
+    title: "Institutions, ownership and people"
+    purpose: "Who owns what, stakeholder positions, and what each group must do differently and how it is supported."
+    sources: [src/people/stakeholders-ownership/, src/people/people-transition/]
+  - id: 09-assumptions-and-risks
+    title: "What must be true"
+    purpose: "Assumptions and risks ranked by impact and evidence, with tests, early warnings and kill criteria; the two bets."
+    sources: [src/people/assumptions-risks/]
+  - id: 10-measuring-and-learning
+    title: "How we will know, and how the strategy adapts"
+    purpose: "Indicator categories, counter-metrics, triggers, reporting, evaluations and the Canvas Chain."
+    sources: [src/direction/metrics-triggers/, src/chain/]
+  - id: 11-making-it-last
+    title: "Making it last"
+    purpose: "What keeps the new state in place after governments change and programmes end."
+    sources: [src/people/sustainment/]
+annexes:
+  - id: a-indicators
+    title: "Indicators and targets"
+    sources: [src/evidence/data/indicators.csv, src/direction/metrics-triggers/]
+  - id: b-decisions
+    title: "Decision register"
+    sources: [src/decisions/]
+  - id: c-pillars
+    title: "The eight pillars"
+    sources: [src/portfolio/]
+  - id: d-glossary
+    title: "Glossary"
+    sources: [src/glossary.md]
+  - id: e-sources
+    title: "Sources"
+    sources: [src/evidence/sources.yml]

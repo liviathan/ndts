@@ -1,0 +1,22 @@
+// GENERATED master file. Regenerate from src/outline.yml (see compiler/README.md).
+= National Digital Transformation Strategy: Madagascar 2027–2040
+:author: The NDTS Madagascar contributors
+:revnumber: 0.1 (draft for review)
+:revdate: {docdate}
+:doctype: book
+:lang: en
+:toc: left
+:toclevels: 2
+:sectnums:
+:sectnumlevels: 2
+:partnums!:
+:icons: font
+:table-stripes: even
+:imagesdir: ../../assets
+:title-page:
+:source-highlighter: rouge
+
+[.text-center]
+This document is published under the Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+
+include::chapters/00-reading-guide.adoc[leveloffset=0]

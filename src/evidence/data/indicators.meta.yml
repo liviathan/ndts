@@ -1,0 +1,5 @@
+title: NDTS indicator set (v0.1)
+source: Carried over from the 2026 draft (v3), Annex A; baselines cite the sources in ../sources.yml
+licence: CC BY 4.0
+accessed: 2026-12-03
+transformations: "Restructured as CSV; categories A (Authority performance), B (national outcomes), C (enabling conditions) and benchmark indicators. All values provisional and unverified."

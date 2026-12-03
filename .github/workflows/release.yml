@@ -1,0 +1,26 @@
+name: release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml jsonschema
+      - run: python3 tools/validate.py
+      - run: make pdf html VERSION=${{ github.ref_name }}
+      - run: |
+          mv dist/en/ndts.pdf dist/en/ndts-${{ github.ref_name }}-en.pdf
+          mv dist/en/ndts.html dist/en/ndts-${{ github.ref_name }}-en.html
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: dist/en/*
+          generate_release_notes: true

@@ -1,0 +1,17 @@
+name: Correction
+description: Report a factual error, broken source or typo.
+labels: [correction]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: Source file id, or page/section of the published PDF.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what is correct
+    validations:
+      required: true

@@ -1,0 +1,77 @@
+= National Digital Transformation Strategy: Madagascar 2027–2040
+The NDTS Madagascar contributors
+:revnumber: style specimen
+:doctype: book
+:toc:
+:toclevels: 2
+:sectnums:
+:icons: font
+:table-stripes: even
+:title-page:
+
+// Style specimen: renders every element the theme styles. Not part of the strategy.
+// Build: make specimen  ->  dist/specimen.pdf
+
+== Heading level 1 — a chapter
+
+The body text is set in Barlow Semi Condensed. It is a narrow face, so long policy text stays readable and tables keep their columns. Antananarivo, Toamasina, Fianarantsoa, Mahajanga, Toliara, Antsiranana — « Fanjakana », sécurité, très, à, ô, ñ, ç, œ. Figures: 2027, 36 %, USD 800 million.
+
+=== Heading level 2 — a section
+
+Inline elements: *strong*, _emphasis_, `src/direction/current-state/`, https://example.org[a link], #highlighted text#, a footnote.footnote:[Footnotes use the body face.]
+
+Claim statuses:
+[.status-known]#Known# fact with a source,
+[.status-assumed]#Assumed# acted on while the evidence is still thin,
+[.status-decided]#Decided# chosen on purpose,
+[.status-unknown]#Unknown# open, with an owner and a date.
+
+==== Heading level 3 — a subsection
+
+* Unordered list item
+** Nested item
+* Another item → with an arrow
+
+. Ordered list item
+. Second item
+
+===== Heading level 4
+
+.Table caption: indicators (illustrative values only)
+[cols="3,1,1,1,2",options="header"]
+|===
+| Indicator | Baseline | Target | Floor | Owner
+| Households with electricity | n | n | n | Energy working group
+| Adults with a digital ID | n | n | n | Identity working group
+| Services available online | n | n | n | The Authority
+| Commune offices connected | n | n | n | Regions and communes
+|===
+
+NOTE: A note admonition, in lagoon azure.
+
+TIP: A tip admonition, in canopy green.
+
+IMPORTANT: An important admonition, in terracotta. Used for critical assumptions.
+
+WARNING: A warning admonition.
+
+[quote, A citizen in a rural commune]
+____
+A pull quote. The block quote has a terracotta rule.
+____
+
+.A sidebar
+****
+Sidebars sit on dune beige. Use them for boxed explanations such as a case study.
+****
+
+[source,yaml]
+----
+id: CS-energy-access
+status: known
+sources: [example-source]
+----
+
+== Second chapter
+
+Each chapter starts on a new page.

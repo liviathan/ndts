@@ -1,0 +1,28 @@
+name: New evidence
+description: Bring a source, dataset or measurement that confirms, contradicts or refines a claim.
+labels: [evidence]
+body:
+  - type: input
+    id: claim
+    attributes:
+      label: Which claim does it concern?
+      description: The id of the source file (e.g. CS-energy-access), or the folder if it is a new topic.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: The evidence
+      description: What it says, with figures and dates.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: Title, author or organisation, year, URL, and the licence if it is a dataset.
+    validations:
+      required: true
+  - type: dropdown
+    id: effect
+    attributes:
+      label: Effect on the claim
+      options: [Confirms it, Contradicts it, Refines it, New topic]

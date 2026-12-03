@@ -1,0 +1,17 @@
+// GENERATED placeholder. Replace by compiling src/ (see compiler/README.md).
+// Sources: (none yet)
+
+[[ch-00-reading-guide]]
+== How to read this strategy
+
+[NOTE]
+This is a placeholder chapter. It shows that the build pipeline works. The strategy has not been compiled from `src/` yet.
+
+Every statement in this strategy is one of four kinds:
+
+* a fact, with its source;
+* [.status-assumed]#Assumed# something we act on while the evidence is still thin;
+* [.status-decided]#Decided# a choice made on purpose while some facts are still open;
+* [.status-unknown]#Unknown# something we do not know yet, with an owner and a date.
+
+Typography check: Antananarivo, Toamasina, Fianarantsoa, Mahajanga — « Fanjakana », sécurité, très, à, ô, ñ, ç.

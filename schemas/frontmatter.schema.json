@@ -1,0 +1,242 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ndts-madagascar/ndts/schemas/frontmatter.schema.json",
+  "title": "NDTS source file front matter",
+  "description": "YAML front matter of every Markdown file under src/ (README.md files excluded). Block-specific rules are enforced by tools/validate.py.",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "block",
+    "status",
+    "authoring",
+    "last_reviewed"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^([a-z0-9-]+\\.)?(FR|CS|TS|VB|MT|CO|RC|OP|PW|SH|PT|AR|SU|ST|DEC|GL)-[A-Za-z0-9-]+$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "block": {
+      "enum": [
+        "frame",
+        "current-state",
+        "target-states",
+        "value-beneficiaries",
+        "metrics-triggers",
+        "constraints",
+        "resources-capacity",
+        "operations",
+        "pathways",
+        "stakeholders-ownership",
+        "people-transition",
+        "assumptions-risks",
+        "sustainment",
+        "chain",
+        "decisions",
+        "glossary"
+      ]
+    },
+    "status": {
+      "enum": [
+        "known",
+        "assumed",
+        "decided",
+        "unknown"
+      ]
+    },
+    "evidence": {
+      "enum": [
+        "strong",
+        "moderate",
+        "weak",
+        "none"
+      ]
+    },
+    "owner": {
+      "type": "string"
+    },
+    "due": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "YYYY-MM-DD"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "depends_on": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "authoring": {
+      "enum": [
+        "human",
+        "ai",
+        "ai-assisted"
+      ]
+    },
+    "last_reviewed": {
+      "type": "string",
+      "description": "YYYY-MM-DD"
+    },
+    "challenge": {
+      "enum": [
+        "",
+        "technical",
+        "adaptive",
+        "mixed"
+      ]
+    },
+    "domain": {
+      "enum": [
+        "",
+        "routine",
+        "analysable",
+        "uncertain",
+        "crisis"
+      ]
+    },
+    "change_load": {
+      "enum": [
+        "",
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "reversibility": {
+      "enum": [
+        "",
+        "easy",
+        "costly",
+        "irreversible"
+      ]
+    },
+    "stage": {
+      "enum": [
+        "diagnose",
+        "design",
+        "mobilize",
+        "deliver",
+        "embed"
+      ]
+    },
+    "impact": {
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "influence": {
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "kind": {
+      "enum": [
+        "technical",
+        "adaptive",
+        "probe",
+        "stop",
+        "assumption",
+        "risk"
+      ]
+    },
+    "stance_now": {
+      "enum": [
+        "opposed",
+        "sceptical",
+        "neutral",
+        "supportive",
+        "champion",
+        "unknown"
+      ]
+    },
+    "stance_needed": {
+      "enum": [
+        "opposed",
+        "sceptical",
+        "neutral",
+        "supportive",
+        "champion"
+      ]
+    },
+    "full_potential": {
+      "type": "string"
+    },
+    "committed": {
+      "type": "string"
+    },
+    "floor": {
+      "type": "string"
+    },
+    "definition_of_done": {
+      "type": "string"
+    },
+    "lang": {
+      "type": "string"
+    },
+    "translated_from": {
+      "type": "string"
+    },
+    "verification": {
+      "enum": [
+        "pending",
+        "verified"
+      ],
+      "description": "pending until a person has checked the claim and its sources"
+    },
+    "firmness": {
+      "enum": [
+        "rigid",
+        "elastic",
+        "perceived"
+      ]
+    },
+    "role": {
+      "enum": [
+        "blocking",
+        "enabling"
+      ]
+    },
+    "phase": {
+      "type": "string"
+    },
+    "baseline": {
+      "type": "string"
+    },
+    "as_of": {
+      "type": [
+        "string",
+        "integer"
+      ]
+    },
+    "blocks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "risk_id": {
+      "type": "string"
+    },
+    "early_warning": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

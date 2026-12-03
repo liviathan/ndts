@@ -1,0 +1,22 @@
+name: Challenge an assumption
+description: Argue that an assumed claim is wrong or weaker than stated.
+labels: [assumption]
+body:
+  - type: input
+    id: claim
+    attributes:
+      label: Assumption id
+      description: e.g. AR-power-reliability
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it may be wrong
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: What would settle it
+      description: The evidence or test that would show whether it holds.

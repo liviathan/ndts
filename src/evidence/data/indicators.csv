@@ -1,0 +1,29 @@
+ref,category,indicator,baseline,baseline_year,target_2030,target_2035,target_2040,owner,status,notes
+A1,A,Fully online services passing the three tests,fewer than 10,2025,15 (40 by 2032),100,150+,Authority,assumed,125 in 2038
+A2,A,Third-party products in production using platform connection points with active users,0,2025,30,150,300,Authority,assumed,
+A3,A,Paper requirements eliminated,TBD,,80,300,500+,Authority,assumed,also reported as a share of the full inventory
+A4,A,Public systems with Authority architecture approval,0,2025,100%,100%,100%,Authority,assumed,definition to be set
+A5,A,Platform uptime for critical services,TBD,,99%,99.5%,99.9%,Authority,assumed,definition to be set
+A6,A,Policy opinions issued within 30 days and published,0,2025,95%+,95%+,95%+,Authority,assumed,
+B1,B,People using the internet,20%,2025,30%,50%,70%,Ministry in charge of digital,assumed,
+B2,B,Mobile data cost (share of monthly income per GB),6.3%,2023,5% or less,about 3% (2.5–3.5%),2% or less (stretch 1.5%),Finance / ARTEC / Authority,assumed,
+B3,B,Electricity access,36%,2025,50%,65%,80%,Ministry of Energy,assumed,context indicator; to be replaced by national energy plan
+B4,B,Critical digital sites on solar plus storage,0%,2025,80% (end-2029 gate),100%,100%,Energy / Authority,assumed,conflicts with executive-summary figures (55% 2035; 70% 2040)
+B5,B,Digital ID (share of adults),3.25 million enrolled,2026,50% (8 million by 2029),80%,95%,Interior / Authority,assumed,head count until adult population confirmed
+B6,B,Smartphone ownership,35%,2024,45%,55%,70%,Digital / Finance / ARTEC,assumed,early warning below 40% in 2030
+B7,B,Direct digital-sector jobs,about 23000,,40000,65000,90000,Economy / Labour,assumed,baseline source not identified
+B8,B,Growth in digital services exports per year,TBD,,8%,10%,12%,Economy,assumed,definition to be set
+C1,C,ITU Global Cybersecurity Index score,3.4/10 (scale to check),2025,5.5,7,8,CIRT / Authority,assumed,
+C2,C,Schools using English as a second language,TBD,,pilots only,30%,60%,Education,assumed,confirmed after the 2029 pilot evaluation
+C3,C,English-capable teachers,TBD,,withdrawn,withdrawn,withdrawn,Education,unknown,withdrawn until checked against the teaching workforce
+C4,C,Policy opinions followed,TBD,,TBD,TBD,TBD,Authority (transparency only),unknown,definition to be set
+BM1,benchmark,Public-sector AI uses deployed,0,2025,10,30,60,Authority,assumed,
+BM2,benchmark,Green data-centre capacity (MW),TBD,,5,20,35,Authority,assumed,
+BM3,benchmark,Certified mechatronics technicians,TBD,,3000,10000,15000,Education / Labour,assumed,
+BM4,benchmark,Agricultural drones deployed,TBD,,300,1500,3000,Agriculture,assumed,
+BM5,benchmark,Local assembly and repair share,TBD,,10%,20%,30%,Economy,assumed,
+BM6,benchmark,Public e-waste recycling rate,TBD,,25%,40%,60%,Environment,assumed,
+BM7,benchmark,Regions with a digital-literacy programme,TBD,,23 of 23,23 of 23,23 of 23,Education / Authority,assumed,
+BM8,benchmark,JIRAMA losses (reduction),TBD,,-30%,-50%,-70%,Ministry of Energy,assumed,
+BM9,benchmark,Mobile services excise duty,8%,2025,phase-out begins,0%,0%,Ministry of Finance,assumed,complete by 2032
+BM10,benchmark,Communes with access to core services through at least one channel,TBD,,in progress,100%,100%,Authority / communes,assumed,firm target 100% by 2032
