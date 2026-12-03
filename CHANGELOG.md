@@ -2,6 +2,23 @@
 
 Changes to the strategy are recorded per stage in `src/chain/`. This file records releases and repository changes.
 
+## [0.2.0] - 2026-12-03
+
+Rewritten for readers who are new to the strategy (draft for review, not yet tagged).
+
+### Added
+- `compiler/style-guide.md` rewritten as a binding writing style. It covers the audience, explanation versus new facts, the chapter shape (journey strip, question, closing), the section pattern (context → problem → choice → why → practice → still open), persona rules, lists versus prose, method terms, words to avoid, lengths, and a self-check. It is based on public plain-language guidance (GOV.UK, plainlanguage.gov) and the SCQA pattern.
+- `src/narrative/`: a method primer (`NA-method`), the book's storyline (`NA-storyline`), and an illustrative persona, Hanta (`NA-persona`), whose every event links to the claim that makes it true.
+- A new chapter, "How this strategy works": the canvas, statuses, phases versus stages, gates, target levels, and early warnings.
+- Diagrams: `assets/diagrams/roadmap.svg` (phases and stages) and `assets/diagrams/canvas.svg` (blocks mapped to chapters).
+- `## Why` sections in decisions 0001–0020 and in the pathways, restated from the 2026 draft. The ten service families in DEC-0017. Method terms in the glossary.
+- Theme: `journey` and `lead` roles, persona example blocks, and wider side margins for readability.
+
+### Changed
+- Every chapter recompiled to explain the reasons behind each choice, its cost, and what it means in practice. The document is about 93 pages, up from 60.
+- Chapters renumbered after the new chapter 02. `src/outline.yml` gains `question`, `journey` and `always_include`.
+- Compiler contract rule 1 now separates explanation (welcome) from new facts (forbidden). The prompts require the style guide's chapter shape and self-check.
+
 ## [0.1.1] - 2026-12-03
 
 First compiled edition of the strategy (Diagnose stage, draft for review).

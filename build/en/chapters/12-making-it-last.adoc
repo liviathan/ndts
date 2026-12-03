@@ -1,0 +1,74 @@
+// GENERATED from src/ at commit fa22026 by claude-opus-5-5 on 2026-12-03.
+// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md (style: compiler/style-guide.md)
+// Sources: all SU-* files; CS-root-causes; NA-storyline; NA-method
+
+[[ch-12-making-it-last]]
+== Making it last
+
+[.journey]
+Durability → sustainment: beyond 2040
+
+[.lead]
+What will hold the change in place after governments, people and programmes change?
+
+This book began with a history of three waves of reform that each left something real and then stalled. The earlier reforms did not fail for lack of systems. They failed because nothing held the change in place when governments and people changed. Institutions vanished, laws waited for decrees that never came, budgets were cut and staff left. This last chapter returns to that lesson. It sets out what is meant to keep this transformation in place after the people who started it have moved on.
+// src: CS-root-causes, NA-storyline
+
+Informing people is not enough to make a change last. A change lasts when something structural holds it in place: a law, a budget, a habit, a public record. For each mechanism below, the strategy names what holds it and the early sign that it is slipping back.
+// src: SU-organic-law, SU-public-reporting
+
+=== Six mechanisms
+
+[cols="3,5,4",options="header"]
+|===
+| Mechanism | What holds it in place | Sign it is slipping back
+| *The Authority in law* | An organic law, or a statute needing a supermajority to dissolve it, and a law transferring assets to a successor so the platform keeps running | Founding law delayed; budget cut in-year; Director-General removed outside the protected grounds
+| *Protected budget, then self-funding* | A multi-year budget line, then platform and connection fees, so that by 2039–2040 the Authority is largely self-funded; a cap on overhead | In-year cuts; fee revenue diverted
+| *People who stay* | Pay bands with a legal basis; the academy; operating records handed to at least three Authority staff per component | Turnover above 15%; critical knowledge held by one person or one supplier
+| *Visible results* | Quarterly reports, a mobile-friendly dashboard, a public log of changes and access, an annual independent report | Reports delayed or reduced; indicators silently redefined
+| *Maintenance* | Maintenance contracts and spare parts in the power mandate; running costs in the Investment Plan; whole-life costing | Island tests failing; sites back on diesel only; maintenance budgets cut
+| *Integrity* | Open publication of tenders, awards and changes; conflict-of-interest rules; whistleblower protection; audit trails; supplier share limits; exclusion of suppliers who commit fraud | Contracts changed without publication; concentration rising
+|===
+// src: SU-organic-law, SU-protected-budget, SU-talent, SU-public-reporting, SU-maintenance, SU-integrity
+
+Each mechanism answers a specific way in which the earlier waves came undone.
+
+*The law* answers the disappearance of earlier bodies. A decree can be repealed by the next government, but a law that needs a supermajority cannot easily be. The successor-transfer law adds a second safety net: if the Authority is ever dissolved anyway, its assets and obligations pass to a successor, and the platform keeps running.
+// src: SU-organic-law, CS-root-causes
+
+*The budget* answers chronic underfunding. A multi-year line protects the first phase. Over time, fees paid by those who use the platform are meant to make the Authority largely self-funded by the end of the strategy, so that its survival does not depend on each year's budget negotiations. A cap on overhead keeps that money going to delivery.
+// src: SU-protected-budget, CS-ict-funding
+
+*People who stay* answer the staff turnover that emptied earlier digital units. The handover rule means that no critical knowledge lives only in one person's head or in one supplier's files.
+// src: SU-talent, CS-staff-turnover
+
+*Visible results* answer the quiet failure of the past. A body that reports every quarter, in public, cannot slowly fade away unnoticed. An indicator that is silently redefined is itself a warning sign.
+// src: SU-public-reporting
+
+=== A system the State cannot afford to run is not an investment
+
+One mechanism is easy to overlook: maintenance. Public projects are often judged at their launch, when the ribbon is cut and the cost of buying or building is known. The costs that decide whether they survive come later: maintenance, spare parts, security updates, staff training and running costs, year after year. A microgrid without a maintenance contract slowly becomes a diesel generator again. That is why the strategy asks for whole-life costing, puts maintenance contracts and spare parts into the power mandate, and requires the Investment Plan to include running costs.
+// src: SU-maintenance
+
+=== Integrity as a condition of lasting
+
+A platform that is believed to be captured by a supplier, a faction or a network of favours will lose public trust and political support. Integrity is therefore treated as a condition of durability. Tenders, awards and contract changes are published, and conflict-of-interest rules and whistleblower protection apply. Every platform transaction leaves an audit trail. No supplier may hold more than a set share of a critical layer, and suppliers who commit fraud are excluded.
+// src: SU-integrity
+
+=== Temporary structures need an end date
+
+[.status-assumed]#Assumed# Every transformation creates temporary structures: a transition team, task forces for energy and connectivity, and pilots. Without an end date and a handover to a permanent owner, temporary bodies tend to become permanent. They then duplicate the institution they were meant to prepare and compete with it for staff and money. Each temporary structure therefore needs a closing date and a named permanent owner for its work. This rule was added in this edition and needs a decision.
+// src: SU-retire-temporary-structures
+
+=== The end is also a beginning
+
+The lasting commitments are the doctrine, the institutional roles, open standards, investment governance, and the rules on security and sovereignty. They change only by the legal route that created them. Everything else can be adjusted as the country learns.
+// src: SU-lasting-commitments
+
+When this strategy ends in 2040, the situation it leaves will become the starting point of whatever comes next. That is why the strategy keeps a record of what was believed, tried and learned at each stage, alongside its current text. The people who write the next strategy should not have to rediscover, as this one did, why earlier efforts stalled.
+// src: SU-lasting-commitments, NA-method
+
+=== What this means
+
+The test of this strategy will not come at its launch. It will come years later, after an election, a budget crisis or the departure of the people who started it. The strategy prepares for that moment: a law that is hard to repeal, a budget that grows towards self-funding, people who stay, results that are visible, maintenance that is paid for, and integrity that keeps public trust. Hanta will not judge the strategy by its documents. She will judge it by whether, years from now, the State can still be reached from her commune.
+// src: SU-organic-law, SU-protected-budget, SU-public-reporting, TS-guaranteed-floor, NA-persona

@@ -1,0 +1,153 @@
+// GENERATED from src/ at commit fa22026 by claude-opus-5-5 on 2026-12-03.
+// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md (style: compiler/style-guide.md)
+// Sources: all CS-* files in src/direction/current-state/; NA-persona
+
+[[ch-04-where-we-stand]]
+== Where Madagascar stands
+
+[.journey]
+Direction → current state: today
+
+[.lead]
+Where is Madagascar starting from, and why did earlier efforts stall?
+
+A strategy is only as good as its starting point. If the baseline is wrong, targets are set in the wrong place, money goes to the wrong problems, and progress cannot be measured. This chapter describes the current state in measured terms, as far as the evidence allows. It then looks at what already exists, and at why three earlier waves of reform stalled. That history is the strongest evidence the country has about what does not work.
+// src: CS-past-reform-waves
+
+Every figure in this chapter comes from the source cited beside it. None has yet been checked by a person against the original publication, so treat each as provisional.
+
+=== The numbers that frame the problem
+
+The table below gathers the main indicators. Three of them carry most of the story: how many people have electricity, how many use the internet, and what mobile data costs. Most of the others explain those three.
+
+[cols="4,3,2",options="header"]
+|===
+| Indicator | Latest figure | Source
+| Population | about 32.7 million (2025) | <<src-un-wpp-2024>>
+| Active mobile connections | 18.2 million, about 56% of population (January 2025); connections, not people | <<src-gsma-intelligence-2025>>
+| Internet users | about 6.7 million, about 20% (2025) | <<src-datareportal-2025-madagascar>>
+| Smartphone ownership | about 35% (2024) | <<src-gsma-2024>>
+| Population covered by 4G | about 71% (2025) | <<src-gsma-intelligence-2025>>
+| Mobile data cost | about 6.3% of monthly income per GB (2023) | <<src-itu-ict-prices-2023>>
+| Tax on mobile services | 28% (20% VAT plus 8% excise) | <<src-madagascar-tax-code>>, <<src-gsma-tax>>
+| Electricity access | about 36% (2025) | <<src-wb-wdi-electricity>>
+| Mobile money accounts | over 10 million (2025) | <<src-ifc-mobile-money-2025>>
+| Adults enrolled in biometric ID | over 3.25 million (2026) | <<src-wb-prodigy>>
+| Internet resilience | 38%, medium (2025) | <<src-isoc-pulse-2025>>
+| National Cyber Security Index | rank 148 of 160 (2025) | <<src-ncsi-2025>>
+| Online government | rank 168 of 193 (2024); fewer than 10 services fully online | <<src-un-egov-2024>>
+| Digital readiness | 2.3 out of 5; data protection 1.4; rules for new technologies 1.5 | <<src-undp-dra-2025>>
+|===
+// src: CS-population, CS-mobile-connections, CS-internet-use, CS-smartphone-ownership, CS-coverage-usage-gap, CS-mobile-data-cost, CS-mobile-tax, CS-electricity-access, CS-mobile-money, CS-digital-id-enrolment, CS-internet-resilience, CS-cybersecurity-rankings, CS-e-government-ranking, CS-digital-readiness
+
+In plain words: about one person in three has electricity, about one in five uses the internet, and one gigabyte of mobile data costs about 6.3% of average monthly income. That is roughly three times the international affordability threshold of 2%. The State offers fewer than 10 services fully online. The figure of 18.2 million mobile connections looks high, but it counts SIM cards, not people, and many people hold more than one.
+// src: CS-electricity-access, CS-internet-use, CS-mobile-data-cost, CS-e-government-ranking, CS-mobile-connections
+
+[.status-unknown]#Unknown# The ITU Global Cybersecurity Index score was reported in the earlier draft as 3.4 out of 10. That index does not normally use a 10-point scale, so the figure is held back until it is checked <<src-itu-gci>>.
+// src: CS-cybersecurity-rankings
+
+=== Coverage is not use
+
+One figure in the table is easy to misread. About 71% of people live within 4G coverage, yet 76% of those covered do not use mobile internet <<src-gsma-intelligence-2025>>. The network often reaches people who still do not go online. So building more towers, on its own, will not bring people online.
+// src: CS-coverage-usage-gap
+
+The reasons lie elsewhere. Data is expensive. Most people do not own a smartphone. Most homes have no electricity to charge one. And many people lack the skills, or see no reason, to go online. Each of these is a separate barrier, and removing one leaves the others in place. This is why the strategy treats power, data cost and devices as conditions to be fixed in order (<<ch-05-the-platform-state>>). [.status-unknown]#Unknown# The coverage figure itself has not yet been reconciled with the telecom regulator's national and rural figures.
+// src: CS-coverage-usage-gap, CS-coverage-figure-reconciliation
+
+The cost of data deserves a closer look, because a common answer is simply to cut taxes. Taxes on mobile services total 28%: 20% value-added tax (VAT) plus an 8% excise duty. Removing the excise entirely would lower consumer prices by only about 6%, because the price falls from 1.28 to 1.20 times its pre-tax level. A 5% customs duty on handsets and a 2% regulation tax on mobile services also apply. The lesson is that tax reform helps, but it cannot close the affordability gap by itself. Most of the fall in prices must come from competition and infrastructure.
+// src: CS-mobile-tax
+
+=== What people already trust
+
+Against this picture stands one clear strength. Mobile money has over 10 million accounts, and three providers have been interoperable since 2016 <<src-ifc-mobile-money-2025>>. It works on any phone, through simple menus that need no internet. It reaches people through agents far beyond any government office. It is trusted and used more than any government digital service.
+// src: CS-mobile-money
+
+This matters because it shows that the barrier is not "digital" as such. Many people already trust digital tools when the tools are simple, reliable and useful. Mobile money is the most realistic first channel for public payments and for reaching citizens, and the strategy designs around it.
+// src: CS-mobile-money, DEC-0009-mobile-money-first
+
+=== Who lives where
+
+Behind the national averages is a largely rural country. About two thirds of people live in rural areas. About three quarters of those in work are in farming, fishing or forestry, and about three quarters of people live below the national poverty line <<src-instat-national-statistics>>. A design that works first for the urban smartphone user would leave most of the country out.
+// src: CS-rural-livelihoods
+
+Many people also lack the basic documents that digital identity assumes. About 40% of adults, roughly 6 million people, have no birth certificate. A law on mass birth registration was passed in May 2026, but its funding is not secured <<src-law-2026-birth-registration>>. Any identity system that demands a birth certificate would shut out these people. The strategy therefore accepts other evidence (<<ch-05-the-platform-state>>).
+// src: CS-birth-registration-gap
+
+.Hanta (illustrative): a document, today
+====
+Hanta needs an official paper for her son's school. The office that issues it is in the district town, a long journey away. The first time she goes, she is told to come back with a certificate of residence, so she makes the trip twice. Each trip costs her a day's work in the fields and the fare. At one counter she is asked for a small payment that nobody writes down. Her mother, who has no birth certificate, does not try at all.
+====
+// src: NA-persona, VB-rural-citizens, VB-citizen-time, CS-birth-registration-gap
+
+=== What already exists
+
+The strategy does not start from nothing. Earlier efforts left real assets, and several of them work today:
+
+* *Rahaka*, the national data-exchange system, is operational. It was introduced under the World Bank-financed PRODIGY project and audited by Estonia's e-Governance Academy (<<src-wb-prodigy>>; <<src-ega-rahaka>>).
+* Over 3.25 million adults are enrolled in biometric identity, and a civil-registry and digital-ID contract has been awarded.
+* Two renewable-powered State data centres are under construction at Tsimbazaza and Iavoloha, and a government fibre network is partly built.
+* Four submarine cables land in Madagascar.
+* Tax and customs systems are in service.
+* Solar-plus-storage already runs at scale locally: 2 MW with 10.03 MWh of storage at the Ivato industrial park, and 7.98 MW with 4 MW / 8 MWh at a graphite mine <<src-energy-pilots-industry>>.
+// src: CS-existing-platform-assets, CS-energy-proofs-of-concept
+
+These assets change the nature of the task. The country does not need to invent a data-exchange system or prove that solar-plus-storage works in its climate. It needs to connect, extend and govern what exists. [.status-unknown]#Unknown# How many agencies and services are connected to Rahaka today is not recorded.
+// src: CS-existing-platform-assets, CS-energy-proofs-of-concept
+
+The assets are also concentrated, which is a weakness. Both data centres are in the Antananarivo area, and there is one main internet exchange point, where networks meet to exchange traffic. A single flood, cyclone or power failure in the capital region could take the core of a national platform offline. [.status-assumed]#Assumed# Madagascar is among the countries most exposed to cyclones; a source for that ranking still has to be added.
+// src: CS-internet-resilience, CS-cyclone-exposure
+
+Western-led partners built important parts of this. The World Bank, the European Union and Estonia's e-Governance Academy all contributed, and the World Bank has approved USD 100 million for the governance and financial sustainability of JIRAMA, the national utility <<src-wb-jirama-2025>>.
+// src: CS-existing-partnerships
+
+=== Why earlier attempts stalled
+
+Madagascar has tried three times since 2005 to bring the State online. Each wave addressed a real gap, and each left something behind. The table summarises them.
+
+[cols="2,1,5",options="header"]
+|===
+| Wave | Years | What it built
+| Institutions | 2005–2013 | An e-governance cell (CDEG), an implementing agency (ANRE), ministry digital officers, a government network
+| Laws | 2014–2018 | Laws on data protection, cybersecurity and electronic transactions, mostly without implementing decrees
+| Platforms | 2019–2026 | Digital identity, tax and customs systems, a national data centre, parts of a fibre network, Rahaka
+|===
+// src: CS-past-reform-waves
+
+The National Digital Strategy 2023–2028 was the most complete attempt. It listed 353 projects worth about USD 800 million, of which about 19% was financed when it was published. Fewer than 20 of the projects work today <<src-nds-2023-2028>>. The governance it required was never set up with legal force, a protected budget or real authority. A list of projects, however long, could not hold together without an institution able to carry it.
+// src: CS-past-reform-waves
+
+[.status-assumed]#Assumed# Looking across the three waves, the earlier draft identifies six root causes, from the deepest to the most visible:
+
+. *The State acted as a buyer of applications.* Each ministry bought its own system and kept its own database, so systems could not talk to each other.
+. *Institutions did not last.* CDEG no longer exists, ANRE was dissolved, and most ministry digital units never became fully operational.
+. *Laws had no decrees.* The data-protection commission (CMIL) is under-resourced, the 2014 data-protection law is rarely enforced, and the telecom regulator (ARTEC) lacks independence and the power to sanction <<src-law-2014-data-protection>>.
+. *Funding was weak.* The ministry in charge received under 0.5% of the State budget, and the ICT development fund created in 1996 never had a managing body.
+. *People did not stay.* Staff turnover in digital units reached up to 70% when administrations changed.
+. *Services were designed for the administration, not the citizen.* Cost, poor connectivity and poor design limited their use.
+// src: CS-root-causes, CS-legal-framework, CS-ict-funding, CS-staff-turnover
+
+The six causes fall into two groups. The first and last concern how systems and services are designed. The four in between concern institutions: their survival, their legal powers, their money and their people. This split explains the shape of the strategy's answer in the next chapter. A *platform* addresses the design causes, and a protected *Authority* addresses the institutional ones.
+// src: CS-root-causes
+
+This reading of history is an assumption, not a measured fact. Interviews with former CDEG, ANRE and ministry staff, and a trace of what happened to the 2023–2028 projects, would test it.
+// src: CS-root-causes
+
+=== The political moment
+
+Madagascar is in a political transition. The Refoundation roadmap (February 2026) provides for national consultations through 2026, a new constitution, and presidential elections planned for late 2027 <<src-refoundation-roadmap-2026>>. The strategy would be adopted by transitional authorities before a new government takes office. A programme that runs to 2040 cannot assume that the next government will inherit it, so durability has to be designed in from the start. These facts remain to be confirmed by the Presidency.
+// src: CS-political-transition
+
+=== What we do not yet know
+
+Several facts that matter for design are still missing. Each is given an owner and a deadline:
+
+* [.status-unknown]#Unknown# The legal status of the 3.25 million existing biometric enrolments, collected before any digital ID law. Owner: Ministry of Justice with CMIL; due June 2027.
+* [.status-unknown]#Unknown# Total public spending on digital across ministries. Without it, the savings from building once cannot be estimated. Owner: Ministry of Finance; due September 2027.
+* [.status-unknown]#Unknown# Madagascar's status with BRICS and the Belt and Road Initiative. It has asked to become a BRICS partner country and takes part in the BRICS Digital Economy Working Group, but it is not a full member or a confirmed BRI participant. Owner: Ministry of Foreign Affairs; due March 2027.
+* [.status-assumed]#Assumed# About 23,000 direct digital-sector jobs. The figure's source and definition are not identified.
+// src: CS-id-enrolment-legal-status, CS-digital-spending-baseline, CS-partner-status, CS-digital-sector-jobs
+
+=== What this means
+
+Madagascar starts with weak conditions and strong assets. Few people have electricity, few use the internet, and data is expensive. But mobile money already shows that people trust digital tools that are simple and reliable, and working systems for data exchange, identity and solar power already exist. The history of three stalled waves points to two causes: systems bought ministry by ministry, and institutions that could not survive. The next chapter sets out what Madagascar chooses to do about it, and why.
+// src: CS-root-causes, CS-mobile-money, CS-existing-platform-assets

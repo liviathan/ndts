@@ -8,7 +8,7 @@ verification: pending
 owner: Presidency with Foreign Affairs and Finance
 date: '2026-11-30'
 depends_on: []
-authoring: ai
+authoring: ai-assisted
 last_reviewed: '2026-12-03'
 ---
 
@@ -27,6 +27,14 @@ Madagascar needs financing, equipment, technology and training at scale.
 ## Decision
 
 Option 3, as proposed in the 2026 draft. Partners may be chosen by country; suppliers are always chosen by competition (`DEC-0005-supplier-competition`).
+
+## Why
+
+The 2026 draft gives practical reasons for the proposed order. The country's needs in the first cycle are financing, equipment, training and technology at scale, above all for power and connectivity. The draft judges that the first-choice partners can offer these at a scale and on terms that fit Madagascar's priorities. Local-currency lending and turnkey solar-plus-battery systems are among its examples. African and regional partners are added because they face similar conditions, are building shared digital systems at a similar scale, and are the natural market for Madagascar's digital exports from Phase 3.
+
+The alternatives were set aside for stated reasons. Relying mainly on Western-led partners for new projects (option 1) is not the direction the draft proposes, although those partners built much of what exists and stay in the partner set. Having no preferred order (option 2) leaves every negotiation to start from nothing.
+
+This version records the choice; it does not endorse or criticise it. The order is only a preference among partners. The safeguards that follow it apply to everyone: competition between suppliers, graded protection of sensitive systems, debt and sanctions reviews, and fallbacks. Those safeguards are what keep the choice reversible.
 
 ## Consequences
 

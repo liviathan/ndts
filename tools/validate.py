@@ -35,8 +35,9 @@ PREFIX = {
     "stakeholders-ownership": "SH", "people-transition": "PT",
     "assumptions-risks": "AR", "sustainment": "SU", "chain": "ST",
     "decisions": "DEC", "glossary": "GL",
+    "narrative": "NA",
 }
-NO_SOURCE_NEEDED = {"glossary", "chain", "decisions"}
+NO_SOURCE_NEEDED = {"glossary", "chain", "decisions", "narrative"}
 FM_RE = re.compile(r"\A---\s*\n(.*?)\n---\s*(\n|\Z)", re.S)
 
 

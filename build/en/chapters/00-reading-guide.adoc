@@ -1,48 +1,68 @@
-// GENERATED from src/ at commit 067bb0c by claude-opus-5-5 on 2026-12-03.
-// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md
-// Sources: src/README.md, ST-01-diagnose, SH-maintainer
+// GENERATED from src/ at commit fa22026 by claude-opus-5-5 on 2026-12-03.
+// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md (style: compiler/style-guide.md)
+// Sources: src/README.md, NA-method, NA-storyline, NA-persona, ST-01-diagnose, SH-maintainer
 
 [[ch-00-reading-guide]]
 == How to read this strategy
 
+[.journey]
+Before the journey
+
+[.lead]
+How should I read this draft, and how can I take part?
+
+You are holding a draft of Madagascar's National Digital Transformation Strategy for the years 2027 to 2040. It is not yet an official document. It is an open edition, written so that ministries, regions, businesses, partners, researchers and citizens can read it, question it and improve it before decisions are taken. This short guide explains how the text is built, how far you can trust each statement in it, and how to respond.
+// src: src/README.md, SH-maintainer
+
 [IMPORTANT]
 ====
-*This is version 0.1, a draft for review.* Every statement in it was drafted with the help of AI from an earlier, unpublished draft of the strategy (November 2026). None of it has yet been checked by a person against its sources. Read every figure as provisional until it is marked as verified.
+*This is version 0.2, a draft for review.* Every statement in it was drafted with the help of artificial intelligence (AI), working from an earlier, unpublished draft of the strategy (November 2026). None of it has yet been checked by a person against its sources. Read every figure as provisional until it is marked as verified.
 ====
 // src: ST-01-diagnose
 
 === Four kinds of statement
 
-Every statement in this strategy is one of four kinds, and says which:
+A strategy mixes very different kinds of statement. Some are facts that can be checked. Some are bets on how the future will turn out. Some are choices. Others are open questions. Readers are often left to guess which is which, and a guess presented as a fact can mislead a whole government. This strategy therefore labels every statement with one of four *statuses*:
 
 [cols="1,4",options="header"]
 |===
-| Status | What it means
-| fact, with a source | Backed by evidence. The source is cited and listed in the Sources annex.
-| [.status-assumed]#Assumed# | Something we act on while the evidence is still thin. It has an owner, and a test that would confirm or refute it.
-| [.status-decided]#Decided# | A choice made on purpose while some facts are still open. In this draft, decisions are *proposals of the strategy*: none has yet been adopted by the Government.
-| [.status-unknown]#Unknown# | Something we do not yet know and do not rely on. It has an owner and a date by which it should be answered.
+| Status | What it means for you as a reader
+| fact, with a source | Backed by evidence. The source is cited in the text, for example <<src-wb-wdi-electricity>>, and listed in the Sources annex. You can check it.
+| [.status-assumed]#Assumed# | Something the strategy acts on while the evidence is still thin. It has an owner and a test that would confirm or refute it. Treat it as a bet.
+| [.status-decided]#Decided# | A choice made on purpose while some facts are still open. In this draft every decision is a *proposal*: none has yet been adopted by the Government.
+| [.status-unknown]#Unknown# | Something we do not yet know and do not rely on. It is given an owner and a deadline for an answer.
 |===
-// src: src/README.md
+// src: src/README.md, NA-method
 
-When the evidence goes against an assumption, the strategy changes. It does not defend its earlier text.
+The labels are not there to protect the authors. They show where the evidence is strong, where it is thin, and where a choice still has to be made. When the evidence goes against an assumption, the strategy changes. It does not defend its earlier text.
+// src: NA-method
 
-=== How the strategy is built
+=== How the book is organised
 
-The strategy is written as a *transformation canvas*. After this guide and the executive summary, it opens with a description of the kind of challenge Madagascar faces (<<ch-02-the-challenge>>). Twelve building blocks follow, grouped in three bands:
+The chapters follow one story. The executive summary tells it briefly. <<ch-02-how-this-strategy-works>> then gives you the map: how the strategy is built, the difference between the country's *phases* and the strategy's own *stages*, and the checks called *gates*. The diagnosis follows: what kind of challenge this is (<<ch-03-the-challenge>>) and where Madagascar stands today (<<ch-04-where-we-stand>>). The answer comes next: the core choices (<<ch-05-the-platform-state>>), what they should achieve (<<ch-06-where-we-are-going>>), what stands in the way (<<ch-07-constraints-and-resources>>) and what will be done in what order (<<ch-08-what-we-will-do>>). The last part turns to people and durability: who carries the change (<<ch-09-institutions-and-people>>), what must be true (<<ch-10-assumptions-and-risks>>), how progress will be measured (<<ch-11-measuring-and-learning>>) and what will make it last (<<ch-12-making-it-last>>).
+// src: NA-storyline
 
-* *Direction:* where Madagascar stands, where it is going, who gains, and how we will know (<<ch-03-where-we-stand>> to <<ch-05-where-we-are-going>>).
-* *Means:* what limits us, what we can draw on, what we will do and in what order (<<ch-06-constraints-and-resources>> and <<ch-07-what-we-will-do>>).
-* *People and durability:* who owns what, who must change, what must be true, and how the change will last (<<ch-08-institutions-and-people>> to <<ch-11-making-it-last>>).
+Each chapter opens with a line in capitals that shows where it sits on the journey, and with the question it answers. Each closes with a short section, _What this means_, that sums up what you have learned and leads to the next chapter. If you read only the questions and the closing sections, you will still follow the argument.
+// src: NA-storyline
 
-The strategy also keeps a record of how it changes from one stage to the next. Version 0.1 opens the first stage, *Diagnose*: understanding the current situation before committing to a design.
-// src: src/README.md, ST-01-diagnose
+=== Meet Hanta, our guide
+
+Strategies speak of communes, channels and platforms. To show what these words mean in daily life, the book follows one person through the years. Hanta grows rice in a rural commune, far from the district town. She has a basic phone and a mobile-money account, but no electricity at home and no smartphone.
+
+*Hanta is not a real person.* She is a composite, built only from what the strategy's own sources say about rural life and about what each phase would change. She does not prove anything, and no statistic is attached to her. Her scenes appear in shaded boxes marked _illustrative_.
+// src: NA-persona
 
 === An open strategy
 
-This document is compiled from small source files kept in a public repository, https://github.com/liviathan/ndts[github.com/liviathan/ndts]. Anyone can propose evidence, challenge an assumption or correct a fact there, claim by claim. The text is published under the Creative Commons Attribution 4.0 licence.
+This document is compiled from about two hundred and fifty small source files, kept in a public repository at https://github.com/liviathan/ndts[github.com/liviathan/ndts]. Each file holds one fact, target, decision or assumption, with its sources and its status. Anyone can propose new evidence, challenge an assumption or correct a fact there, one claim at a time. The text is published under the Creative Commons Attribution 4.0 licence, so it can be reused freely with credit.
+// src: src/README.md
 
 === Contact
 
 The maintainer of this open edition is *Liva Ramarolahy* (mailto:liva.ramarolahy@gmail.com[liva.ramarolahy@gmail.com]). Any institution or person reviewing the strategy can contact the maintainer. The maintainer holds no official mandate. Adopting the strategy is a decision for the Government of Madagascar.
 // src: SH-maintainer
+
+=== What this means
+
+Read this draft as an invitation, not a verdict. The labels tell you how far to trust each statement, and Hanta's scenes show what the choices would mean for one household. Every claim can be traced to a source file that anyone can challenge. The executive summary that follows tells the whole story in a few pages. The rest of the book explains it, chapter by chapter.
+// src: NA-method, NA-persona, src/README.md

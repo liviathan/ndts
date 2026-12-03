@@ -1,0 +1,110 @@
+// GENERATED from src/ at commit fa22026 by claude-opus-5-5 on 2026-12-03.
+// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md (style: compiler/style-guide.md)
+// Sources: all AR-* files; NA-method; NA-persona
+
+[[ch-10-assumptions-and-risks]]
+== What must be true
+
+[.journey]
+People → assumptions and risks
+
+[.lead]
+What must be true for this to work, and how will we find out in time if it is not?
+
+Every plan rests on assumptions, whether or not it says so. When it does not, they are discovered only when they fail, usually too late and at great cost. This chapter brings the strategy's assumptions into the open. It ranks them, names the two that matter most, and for each says how it will be tested, what early sign would show it failing, and what would happen then.
+// src: NA-method
+
+=== How assumptions are ranked
+
+Two questions are asked of every assumption. If it turns out to be wrong, how much damage would that do: high, medium or low? And how strong is the evidence that it is right: strong, moderate, weak or none? The answers put each assumption into one of four groups. Assumptions that are well supported and low in impact need little attention. Assumptions with high impact and little evidence are the dangerous ones, and they are tested first.
+// src: NA-method
+
+Each assumption also has an owner, an *early warning* and often a *kill criterion*. The early warning is a sign that will appear early if the assumption is failing. The kill criterion is the result that would stop or redirect the work that depends on it. Both are agreed now, while nobody's reputation is yet at stake. Later, bad news then leads to a decision rather than an argument.
+// src: NA-method
+
+=== The two bets
+
+Two assumptions matter more than all the others. If either fails, the strategy fails in its current form.
+
+[IMPORTANT]
+====
+[.status-assumed]#Assumed# *The Authority survives the 2027 transition and later changes of government.* High impact, weak evidence. Two earlier bodies disappeared. The design choices that should protect this one do not yet exist in law: a protected term for its head, a protected budget, public reporting and an organic law.
+
+_Early warning:_ no cross-party statements by the fourth quarter of 2027; the founding law or the budget line delayed. +
+_Kill criterion:_ if there is no cross-party support and the decree is reversed, stop expanding the Authority's mandate and protect Platform Core inside an existing institution.
+====
+// src: AR-authority-survives-transition
+
+The kill criterion for this bet deserves a moment's thought. It does not say "abandon the platform". It says that if the institution cannot survive, the shared foundations it built should be protected inside another body. The investment would then not be lost with the institution, as happened before.
+// src: AR-authority-survives-transition
+
+[IMPORTANT]
+====
+[.status-assumed]#Assumed# *Competition and open access can deliver most of the fall in data prices.* High impact, weak evidence. The draft assumes that income per person grows 1.5% a year and that the excise is gone by 2032. Even so, real prices per gigabyte must still fall by about 15% by 2030, about 40% by 2035 and about 55–60% by 2040. This is arithmetic, not a forecast.
+
+_Early warning:_ open-access rules not adopted by the end of 2028; data cost above 5% in 2030.
+====
+// src: AR-affordability-arithmetic
+
+This second bet is about arithmetic. Tax cuts and income growth together cannot reach the data-cost targets. The rest must come from cheaper wholesale capacity and more competition. If that does not happen, the internet-use targets fall with it. The baseline survey and studies of operators' costs must test whether such falls are achievable.
+// src: AR-affordability-arithmetic
+
+=== Test these first: high impact, little evidence
+
+The assumptions below would do serious damage if wrong, and little evidence supports them yet. For each, the table gives the evidence, the test, and the response if it fails.
+
+[cols="5,2,6",options="header"]
+|===
+| Assumption | Evidence | Test, and what happens if it fails
+| [.status-assumed]#Assumed# Platform Core can pass ten tests by Q4 2027 | None | Comparison with similar programmes and a detailed build plan by Q2 2027. If the date is not credible, reset it openly rather than redefine the tests.
+| [.status-assumed]#Assumed# Trust in mobile money carries over to government services | None | Compare trust and completion in the payments pilot and first services. If it does not carry over, invest in assisted channels before digital ones.
+| [.status-unknown]#Unknown# An organic law is available under the new constitution | None | Legal opinion once the constitution is known (due September 2027). If not, use a statute needing a supermajority, plus a successor-transfer law.
+| [.status-assumed]#Assumed# First-choice partner financing materialises without sanctions or disruption from other partners | Weak | Sanctions-exposure review before signature. If BRICS status slips beyond 2029 or NDB financing is refused, switch to the alternative pathway.
+| [.status-assumed]#Assumed# The academy and recruitment bring people in faster than they leave | Weak | Turnover tracked quarterly. Above 15% for two years: review pay before expanding scope.
+| [.status-assumed]#Assumed# Citizens adopt services at target rates | Weak | Thresholds set before each launch. Below target for two quarters: redesign before scaling.
+| [.status-assumed]#Assumed# Microgrids can be deployed on schedule whatever happens to utility reform | Moderate | Pilots with island tests. Below 80% of sites powered by end-2029: Phase 2 dates move.
+| [.status-assumed]#Assumed# Ministries accept standards without the gate becoming a bottleneck | Weak | Gate decision times measured from day one. Bypasses or delays beyond 30 days for two quarters: redesign the gate.
+| [.status-assumed]#Assumed# Funding arrives in time and in full | Weak | Commitments unsigned by month 9: cut back to the protected core.
+| [.status-assumed]#Assumed# No dependence on a single partner or supplier | Moderate | Any supplier above its share limit: activate the fallback.
+| [.status-assumed]#Assumed# Cyber threats stay manageable | Weak | An open critical weakness at Platform Core acceptance means no go-live.
+|===
+// src: AR-platform-core-timing, AR-mobile-money-trust-transfers, AR-organic-law-feasible, AR-partner-financing, AR-talent, AR-adoption, AR-power-on-schedule, AR-ministries-adopt-standards, AR-funding, AR-supplier-dependence, AR-cyber
+
+Read across the right-hand column and a pattern appears. The response to failure is almost never "push harder". When a date is not credible, it is reset openly instead of quietly redefining success. When citizens do not take up a service, it is redesigned before it is expanded. When money is short, the work shrinks to the protected core. This is what it means for a strategy to learn: the response to failure is agreed before failure happens.
+// src: AR-platform-core-timing, AR-adoption, AR-funding
+
+The Platform Core date shows why this matters. Under pressure to announce success, a team facing a missed date may be tempted to weaken one of the ten tests: to accept a microgrid that has not passed its four-hour test, or a security test with an open weakness. The rule closes that door. The date can move, but the definition of "done" cannot.
+// src: AR-platform-core-timing, TS-platform-core
+
+.Hanta (illustrative): when a bet fails
+====
+Suppose the first services reach Hanta's commune and few people use them. The strategy's response is not to send more messages telling her to use them. Thresholds were set before launch. If use stays below them for two quarters, the services are redesigned before they are spread further, perhaps with more help from agents and less reliance on the phone. And if power at her commune's service point falls behind, services wait rather than arrive and fail.
+====
+// src: NA-persona, AR-adoption, AR-mobile-money-trust-transfers, DEC-0013-power-before-expansion
+
+=== Medium-impact risks
+
+Several other risks are worth watching, though their damage would be more limited:
+
+* *Smartphone ownership stalls* (early warning: below 40% in 2030). The impact is medium because services are designed to work without smartphones.
+* *The English transition lags.* The 2029 pilot evaluation decides; services stay bilingual if it fails.
+* *AI automates outsourced work faster than new work appears.* Early warning: job losses exceed new AI-era jobs.
+* *Ministries bypass referral.* The list of texts adopted without referral is published, so bypasses are visible.
+* *The baseline survey is late.* If it is not done by the first quarter of 2028, the 2029 evaluation resets targets on partial data, and says so publicly.
+// src: AR-smartphones, AR-english-transition, AR-ai-complementary-work, AR-referral-respected, AR-baseline-on-time
+
+Some of these are medium-impact *because of* choices made elsewhere. Smartphone ownership matters less because services were designed for basic phones and agents. A delayed English transition matters less because services stay in Malagasy and French. Earlier choices have reduced the impact of these risks.
+// src: AR-smartphones, AR-english-transition, DEC-0009-mobile-money-first
+
+=== Open questions about the strategy itself
+
+Two questions concern the strategy's own text:
+
+* [.status-unknown]#Unknown# *Several firm targets and safeguards have no binding instrument.* They are the guaranteed floor, the payment channels, in-country hosting of the most sensitive data, rules on restricting connectivity, complaint and correction rights, and the cap on the ID pilot. Until an instrument is identified, each of these rests on goodwill.
+* [.status-unknown]#Unknown# *The draft gives two trajectories for powering critical sites.* The owners must agree on one.
+// src: AR-firm-targets-without-instruments, AR-critical-sites-target-conflict
+
+=== What this means
+
+The strategy names its bets openly. The two largest are whether the Authority survives political change and whether competition can bring data prices down far enough. Neither is certain. Each assumption has a test, an early warning and an agreed response, and the responses favour honesty over persistence: reset a date openly, redesign before scaling, shrink to the core. None of this works unless someone watches the warnings. The next chapter explains how progress will be measured, and how the strategy is meant to correct itself.
+// src: AR-authority-survives-transition, AR-affordability-arithmetic

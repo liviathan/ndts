@@ -8,7 +8,7 @@ verification: pending
 owner: Ministry of Finance
 date: '2026-11-30'
 depends_on: []
-authoring: ai
+authoring: ai-assisted
 last_reviewed: '2026-12-03'
 ---
 
@@ -25,6 +25,10 @@ One combined document; or two linked documents.
 ## Decision
 
 Two documents. The strategy sets direction, rules and responsibilities. A Digital Transformation Investment and Implementation Plan, prepared within 120 days of approval and updated periodically, sets costs, schedules and funding. Nothing in the strategy is a spending commitment.
+
+## Why
+
+A strategy should last for many years, while an investment plan must change with public finances, financing offers, delivery capacity and technology. Putting both in one document would make the strategy financially premature and hard to keep up to date, and would turn every price change into a strategy change. Keeping them separate also prevents a common mistake: treating the strategy as a promise of money. Decisions that depend on cost wait for the costed plan.
 
 ## Consequences
 

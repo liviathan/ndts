@@ -1,0 +1,133 @@
+// GENERATED from src/ at commit fa22026 by claude-opus-5-5 on 2026-12-03.
+// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md (style: compiler/style-guide.md)
+// Sources: all SH-* and PT-* files; FR-national; OP-stakeholder-mapping; OP-english-pilot; NA-persona
+
+[[ch-09-institutions-and-people]]
+== Institutions, ownership and people
+
+[.journey]
+People → ownership and transition
+
+[.lead]
+Who carries the change, and what must each group do differently?
+
+<<ch-03-the-challenge>> argued that the hardest parts of this strategy are not technical. They depend on ministries giving up their own systems, on political leaders accepting limits, and on clerks changing how they work every day. This chapter is where that argument becomes concrete. It sets out who owns which result, so that nobody can claim success or escape blame for something they do not control. It then goes through each group the change depends on, and asks what they must begin, what they must end, what they stand to lose, and what will help them.
+// src: FR-national
+
+=== Who owns what
+
+Every result in the strategy has an owner. The Authority answers only for the results it controls. The other institutions keep their mandates: the strategy does not move health services to the Authority, or telecom regulation, or tax policy. The table sets out each institution's role.
+
+[cols="3,6",options="header"]
+|===
+| Institution | Role
+| Presidency and Prime Minister | Political sponsors; chair the quarterly oversight council; arbitrate referrals. They do not direct individual standards, gate or opinion decisions.
+| Digital Transformation Authority (proposed) | Standards, investment gate, platform, policy opinions. Answers for services online, paper removed, private products, approvals, uptime, Platform Core and Full, and the guaranteed floor.
+| Ministry in charge of digital | Sets digital policy; the Authority delivers.
+| Ministry of Finance | Budget, debt review, tax reductions, negotiations with lenders; co-owns payment channels and data cost.
+| Ministry of the Interior | Civil and population registries, the national ID programme, the fokontany (village-level units); owns the digital ID target.
+| Ministry of Foreign Affairs | Leads all sovereign agreements; confirms BRICS and Belt and Road status.
+| Ministry of Energy and JIRAMA | Utility reform, power mandate, microgrids; owns national electricity access.
+| Ministries of Education, Economy, Trade and Labour | English transition, skills, jobs, exports, sector development.
+| Line ministries | Own the ten families of citizen services, which stay with them.
+| General Secretariat of the Government | Refers every in-scope draft; circulates no text without the opinion attached.
+| Central Bank | Regulates payments and mobile money; co-owns payment standards.
+| ARTEC | Independent telecom regulator; a joint protocol settles overlaps with the Authority.
+| CMIL | Independent data-protection commission; the Authority complies with its decisions.
+| CIRT | National incident response team; co-owns cybersecurity targets.
+| Communes, regions and fokontany | Delivery partners in rural and remote areas; own local outreach.
+|===
+// src: SH-presidency, SH-authority, SH-ministry-digital, SH-finance, SH-interior, SH-foreign-affairs, SH-energy, SH-education, SH-economy-trade, SH-line-ministries, SH-general-secretariat, SH-central-bank, SH-artec, SH-cmil, SH-cirt, SH-communes-regions
+
+Three points in this table deserve attention. First, the President and the Prime Minister sponsor the Authority but do not direct its individual decisions on standards, investment or opinions. Without that insulation the Authority would be a political tool, and it would not survive a change of government. Second, the independent bodies (the Central Bank, the telecom regulator ARTEC and the data-protection commission CMIL) keep their independence. The Authority must comply with CMIL's decisions, not the other way round. Third, communes, regions and fokontany are named as delivery partners, because no central body can reach remote communes alone.
+// src: SH-presidency, SH-cmil, SH-artec, SH-central-bank, SH-communes-regions
+
+Others matter as much as the institutions in the table:
+
+* Parliament and political parties, whose support before the 2027 elections decides whether the Authority survives;
+* mobile operators and cable owners, who gain users but lose control over wholesale access;
+* mobile-money providers, banks and agents, who become a channel of public service;
+* startups and developers, who are meant to build on the platform;
+* civil society, the media and universities, who can hold the strategy to account;
+* partners, old and new;
+* an independent evaluator, not yet appointed;
+* and citizens themselves.
+// src: SH-parliament-parties, SH-operators, SH-mobile-money-banks, SH-builders, SH-civil-society-media, SH-first-choice-partners, SH-existing-partners, SH-independent-evaluator, SH-citizens
+
+[.status-unknown]#Unknown# *Where each of them stands today has not been assessed.* The earlier draft records no positions: who supports the strategy, who opposes it, and who has not yet decided. Without that map, the strategy cannot know where resistance will come from. Mapping each stakeholder's current position, and the position the strategy needs from them, is one of the first actions proposed.
+// src: OP-stakeholder-mapping
+
+=== What people must do differently
+
+Technology does not change behaviour by itself. A new system can be installed in a month. Getting people to use it, and to stop doing what they did before, can take years. Change can stall for very different reasons. People may not know what is changing, may lack the skill, may not be allowed, may not want to, or may slip back once attention moves elsewhere. Each needs a different remedy. For each group, the strategy therefore asks five questions:
+
+* Do they *know* what is changing?
+* Are they *able* to do it?
+* Are they *permitted* to?
+* Are they *willing*?
+* Will the change *last*?
+// src: src/people/people-transition/
+
+The table gives a first reading for each group: what they must start, what stands in the way, and what support is planned. [.status-assumed]#Assumed# These are first readings, not measured answers.
+
+[cols="3,3,3,5",options="header"]
+|===
+| Group | Must start | Stands in the way | Support
+| *Ministry digital units and IT directors* | Build on shared blocks; submit to the gate; connect registries | Not permitted until the gate exists; willingness unclear, since they lose control; turnover | Reference designs, a seat on the Architecture Board, secondments, the academy
+| *Front-line civil servants and registry clerks* | Look up registries instead of asking for documents | Low awareness and skills; not permitted until the decree; may lose informal income | The elimination decree, training, simple look-up tools, spot checks
+| *Legal drafters* | Draft 16 instruments, most in 2027 | Capacity | Sequencing, drafting help
+| *Political leaders and the next government* | Accept a body that constrains discretionary spending | Willingness unclear; the change may not survive the elections | Cross-party endorsement, early results, an organic law
+| *ARTEC and CMIL staff* | Enforce open access; oversee ID, audit logs, enforce the AI charter | Resources and independence | Budget lines, decrees, independence protections
+| *Finance officials* | Give up excise revenue step by step; run debt reviews | Revenue loss | Revenue effect published before each step and reviewed after
+| *Rural citizens* | Use phone menus, text, agents or counters; enrol for ID | Awareness, literacy, devices, power | Ambassadors, the TIC Bus, radio, agents, Malagasy by default, free essential services
+| *Women* | Own phones, enrol for ID | Cost, social norms, safety | Targets, women agents, safe reporting, adoption data by gender
+| *People with disabilities* | Use accessible services | Inaccessible design | Accessibility standards and audits, assistive technology, assisted channels
+| *Elderly and low-literacy people* | Use simple channels | Literacy | USSD, voice, picture-based screens, in-person help
+| *Agents and digital ambassadors* | Serve as an assisted public channel | Training; power at service points | Training, powered service points, fair pay per transaction
+| *Teachers* | Teach English from Grade 1, pilot first | Few English-capable teachers; number unknown | A pilot evaluated in 2029 before any rollout
+| *Authority staff* | Own and run the platform, not the contractor | Recruitment and retention | Pay bands, the academy, handover of operating records
+|===
+// src: PT-ministry-digital-units, PT-front-line-civil-servants, PT-legal-drafters, PT-political-leaders, PT-regulators, PT-finance-officials, PT-rural-citizens, PT-women, PT-people-with-disabilities, PT-elderly-low-literacy, PT-agents-ambassadors, PT-teachers, PT-authority-staff
+
+=== The three hardest changes
+
+Three groups stand out, because in each case someone must give something up and expertise alone will not make them do it.
+// src: FR-national, PT-ministry-digital-units, PT-front-line-civil-servants, PT-political-leaders
+
+*Ministry digital units* are asked to stop buying their own systems and keeping their own databases, and to build on shared blocks instead. They would lose budget control, supplier relationships and in some cases status. They are not yet permitted to change, because the gate and the standards do not exist. Their willingness is unclear, and their staff turn over quickly. The gap between their old way of working and the new one is large. The strategy expects resistance and plans for it. It gives them a seat on the Architecture Board, offers pre-approved designs that make compliance easier than resistance, and makes ministries the platform's first users, so that it is built around their needs.
+// src: PT-ministry-digital-units
+
+*Front-line civil servants and registry clerks* are asked to look up registries instead of asking citizens for documents. Most do not yet know this is coming, need training, and are not permitted to change until the paper-elimination decree is adopted. Some may lose informal income from paperwork. That is a real loss to them, even if it is a gain for everyone else. Without support and checks, the change may not last: a requirement removed by decree can quietly come back at a local counter. The plan combines the decree, training, simple look-up tools that work offline or on low bandwidth, and spot checks.
+// src: PT-front-line-civil-servants
+
+*Political leaders and the next government* are asked to accept a body that limits their discretion over digital spending and gives public opinions on their draft texts. They are able and permitted to do so, but whether they are willing is unclear, and the change may not survive the elections. The support is political: endorsement across parties, early results that are hard to undo, public reporting, and an organic law.
+// src: PT-political-leaders
+
+=== Reaching the people the market misses
+
+Some groups face barriers that have nothing to do with willingness. Women may face extra barriers of cost, social norms or safety. The strategy plans for women agents, safe reporting channels, and adoption data broken down by gender so that gaps are visible. People with disabilities need services designed to be accessible from the start, with audits to check. Elderly and low-literacy people need channels they can use: phone menus, voice, picture-based screens and in-person help. For all of them, agents and digital ambassadors are the human link between the platform and the person. They need training, power at their service points, and fair pay for each transaction, or they will not stay.
+// src: PT-women, PT-people-with-disabilities, PT-elderly-low-literacy, PT-agents-ambassadors
+
+.Hanta (illustrative): who helps her
+====
+When services reach Hanta's commune, they speak Malagasy by default. If she cannot complete a step on her phone, an agent or a digital ambassador can help her through it. As a woman, she may face barriers that the men in her commune do not. The strategy plans for women agents and for adoption data split by gender, so that such gaps can be seen and acted on.
+====
+// src: NA-persona, PT-rural-citizens, PT-agents-ambassadors, PT-women
+
+=== Languages and the long road to skills
+
+English is added as a school subject and second language, not as the language of instruction. Malagasy remains the language of citizen services, and French remains an administrative language. The English transition starts with a pilot, evaluated in 2029 before any national rollout, because the number of English-capable teachers is not known.
+// src: OP-english-pilot, PT-teachers
+
+Timing also matters. Teachers trained in the 2030s will teach students who reach the job market in the 2040s. Schools cannot supply the digital workforce of the 2030s. That must come from technical, vocational and university routes, where English is to be prioritised now.
+// src: OP-english-pilot, PT-teachers
+
+=== The Authority's own people
+
+Earlier digital units lost up to 70% of their staff when administrations changed. A platform that depends on the contractor who built it is not really owned by the State. So the Authority's staff are expected to own and run the platform themselves. Pay bands are designed to compete for skilled people, and a digital academy trains them. Before Platform Core is accepted, operating records must be handed over to at least three Authority staff for each component.
+// src: PT-authority-staff, CS-staff-turnover, TS-platform-core
+
+=== What this means
+
+The strategy distributes ownership deliberately. The Authority answers for what it controls, ministries keep their services, and independent bodies keep their independence. It also takes seriously that every change asks someone to give something up. The hardest changes fall on ministry digital units, front-line clerks and political leaders, and each gets support designed for its specific obstacle. Many people in the most remote places are reached through people: agents, ambassadors and local leaders. Plans for people rest on assumptions about how they will behave. The next chapter lists those assumptions, and the others the strategy depends on, and explains how each will be tested.
+// src: SH-authority, PT-ministry-digital-units, PT-front-line-civil-servants, PT-political-leaders

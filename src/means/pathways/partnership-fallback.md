@@ -8,9 +8,15 @@ verification: pending
 owner: Presidency, Finance and Foreign Affairs
 phase: 2027–2032
 depends_on: [OP-partner-negotiation, OP-foreign-components-assessment, AR-partner-financing]
-authoring: ai
+authoring: ai-assisted
 last_reviewed: '2026-12-03'
 ---
+
+## Why
+
+Any partnership route can change: membership can be delayed, a loan refused, a partner sanctioned. The strategy is designed so that such a change slows the work but does not overturn it. Open standards, competitive procurement and pre-qualified alternative lenders and suppliers make a change of partner a substitution, not a restart. Replacing a supplier does not replace lost financing, however. So when money is lost, the response is to shrink the scope back to the protected core, not to stop.
+
+## What
 
 The architecture, standards and service commitments stay the same whatever the partnership route.
 

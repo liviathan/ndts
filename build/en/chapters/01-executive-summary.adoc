@@ -1,54 +1,79 @@
-// GENERATED from src/ at commit 067bb0c by claude-opus-5-5 on 2026-12-03.
-// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md
-// Sources: DEC-0001, DEC-0002, DEC-0003, DEC-0004, DEC-0007, TS-*, PW-government-decisions, PW-phase-*, AR-authority-survives-transition, AR-affordability-arithmetic, CS-root-causes, CS-electricity-access, CS-internet-use, CS-mobile-data-cost
+// GENERATED from src/ at commit fa22026 by claude-opus-5-5 on 2026-12-03.
+// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md (style: compiler/style-guide.md)
+// Sources: NA-storyline, DEC-0001, DEC-0002, DEC-0003, DEC-0004, DEC-0005, DEC-0007, TS-*, PW-government-decisions, PW-phase-*, AR-authority-survives-transition, AR-affordability-arithmetic, CS-root-causes, CS-past-reform-waves, CS-electricity-access, CS-internet-use, CS-mobile-data-cost, CS-mobile-money, ST-01-diagnose
 
 [[ch-01-executive-summary]]
 == Executive summary
 
+[.journey]
+The whole journey at a glance
+
+[.lead]
+What does Madagascar propose to do, and why, in a few pages?
+
 === The ambition
 
-By 2040, a citizen in any commune of Madagascar should be able to prove who they are, receive and pay public money, and reach core health, education and land services through at least one channel they can actually use: a smartphone, a basic phone, an agent or a counter. Businesses and young developers would build on public digital foundations. The State would stop asking citizens for paper it already holds. State data would stay under Malagasy control.
+By 2040, a citizen in any commune of Madagascar should be able to prove who they are, receive and pay public money, and reach core health, education and land services through at least one channel they can actually use: a smartphone, a basic phone, an agent or a counter. Businesses and young developers would build their own services on public digital foundations instead of starting from nothing. The State would stop asking citizens for paper it already holds, and State data would stay under Malagasy control.
 // src: TS-guaranteed-floor, VB-rural-citizens, VB-citizen-time, VB-builders, VB-sovereignty
 
-=== The problem
+This ambition is modest in words and demanding in practice. It does not promise a smartphone in every hand or a fully digital State. It promises that the State can be reached from the village. That is the change that matters most in a country where most people live far from any office.
+// src: TS-guaranteed-floor, CS-rural-livelihoods
 
-Madagascar has tried three times since 2005 to bring the State online. Each attempt left something real, and each stalled. Two reasons stand out [.status-assumed]#Assumed#:
+=== Why earlier efforts stalled
 
-* each ministry bought its own systems and kept its own data, so systems could not work together;
-* no institution had the power to hold everyone to one plan across changes of government.
-// src: CS-past-reform-waves, CS-root-causes
+This is not Madagascar's first attempt. Since 2005 the country has tried three times to bring the State online: first by creating institutions, then by passing laws, then by building platforms. Each wave left something real behind, including an e-governance unit, laws on data protection and cybersecurity, a biometric identity register and a working data-exchange system. Each then stalled. The most complete plan, the National Digital Strategy 2023–2028, listed 353 projects; fewer than 20 of them work today <<src-nds-2023-2028>>.
+// src: CS-past-reform-waves
 
-Three conditions limit everything else: only about one person in three has electricity <<src-wb-wdi-electricity>>, only about one in five uses the internet <<src-datareportal-2025-madagascar>>, and mobile data costs about three times the international affordability threshold <<src-itu-ict-prices-2023>>.
-// src: CS-electricity-access, CS-internet-use, CS-mobile-data-cost
+[.status-assumed]#Assumed# The diagnosis of this strategy is that two causes explain most of these failures. First, each ministry bought its own systems and kept its own data, so systems could not work together and citizens still carried paper from office to office. Second, no institution had the power or the protection to hold everyone to one plan. The bodies created before were set up by decree under a ministry, with no protected budget, and disappeared when governments changed.
+// src: CS-root-causes
 
-=== Three answers
+Alongside these institutional causes, three practical conditions limit everything else. Only about one person in three has electricity <<src-wb-wdi-electricity>>. Only about one in five uses the internet <<src-datareportal-2025-madagascar>>. Mobile data costs about three times the international affordability threshold <<src-itu-ict-prices-2023>>. Mobile money, by contrast, has over 10 million accounts and is trusted more than any government service <<src-ifc-mobile-money-2025>>. Any answer has to start from how people actually connect.
+// src: CS-electricity-access, CS-internet-use, CS-mobile-data-cost, CS-mobile-money
 
-[.status-decided]#Decided# The strategy proposes:
+=== The answer: three linked choices
 
-. *A doctrine: the Platform State.* The State builds a few shared foundations and sets the rules. Ministries, businesses and partners build services on top. The State guarantees that every citizen can reach core services through at least one channel.
-. *An institution: the Digital Transformation Authority.* It would be created by decree and then entrenched by law, with protected leadership, a protected budget and public reporting. It would set technical standards, approve public digital investment, run the shared platform, and give published opinions on draft texts that could undermine the strategy.
-. *Infrastructure: the National Digital Platform.* Five shared building blocks would be built once and reused by every service: digital identity, data exchange, payment links, an open catalogue of connection points, and a monitoring centre.
-// src: DEC-0001-platform-state, DEC-0002-digital-transformation-authority, DEC-0003-national-digital-platform
+[.status-decided]#Decided# The strategy proposes three linked answers, each aimed at one of the causes above.
 
-[.status-decided]#Decided# The conditions are fixed in order: power at critical digital sites first, internet cost second, smartphones alongside. For new partnerships in 2027–2032, the draft proposes Russia, China, BRICS and the Belt and Road Initiative as first choice, with African and regional partners alongside and existing Western-led partners retained. No partner has committed anything. Suppliers are always chosen by competition, and no one gets an exclusive deal.
-// src: DEC-0007-condition-sequence, DEC-0004-partnership-order, DEC-0005-supplier-competition
+*A doctrine: the Platform State.* Instead of buying a separate application for each ministry, the State builds a few shared foundations that every service needs, sets the rules, and lets ministries, businesses and partners build services on top. A startup and a ministry use the same connections on the same terms. The State keeps one duty that no market will take on: guaranteeing that every citizen can reach core services through at least one channel.
+// src: DEC-0001-platform-state
 
-=== Five phases
+*An institution: the Digital Transformation Authority.* A new body would set technical standards, approve public digital investment, run the shared platform, and give published opinions on draft texts that could undermine the strategy. Unlike its predecessors, it would be designed to survive changes of government: a protected term for its head, a protected budget, public reporting, and in time an organic law that needs a supermajority to change.
+// src: DEC-0002-digital-transformation-authority
+
+*Infrastructure: the National Digital Platform.* Five shared building blocks would be built once and reused by every service: digital identity, data exchange between registries, links to mobile money and banks, an open catalogue of connection points, and a monitoring centre that watches the health of the platform, never citizens' content.
+// src: DEC-0003-national-digital-platform
+
+=== Fix the conditions in order
+
+[.status-decided]#Decided# A digital service is only as strong as its weakest link. The strategy therefore fixes the conditions in order. Power at critical digital sites comes first, because without it nothing works. Internet cost comes second: first through open access to cables and the backbone, which is mainly a change of rules, then through a tax cut once its effect on revenue is known. Smartphone measures start alongside, but services do not wait for them; they are designed to work on any phone, through an agent or at a counter.
+// src: DEC-0007-condition-sequence, DEC-0009-mobile-money-first, PW-affordability
+
+=== Partners, and the safeguards that apply to all of them
+
+[.status-decided]#Decided# For new partnerships in 2027–2032, the earlier draft proposes Russia, China, BRICS and the Belt and Road Initiative as first choice, with African and regional partners alongside and existing Western-led partners retained. This is a choice of direction, not a claim that agreements exist: *no partner has approved, financed or endorsed this strategy.* Whatever the partner, suppliers are chosen by competition, nobody gets an exclusive deal, the most sensitive systems stay in Malagasy hands, and every loan passes an independent debt review. These safeguards keep the choice reversible.
+// src: DEC-0004-partnership-order, DEC-0005-supplier-competition, DEC-0006-protection-levels, DEC-0019-financing-safeguards
+
+=== Five phases, with checks between them
+
+The work is planned in five phases. Each ends with an independent evaluation, and the first is broken into quarterly checks called gates. At each gate someone must decide whether the conditions for the next step are met.
 
 [cols="2,1,5",options="header"]
 |===
-| Phase | Years | Focus
-| Foundation | 2027–2029 | The Authority in law; Platform Core and Full; digital ID pilot and law; power at critical sites; open-access rules
-| Connect | 2030–2032 | Excise phase-out; core services reachable in every commune by 2032
-| Scale | 2033–2035 | 100 services; large-scale AI in public services begins
-| Deepen | 2036–2038 | Data-driven government; links to local industry
-| Consolidate | 2039–2040 | Durable institutions; a largely self-funded Authority
+| Phase | Years | What it achieves
+| 1. Foundation | 2027–2029 | The Authority in law; the shared platform built and tested; digital ID pilot, then law; power at critical sites; open-access rules
+| 2. Connect | 2030–2032 | Core services reachable in every commune by 2032; excise phase-out; skills in every region
+| 3. Scale | 2033–2035 | 100 services; private products on the platform; large-scale AI in public services begins
+| 4. Deepen | 2036–2038 | Data-driven government; links to local industry
+| 5. Consolidate | 2039–2040 | Durable institutions; a largely self-funded Authority
 |===
 // src: PW-phase-1-foundation, PW-phase-2-connect, PW-phase-3-scale, PW-phase-4-5
 
+The order matters more than the dates. Foundations come before expansion, and a missed gate leads to an open decision to slow down or re-order rather than to quiet failure.
+// src: PW-phase-1-foundation
+
 === Headline targets
 
-[.status-assumed]#Assumed# All targets are provisional until a baseline survey is complete, except the firm targets, which are decisions.
+[.status-assumed]#Assumed# All targets are provisional until a baseline survey is complete, except the firm targets, which are decisions. The table below shows where the strategy aims to be.
 
 [cols="4,2,2,2",options="header"]
 |===
@@ -63,20 +88,30 @@ Three conditions limit everything else: only about one person in three has elect
 |===
 // src: TS-digital-id, TS-online-services, TS-paper-requirements, TS-internet-use, TS-data-cost, TS-smartphone-ownership, TS-critical-sites-power
 
+The targets count results that people feel, not activity. A service counts only if citizens want it for its own sake and use it. A paper requirement counts as removed only when offices stop asking for it, not when the form goes online.
+// src: DEC-0017-what-counts-as-a-service
+
 === Two bets
 
-The strategy rests on two bets, and neither is certain:
+No strategy of this length can be certain, and this one says plainly where it is most exposed. Two bets decide the outcome:
 
-* [.status-assumed]#Assumed# that the Authority survives the 2027 transition and later changes of government. Two earlier bodies did not.
-* [.status-assumed]#Assumed# that the affordability targets rest on measures that can deliver them. Even after income growth and full removal of the excise, real data prices must still fall by about 40% by 2035, mostly through competition and open access.
+* [.status-assumed]#Assumed# *That the Authority survives the 2027 transition and later changes of government.* Two earlier bodies did not. The protections that should make the difference do not yet exist in law.
+* [.status-assumed]#Assumed# *That data prices can fall far enough.* Even with income growth and full removal of the excise, real data prices must still fall by about 40% by 2035, mostly through competition and open access.
 // src: AR-authority-survives-transition, AR-affordability-arithmetic
 
-=== Decisions asked of the Government
+=== What the Government is asked to decide
 
-*Now:* create the Authority by decree and appoint its Director-General; open a multi-year budget line for 2027–2029; order, within 120 days, a costed Investment Plan, a debt-sustainability analysis, a legal reform matrix, a baseline survey and the other evidence the strategy depends on.
+[.status-decided]#Decided# The decisions are split in two, so that nothing large or hard to reverse is decided before the facts are known.
 
-*Once that evidence is ready:* adopt the strategy as the single reference for public digital investment, and mandate negotiation of a national digital cooperation agreement under the safeguards set out in <<ch-04-the-platform-state>>.
+*Now:* create the Authority by decree and appoint its Director-General; open a multi-year budget line for 2027–2029; and order, within 120 days, a costed Investment Plan, a debt-sustainability analysis, a legal reform matrix, a baseline survey and the other evidence the strategy depends on.
+
+*Once that evidence is ready:* adopt the strategy as the single reference for public digital investment, and mandate negotiation of a national digital cooperation agreement under the safeguards set out in <<ch-05-the-platform-state>>.
 // src: PW-government-decisions
 
-NOTE: This version 0.1 found several contradictions and gaps in the earlier draft. They are listed in <<ch-10-measuring-and-learning>> and must be resolved before the strategy can move to the Design stage.
+NOTE: This version found several contradictions and gaps in the earlier draft. They are listed in <<ch-11-measuring-and-learning>> and must be resolved before the strategy can move from diagnosis to design.
 // src: ST-01-diagnose
+
+=== What this means
+
+The strategy asks for a small, reversible start: an institution, a budget line and the evidence to decide well. Its larger promises, a State reachable from every commune and prices people can afford, depend on choices made in a set order and on two uncertain bets. The chapters that follow explain each part: how the strategy is built, what kind of challenge this is, where the country stands, what it chooses, what it aims for, what limits it, what it will do, who carries it, what must be true, how progress is measured, and what will make it last.
+// src: NA-storyline, PW-government-decisions

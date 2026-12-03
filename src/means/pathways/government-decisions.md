@@ -8,9 +8,15 @@ verification: pending
 owner: Presidency
 phase: '2027'
 depends_on: [OP-authority-decree, OP-budget-line, OP-investment-plan, OP-debt-sustainability, OP-legal-reform-matrix, OP-baseline-survey, OP-partner-negotiation]
-authoring: ai
+authoring: ai-assisted
 last_reviewed: '2026-12-03'
 ---
+
+## Why
+
+The decisions come in two stages so that nothing large or hard to reverse is decided before the facts are known. Creating the Authority and opening a budget line are needed to start work at all. They are also limited and reversible commitments. Adopting the strategy as the single reference for investment, and negotiating a long-term cooperation agreement, commit money and international relations for years. These wait for the costing, the debt-sustainability analysis, the legal review and the security assessment that Stage 1 orders.
+
+## What
 
 Decisions are sequenced so that large commitments follow the costing, the debt analysis and the legal review.
 

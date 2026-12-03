@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360">
+  <rect x="0" y="0" width="820" height="360" fill="#F8F3EC"/>
+  <!-- year axis: 2027..2040, x = 60 + (year-2027)*52 -->
+  <text x="20" y="62" style="font-family:'Barlow Semi Condensed'" font-size="11" fill="#0F172A">PHASES: what the country does, and when</text>
+  <rect x="60"  y="72" width="154" height="46" rx="4" fill="#C2410C"/>
+  <rect x="216" y="72" width="154" height="46" rx="4" fill="#15803D"/>
+  <rect x="372" y="72" width="154" height="46" rx="4" fill="#0284C7"/>
+  <rect x="528" y="72" width="154" height="46" rx="4" fill="#0F4C81"/>
+  <rect x="684" y="72" width="102" height="46" rx="4" fill="#0F172A"/>
+  <g style="font-family:'Barlow Semi Condensed'" font-size="12" fill="#FFFFFF" font-weight="bold">
+    <text x="70" y="92">1. Foundation</text><text x="226" y="92">2. Connect</text><text x="382" y="92">3. Scale</text><text x="538" y="92">4. Deepen</text><text x="692" y="92">5. Consolidate</text>
+  </g>
+  <g style="font-family:'Barlow Semi Condensed'" font-size="10" fill="#FFFFFF">
+    <text x="70" y="109">Authority, platform, power</text><text x="226" y="109">Every commune, cheaper data</text><text x="382" y="109">More services, AI at scale</text><text x="538" y="109">Data-driven government</text><text x="692" y="109">Lasting institutions</text>
+  </g>
+  <line x1="60" y1="130" x2="786" y2="130" stroke="#0F172A" stroke-width="1"/>
+  <g style="font-family:'Barlow Semi Condensed'" font-size="10" fill="#0F172A" text-anchor="middle">
+    <text x="60" y="144">2027</text><text x="216" y="144">2030</text><text x="372" y="144">2033</text><text x="528" y="144">2036</text><text x="684" y="144">2039</text><text x="786" y="144">2040</text>
+  </g>
+  <!-- gates and evaluations -->
+  <g fill="#B84724">
+    <polygon points="214,124 220,130 214,136 208,130"/>
+    <polygon points="370,124 376,130 370,136 364,130"/>
+    <polygon points="526,124 532,130 526,136 520,130"/>
+    <polygon points="786,124 792,130 786,136 780,130"/>
+  </g>
+  <g style="font-family:'Barlow Semi Condensed'" font-size="10" fill="#B84724">
+    <text x="214" y="160" text-anchor="middle">2029: evaluation +</text>
+    <text x="214" y="172" text-anchor="middle">energy readiness gate</text>
+    <text x="370" y="160" text-anchor="middle">2032: evaluation</text>
+    <text x="370" y="172" text-anchor="middle">(guaranteed floor)</text>
+    <text x="526" y="160" text-anchor="middle">2035: evaluation</text>
+    <text x="760" y="160" text-anchor="middle">2040: evaluation</text>
+  </g>
+  <text x="60" y="190" style="font-family:'Barlow Semi Condensed'" font-size="10" fill="#0F172A">Quarterly milestone gates through Phase 1, and the investment gate for every new public system, run throughout.</text>
+  <!-- stages -->
+  <text x="20" y="226" style="font-family:'Barlow Semi Condensed'" font-size="11" fill="#0F172A">STAGES: how the strategy itself matures and learns (each can be revisited)</text>
+  <g style="font-family:'Barlow Semi Condensed'" font-size="12" font-weight="bold" text-anchor="middle">
+    <rect x="60"  y="238" width="124" height="40" rx="20" fill="#C2410C"/><text x="122" y="263" fill="#FFFFFF">Diagnose</text>
+    <rect x="210" y="238" width="124" height="40" rx="20" fill="#E5D5BE"/><text x="272" y="263" fill="#0F172A">Design</text>
+    <rect x="360" y="238" width="124" height="40" rx="20" fill="#E5D5BE"/><text x="422" y="263" fill="#0F172A">Mobilize</text>
+    <rect x="510" y="238" width="124" height="40" rx="20" fill="#E5D5BE"/><text x="572" y="263" fill="#0F172A">Deliver</text>
+    <rect x="660" y="238" width="124" height="40" rx="20" fill="#E5D5BE"/><text x="722" y="263" fill="#0F172A">Embed</text>
+  </g>
+  <g stroke="#B84724" stroke-width="1.6" fill="#B84724">
+    <line x1="186" y1="258" x2="204" y2="258"/><polygon points="204,254 210,258 204,262"/>
+    <line x1="336" y1="258" x2="354" y2="258"/><polygon points="354,254 360,258 354,262"/>
+    <line x1="486" y1="258" x2="504" y2="258"/><polygon points="504,254 510,258 504,262"/>
+    <line x1="636" y1="258" x2="654" y2="258"/><polygon points="654,254 660,258 654,262"/>
+  </g>
+  <path d="M 722 280 C 722 318, 122 318, 122 284" stroke="#D4A373" stroke-width="1.4" fill="none" stroke-dasharray="4 3"/>
+  <polygon points="118,288 122,280 126,288" fill="#D4A373"/>
+  <text x="422" y="330" style="font-family:'Barlow Semi Condensed'" font-size="10" fill="#0F172A" text-anchor="middle">Evidence that an assumption was wrong sends the affected part back to an earlier stage.</text>
+    <text x="60" y="350" style="font-family:'Barlow Semi Condensed';font-weight:bold" font-size="11" fill="#C2410C">You are here: this edition is in the Diagnose stage; Phase 1 is planned to start in 2027.</text>
+</svg>

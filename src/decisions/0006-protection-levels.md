@@ -8,7 +8,7 @@ verification: pending
 owner: Digital Transformation Authority (proposed)
 date: '2026-11-30'
 depends_on: []
-authoring: ai
+authoring: ai-assisted
 last_reviewed: '2026-12-03'
 ---
 
@@ -39,6 +39,14 @@ Graded protection:
 - **Level 3:** standard open purchasing.
 
 **Sovereign cloud** means Malagasy jurisdiction and law, Malagasy-controlled keys, and no foreign administrator access without legal authorisation. It may be hosted in an audited partner facility, except for Level 1 data.
+
+## Why
+
+Not every system carries the same risk. Applying the strictest rules to everything would make ordinary purchases slow and expensive. Applying light rules to everything would leave the most sensitive systems exposed. Three levels let protection match the harm that a failure or a foreign hold would cause.
+
+Level 1 covers the systems whose loss or capture would let someone impersonate citizens or the State: identity and biometric records, signature roots and keys, and login and payment credentials. For these, custody must stay Malagasy whatever the supplier, because control of keys and administrator rights is control of the system.
+
+"Sovereign cloud" is defined by who holds control (law, keys and administrator access), not only by where the machines sit. That allows audited partner facilities for less sensitive data while keeping the most sensitive data at home.
 
 ## Consequences
 

@@ -8,7 +8,7 @@ verification: pending
 owner: Ministry of the Interior
 date: '2026-11-30'
 depends_on: []
-authoring: ai
+authoring: ai-assisted
 last_reviewed: '2026-12-03'
 ---
 
@@ -25,6 +25,10 @@ Enrol now and legislate later; or legislate first.
 ## Decision
 
 Mass enrolment beyond a capped pilot starts only after the digital ID law is in force, and CMIL is resourced. (Firm target CM-5.)
+
+## Why
+
+Fingerprints and faces cannot be changed once they are collected and shared. If biometric data is gathered on a large scale before a law sets the rules, mistakes cannot be undone. Legislating first is slower, but it is the only order that can be reversed if something goes wrong. A capped pilot under data-protection oversight lets the system be tested without that risk.
 
 ## Consequences
 

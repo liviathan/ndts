@@ -15,7 +15,7 @@
   "properties": {
     "id": {
       "type": "string",
-      "pattern": "^([a-z0-9-]+\\.)?(FR|CS|TS|VB|MT|CO|RC|OP|PW|SH|PT|AR|SU|ST|DEC|GL)-[A-Za-z0-9-]+$"
+      "pattern": "^([a-z0-9-]+\\.)?(FR|CS|TS|VB|MT|CO|RC|OP|PW|SH|PT|AR|SU|ST|DEC|GL|NA)-[A-Za-z0-9-]+$"
     },
     "title": {
       "type": "string",
@@ -38,7 +38,8 @@
         "sustainment",
         "chain",
         "decisions",
-        "glossary"
+        "glossary",
+        "narrative"
       ]
     },
     "status": {

@@ -1,0 +1,264 @@
+// GENERATED from src/ at commit fa22026 by claude-opus-5-5 on 2026-12-03.
+// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md (style: compiler/style-guide.md)
+// Sources: DEC-0001 to DEC-0020 in src/decisions/; OP-authority-split; TS-guaranteed-floor; TS-payment-channels; AR-firm-targets-without-instruments; AR-mobile-money-trust-transfers; RC-first-choice-partners; CS-*; NA-persona
+
+[[ch-05-the-platform-state]]
+== The core choices: a Platform State
+
+[.journey]
+Decisions: the core choices
+
+[.lead]
+What does Madagascar choose to do about it, and why these choices rather than others?
+
+The last chapter ended with a diagnosis. Earlier efforts stalled because ministries bought systems that could not talk to each other, and because no institution had the power or the protection to hold everyone to one plan. Meanwhile, the conditions that make digital services usable (power, affordable data, devices) remain weak. This chapter sets out what the strategy proposes in response. For each choice it explains the problem the choice answers, the alternatives that were set aside, and the price that comes with it.
+// src: CS-root-causes, NA-storyline
+
+[NOTE]
+====
+Every choice in this chapter is [.status-decided]#Decided#: a proposal made on purpose while some facts are still open. *None has yet been adopted by the Government.* Each becomes binding only through the legal instrument named for it. The full records, with their reasoning, are in the <<annex-b-decisions,Decision register>>.
+====
+// src: DEC-0001-platform-state
+
+=== The doctrine: a Platform State
+
+For twenty years the State has acted mainly as a *buyer of applications*. Each ministry bought its own system, kept its own database and hired its own supplier. The result is familiar to anyone who has dealt with the administration: the same information is asked for again and again, and citizens carry paper from one office to another because the offices cannot see each other's records.
+// src: CS-root-causes, DEC-0001-platform-state
+
+The strategy considered three ways out. The first was to continue digitising ministry by ministry, with better coordination. It was set aside because coordination without a shared base, and without power over spending, is what the earlier waves already tried. The second was one large central system run by the State. It would end fragmentation, but at the price of one very large project, one point of failure and one supplier with great power over the State. It would also take services away from the ministries that know their users best.
+// src: DEC-0001-platform-state
+
+The strategy chooses a third way: the *Platform State*. The State builds a small number of shared foundations that every service needs, and sets the rules. Ministries, businesses, startups and partners then build services on top of them. An everyday comparison helps. The State builds and maintains the roads, sets the highway code and licenses drivers. It does not drive every vehicle. In the same way, it builds the shared digital roads and rules, and leaves most of the traffic to others.
+// src: DEC-0001-platform-state
+
+"One platform" therefore means one national set of common standards and connection points, not one giant computer system. Seven principles hold the doctrine together. Each is short, and each answers a lesson from the past.
+
+. *Provide, don't monopolise.* The State provides infrastructure and rules; it need not be the only builder of services.
+. *Build once, use many times.* Identity, payment, record lookup, notification and signature are built once and reused, instead of being rebuilt in every ministry.
+. *Open by default.* A startup and a ministry use the same connections on the same terms, so nobody owns the platform through a private deal.
+. *The same law for every builder.* Data protection, cybersecurity, accessibility and the right to complain bind the State, businesses and partners alike.
+. *The State guarantees the floor.* Where the market will not serve, for example in remote areas or for people with disabilities, the State delivers directly.
+. *Central foundations, local delivery.* Standards and identity are national; delivery sits with regions, communes and agents who know their area.
+. *Ministries are the first users.* If the administration itself does not trust and use the platform, nobody else will.
+// src: DEC-0001-platform-state
+
+The doctrine also sets the central promise of the strategy, the *guaranteed floor*. By 2032 every commune should be able to reach core services through at least one channel people can actually use. That promise is examined in <<ch-06-where-we-are-going>>.
+// src: DEC-0001-platform-state, TS-guaranteed-floor
+
+=== An institution built to last: the Digital Transformation Authority
+
+A doctrine needs a guardian. Madagascar has created central digital bodies before. CDEG and ANRE were both set up by decree under a ministry, with no protected budget or leadership, and both disappeared when governments changed. A fourth body built the same way would very likely meet the same end. So the question is not whether to have a central body. It is what would make this one last.
+// src: DEC-0002-digital-transformation-authority, CS-root-causes
+
+Two other options were set aside. Strengthening the ministry in charge of digital would not solve the problem: a ministry changes with each government, struggles to hold other ministries to a standard, and has received under 0.5% of the State budget. A coordination committee would have no power over what ministries buy, which was the core failure.
+// src: DEC-0002-digital-transformation-authority, CS-ict-funding
+
+The strategy therefore proposes a new *Digital Transformation Authority*. It would start by decree and later be entrenched by an organic law, a law that needs a supermajority to change. Each of its design features answers a specific earlier failure, as the table shows.
+
+[cols="1,1",options="header"]
+|===
+| What failed before | What is proposed now
+| Bodies created by decree vanished with governments | Start by decree, then entrench by an organic law
+| Heads changed with each government | A single non-renewable five-year term for the Director-General, removable only for cause, approved by a parliamentary supermajority
+| No power over what ministries bought | An investment gate: no new public digital system is funded without the Authority's architecture approval
+| Failure was quiet | Quarterly public reporting and a public dashboard
+| Staff turnover of up to 70% | Pay bands that can compete for skilled staff
+| No say over policies that undermined the plan | Mandatory referral of draft texts in scope, with a published opinion
+|===
+// src: DEC-0002-digital-transformation-authority, DEC-0014-investment-gate, CS-staff-turnover
+
+The Authority is kept deliberately narrow, so that it does not compete with ministries for policy. It has four functions only: deciding technical standards, running the investment gate, publishing opinions on draft texts, and drafting legislation when instructed. Policy stays with the President, the Government, Parliament and the responsible ministries. Inside the Authority, the office that sets standards and approves investment is separate from the team that builds and runs the platform, and it answers to an independently chaired board. That way the builder cannot approve its own spending.
+// src: DEC-0002-digital-transformation-authority, OP-authority-split
+
+==== The investment gate
+
+The investment gate is the Authority's most important tool, and the most direct answer to the "buyer of applications" problem. Voluntary standards have been tried and ignored. When approval is tied to funding, a system that does not meet the standards does not get paid for. Every proposal passes twelve checks: fit with the architecture, a named owner, user need and value, funding, power readiness, inclusion, and fit with the partnership safeguards. [.status-assumed]#Assumed# A gate can also become a queue. Several measures guard against that: pre-approved reference designs offer a fast route, decisions have a 30-day deadline, and an independent panel hears appeals.
+// src: DEC-0014-investment-gate, OP-investment-gate, AR-ministries-adopt-standards
+
+==== Referral of draft texts
+
+Earlier plans could be undone by a decree or a tax measure drafted elsewhere in government, with nobody asked to assess its effect. Under the proposal, draft texts in scope are referred to the Authority, which publishes a reasoned opinion within 30 days; silence counts as no objection. In a serious conflict, the draft goes to the President, who decides within 15 days whether to proceed, amend or pause.
+// src: DEC-0015-policy-referral
+
+The power is limited on purpose. Independent regulators, tax measures and security measures are consulted but cannot be suspended. Emergencies proceed at once, and Parliament's own process is never suspended. The Authority can raise the alarm in public, but it cannot govern. [.status-unknown]#Unknown# Whether a decree can require referral across ministries, and who arbitrates under the new constitution, must be confirmed by the Ministry of Justice and the Presidency.
+// src: DEC-0015-policy-referral
+
+=== The shared foundations: the National Digital Platform
+
+Without shared building blocks, every new service has to solve the same problems again. Who is this person? How do they pay? What does the State already know about them? Each ministry builds its own answer, and that is how the country ended up with systems that cannot talk to each other. Buying one vendor's complete suite would avoid the rebuilding, but it would tie the State to one supplier's product, prices and timetable.
+// src: DEC-0003-national-digital-platform
+
+The strategy instead proposes five shared building blocks, owned by the State, run by the Authority and governed by law. They were chosen because almost every service needs them, and because they are where duplication costs most.
+
+[cols="2,5",options="header"]
+|===
+| Building block | What it does
+| Digital identity | One identity for citizens and businesses, with three levels of checking, from a code sent by text message to a fingerprint or face match
+| Data exchange (Rahaka) | Links government registries so citizens give information once; each registry stays with the ministry that owns it
+| Payment links | Connect public services to mobile money, banks and agents; the State runs no payment switch, and the Central Bank regulates
+| Open connection catalogue | Published, documented connection points (APIs) that outside builders can use on published terms
+| Monitoring centre | Tracks the platform's health, use, incidents and power, with a public dashboard; never citizens' content
+|===
+// src: DEC-0003-national-digital-platform
+
+Two features of this design matter as much as the blocks themselves. First, the platform is built in layers: services, building blocks, standards and rules, infrastructure. Any service, supplier or standard can then be replaced without rebuilding the rest. Second, the boundaries are deliberate. Registries stay with their owners, the Central Bank keeps payment regulation, and the monitoring centre watches the platform, not the people who use it.
+// src: DEC-0003-national-digital-platform
+
+The platform will be delivered in two stages that can be checked. *Platform Core*, targeted for the fourth quarter of 2027, is accepted only when it passes ten tests. *Platform Full*, targeted for the end of 2028, puts all five blocks into production.
+// src: DEC-0003-national-digital-platform
+
+Existing systems are not ripped out. Throwing away systems that work would waste money and interrupt services, while leaving everything as it is would keep the fragmentation. Each system is therefore audited against the published standards, and the audit itself is published. Systems that meet the standards are connected, those that partly meet them are upgraded, and those that cannot are retired. The cost is an architecture that will never be perfectly clean. The benefit is that no working service is broken for the sake of tidiness.
+// src: DEC-0010-managed-migration
+
+==== Built to survive a bad day
+
+A national platform must keep running when things go wrong. Today both State data centres are in the Antananarivo area, and the country has one main internet exchange point. A single flood, cyclone or power failure in the capital region could take the whole core offline, and every service built on it with it. The strategy therefore plans a disaster-recovery site outside the capital. It would be on a different power feeder, outside the flood basin and the cyclone corridor, and served by two independent fibre routes. A second internet exchange point is planned too. Critical sites are designed to keep running when the grid fails. Before Platform Core is accepted, its recovery plan must have been tested and the decision on the recovery site signed.
+// src: OP-disaster-recovery-site, CS-internet-resilience, TS-platform-core
+
+=== Designing for how people actually connect
+
+Designing first for the smartphone would mean designing for a minority. About one person in three owns one, and most people covered by 4G do not use mobile internet. Mobile money, by contrast, works on any phone through simple menus and is already trusted by millions. Starting where people already are is cheaper and reaches more of them.
+// src: DEC-0009-mobile-money-first, CS-smartphone-ownership, CS-coverage-usage-gap, CS-mobile-money
+
+So services are designed first for the mobile-money user. They use phone menus that work without internet (known as USSD), text messages, agents and light applications. Richer smartphone experiences are added on top for those who can use them. The rule is not that every service must work on a basic phone, since some cannot. It is that *every essential service must have at least one channel a person can actually use*. Five deployment tiers apply this to geography, from the capital, with web and apps, to remote areas served by mobile outreach and satellite access points.
+// src: DEC-0009-mobile-money-first, OP-commune-tiering
+
+[.status-assumed]#Assumed# This choice rests on an untested bet: that the trust people place in mobile money will carry over to government services offered the same way. The payments pilot and the first services will test it.
+// src: AR-mobile-money-trust-transfers
+
+The strategy also has to decide what counts as a "service", because the answer changes what gets built. If every form put online counts as progress, the numbers rise while citizens still queue for certificates, now printed from a website. The strategy separates three things. *Services* give the citizen something they want for its own sake, such as a pension, a birth registration or a land title. *Paper requirements* exist only because an office wants proof, such as a certificate of residence or a copy of a birth certificate. *Obligations*, such as filing taxes, are duties to society.
+// src: DEC-0017-what-counts-as-a-service
+
+A service must pass three tests. *Purpose*: would the citizen want it if no office required it? *Fact*: does it create or change a right, a resource or a legal fact? *Once-only*: would it still exist if registries were perfectly connected? A birth registration passes all three; a copy of a birth certificate fails. The rule follows: *paper requirements are removed, not put online.*
+// src: DEC-0017-what-counts-as-a-service
+
+The services themselves stay with the ministries that know their users. They are grouped into ten families according to what the citizen gets, and each family has an owner ministry. The table shows the families. Read it as a map of who is responsible, not as a list of projects.
+
+[cols="1,4,4,3",options="header"]
+|===
+| # | Family and citizen outcome | Examples | Owner
+| 1 | *Legal identity and civil status:* legal existence and recognition | Birth registration, digital ID, civil records | Interior, Justice
+| 2 | *Income and social protection:* money received, relief in crisis | Pensions, cash transfers, disaster relief | Social Protection, Interior
+| 3 | *Health and wellbeing:* care received, illness prevented | Patient records, vaccination, telemedicine | Health
+| 4 | *Learning and skills:* education, credentials, employability | School enrolment, exam results, skills credentials | Education, Labour
+| 5 | *Land and property:* secure tenure and investment | Land titles, property transfer | Land, Interior
+| 6 | *Safety and justice:* protection and redress | Police reports, court case tracking, legal aid | Justice, Interior, Defence
+| 7 | *Business and livelihoods:* legal operation, trade and finance | Company registration, business licences | Trade, Finance
+| 8 | *Farming, fisheries and natural resources:* productive livelihood, sustainable use | Farmer registration, subsidies, traceability | Agriculture, Mining, Environment
+| 9 | *Mobility and tourism:* movement, visits, transport | Driving licences, vehicle registration, e-visa | Transport, Tourism, Interior
+| 10 | *Urban services and utilities:* local services delivered | Water bills, waste collection, service requests | Interior, Energy, Water
+|===
+// src: DEC-0017-what-counts-as-a-service, SH-line-ministries
+
+Two things sit outside the families. Obligations, such as tax filing, are made as easy as possible but do not count as services. The platform's own functions (identity, data exchange, payment links, the catalogue and monitoring) are tools of the State, not services to citizens. The Authority admits a project to the national portfolio only if it passes the three tests, meets the standards and has a named owner. That rule alone prevents much of the duplication of the past, where two ministries could build the same thing and nobody owned the result. Some items in the earlier draft, such as a cadastre look-up, business licences or even the digital ID itself, may fail the tests; the service catalogue will rule on each.
+// src: DEC-0017-what-counts-as-a-service, OP-service-catalogue
+
+.Hanta (illustrative): what the design choices would change
+====
+Under this design, Hanta would not need a smartphone to deal with the State. Services in her commune are planned for phone menus, text messages, agents and mobile outreach. A payment due to her could arrive in her mobile-money account, or be paid in cash by an agent. Once the requirement is removed, the office that once sent her home for a certificate of residence would look up the registry instead.
+====
+// src: NA-persona, DEC-0009-mobile-money-first, OP-commune-tiering, TS-payment-channels, OP-paper-elimination
+
+=== Conditions first, showcases later
+
+A digital service is a chain. Its links are a powered site, an affordable connection, a device in the citizen's hand, and the service itself, and it is only as strong as its weakest link. In Madagascar today about one person in three has electricity, mobile data costs about three times the international affordability threshold, and about one person in three owns a smartphone. Building more services on top of these weak links would add little: a service that cannot stay switched on, or that people cannot afford to use, changes nobody's life.
+// src: DEC-0007-condition-sequence, CS-electricity-access, CS-mobile-data-cost, CS-smartphone-ownership
+
+Doing everything at once sounds faster, but it spreads scarce money and staff thinly across problems that depend on each other. The strategy therefore fixes the conditions in a set order. *Power comes first*, because without it nothing works, not even the platform itself. *Internet cost comes second.* Its first and largest step is a change of rules, open access to cables and the national backbone, which costs the State little. The tax cut follows in Phase 2, once its effect on revenue is known, because taxes alone can move prices only a little. *Smartphone measures start alongside*, but services do not wait for them: they are designed for any phone, an agent or a counter.
+// src: DEC-0007-condition-sequence, PW-affordability
+
+The same reasoning applies to artificial intelligence (AI) and smart cities. These are tempting because they are visible and modern. But AI is only as useful as the data, identity, power and connectivity beneath it. A showcase launched before those exist tends to become an expensive demonstration that cannot scale and is not maintained, and robots or drones bought without spare parts, training and safety rules soon stop working. So Phase 1 lays the ground for AI rather than deploying it: an ethics charter, data governance, skills and small pilots. Large-scale AI in public services waits until Phase 3, and robots, advanced chips and smart-city showcases wait until Phases 4 and 5.
+// src: DEC-0008-foundations-before-showcases
+
+The price of this order is real: fewer ribbon-cutting launches in the first years. The strategy accepts it, and offsets it with three to five high-volume flagship services that citizens can use early. These conditions are also necessary but not sufficient. Identity, law, security, skills, financing, data protection, political continuity and public take-up also decide the outcome.
+// src: DEC-0007-condition-sequence, DEC-0008-foundations-before-showcases
+
+=== Firm rules
+
+Most targets in this strategy will be adjusted once the baseline survey is done. Eight are different. They are *firm*: rules the strategy does not renegotiate when new data arrives, because they protect people or the logic of the plan itself. The table lists them with the legal instrument that would make each binding.
+
+[cols="1,6,3",options="header"]
+|===
+| Ref | Rule | Instrument
+| CM-1 | Core services reachable through at least one accessible channel in every commune by 2032 | none yet
+| CM-2 | Every public payment supports a digital channel and an assisted cash channel by 2030 | none yet
+| CM-3 | Public digital services usable without a bank account by 2030 | none yet
+| CM-4 | No essential service denied for lack of a digital ID | ID pilot decree, then ID law
+| CM-5 | Mass enrolment only after the digital ID law is in force | Digital ID law
+| CM-6 | No service scaled to a site before it meets the power standard | Power mandate
+| CM-7 | No new public digital system funded without architecture approval | Authority decree, then organic law
+| CM-8 | No in-scope draft text adopted without referral to the Authority | Authority decree, then organic law
+|===
+// src: TS-guaranteed-floor, TS-payment-channels, DEC-0011-no-denial-for-lack-of-id, DEC-0012-legal-basis-before-mass-enrolment, DEC-0013-power-before-expansion, DEC-0014-investment-gate, DEC-0015-policy-referral
+
+Three of these rules have a common thread: they protect people while the system grows. About 40% of adults have no birth certificate, and identity systems elsewhere have excluded the very people who most need services. So no essential service can be refused for lack of a digital ID, and emergency relief never waits for one. Fingerprints and faces cannot be changed once collected and shared. So mass enrolment waits for a law, and a capped pilot under data-protection oversight tests the system first. And a service that stops every time the power fails teaches people not to rely on it. So no service is expanded to a site before the site has reliable power.
+// src: DEC-0011-no-denial-for-lack-of-id, DEC-0012-legal-basis-before-mass-enrolment, DEC-0013-power-before-expansion, CS-birth-registration-gap
+
+[.status-unknown]#Unknown# Three of the firm rules have no legal instrument identified yet. Until they do, they rest on goodwill.
+// src: AR-firm-targets-without-instruments
+
+=== Rights that bind the State
+
+A platform that can identify every citizen, see every public transaction and monitor networks is powerful. Power of this kind can be misused, by this government or a later one. General law has not been enough: the 2014 data-protection law exists but is rarely enforced. The strategy therefore builds specific limits into the platform and its laws:
+
+* other proof of identity is always accepted, an ID is never required for emergency relief, and enrolment does not require a birth certificate where other evidence exists;
+* biometric data is held in Madagascar and audited every year, and citizens can see a log of who has looked at their data;
+* a complaint channel with deadlines, and a right to correct one's data;
+* the monitoring centre watches platform health, never the content of communications; using its logs requires legal authorisation, and the data-protection commission (CMIL) audits them;
+* *the platform will have no capability to shut down or throttle internet or mobile services*, and any lawful restriction by another authority must be set in law, necessary, proportionate, time-limited, published and open to review;
+* human review of algorithmic decisions that affect rights, under an AI ethics charter enforced by CMIL.
+// src: DEC-0018-rights-safeguards, DEC-0011-no-denial-for-lack-of-id, CS-legal-framework
+
+The refusal to build a shutdown capability follows a simple principle: what is not built cannot be switched on. Trust is also practical. People who fear the State will not enrol or use its services. Most of these safeguards are still proposals without a legal instrument, and CMIL's budget and staffing are a precondition for enrolment beyond the pilot.
+// src: DEC-0018-rights-safeguards
+
+=== Partners and sovereignty
+
+Madagascar needs financing, equipment, technology and training at scale, above all for power and connectivity. For new digital partnerships in 2027–2032, the earlier draft proposes Russia, China, BRICS (including its New Development Bank) and the Belt and Road Initiative as first choice. It argues that these partners can offer such support at a scale and on terms that fit the country's priorities, and gives local-currency lending and turnkey solar-plus-battery systems as examples. African and regional partners are proposed alongside, because they face similar conditions, are building shared digital systems at a similar scale, and are the natural market for Madagascar's digital exports later on. Western-led partners, who built much of what exists today, are retained for existing projects, specific needs and as a fallback.
+// src: DEC-0004-partnership-order, RC-first-choice-partners, RC-regional-partners
+
+This edition records the proposed order; it does not endorse or criticise it. It is a choice of direction, not a claim that agreements exist: *no partner has approved, financed or endorsed this strategy.*
+// src: DEC-0004-partnership-order
+
+[NOTE]
+====
+This is a politically significant choice, with risks for sanctions exposure and for ongoing programmes. Reviewers are invited to challenge it with evidence. <<ch-08-what-we-will-do>> sets out the alternative pathway if the route changes.
+====
+// src: DEC-0004-partnership-order, AR-partner-financing
+
+What keeps the choice safe is that the same safeguards apply to every partner, whatever its origin.
+
+*Suppliers are chosen by competition.* Choosing partner countries is a legitimate act of foreign policy. Giving a contract to a company because of its nationality is different: it would bring back the supplier lock-in that made earlier systems expensive and hard to change. So at least two alternatives are compared before any commitment, and there are no exclusive or sole-source contracts. Open standards keep suppliers replaceable, and every critical layer has a pre-evaluated fallback provider. Every contract has an exit plan, and no supplier may hold more than a set share of a critical layer (50% is proposed). The cost is slower procurement. The benefit is that no supplier, from any country, can hold the State hostage.
+// src: DEC-0005-supplier-competition
+
+*The most sensitive systems stay in Malagasy hands.* Not every system carries the same risk, so protection is graded in three levels. Level 1 covers the systems whose loss or capture would let someone impersonate citizens or the State: identity and biometric databases, signature roots and keys, login and payment credentials, and the administration of the monitoring centre. These stay in Malagasy custody, with no foreign administrator rights or keys, source code in escrow and annual independent audits. *Sovereign cloud* is defined by who holds control (law, keys and administrator access), not only by where the machines sit.
+// src: DEC-0006-protection-levels
+
+*Every loan is checked, whoever the lender.* Debt taken on to build infrastructure must be repaid, and dependence on one lender can turn into pressure. So no financing is accepted without an independent debt-sustainability review, published terms and a value-for-money assessment. Contracts are paid in stages, with the right to terminate. Alternative lenders are pre-qualified, so that a financing freeze leads to a substitute rather than a restart. Sanctions exposure is reviewed before signature. And no more than half of Phase 1 external financing may come from any single country (proposal).
+// src: DEC-0019-financing-safeguards
+
+=== What Madagascar will not do
+
+A strategy that never says no is a wish list. Writing the refusals down makes the trade-offs visible, gives the Authority firm grounds to decline requests, including from powerful actors, and lets citizens and Parliament check that the strategy is kept. Each refusal mirrors a choice made above. Madagascar will not:
+
+* fund a ministry system that bypasses the shared platform;
+* accept closed formats where an open standard exists;
+* depend on a single supplier, country or lender for a critical system, or grant exclusive deals;
+* accept any financing without an independent debt review and published terms;
+* host other countries' State data before its own foundations are secure;
+* turn paper requirements into online requirements;
+* expand a service to a site without reliable power;
+* treat internet affordability as someone else's problem;
+* launch AI or smart-city showcases before the foundations exist, or buy robots or drones without maintenance, spare parts, training and safety rules;
+* adopt a conflicting law without the Authority's opinion and published reasons.
+// src: DEC-0020-what-madagascar-will-not-do
+
+=== Strategy and budget are separate
+
+This strategy sets direction, rules and responsibilities. It is not a spending commitment. A strategy should last for many years, while an investment plan must change with public finances, financing offers, delivery capacity and technology. Combining them would make the strategy financially premature and hard to keep up to date, and would turn every price change into a strategy change. A separate, costed *Investment Plan*, prepared within 120 days of approval, will set programmes, costs, schedules and funding. Decisions that depend on cost wait for it.
+// src: DEC-0016-strategy-and-investment-plan
+
+=== What this means
+
+The strategy's answer to two decades of stalled reform has three parts. A doctrine makes the State a builder of shared foundations rather than a buyer of separate applications. An institution, protected against the fate of its predecessors, guards those foundations through standards, an investment gate and public reporting. A platform of five shared building blocks is designed for the phones people actually have. Firm rules protect people while the system grows. The same safeguards apply to every partner, and the conditions are fixed in order, power first. The next chapter turns these choices into targets: what will be different, for whom, and by when.
+// src: DEC-0001-platform-state, DEC-0002-digital-transformation-authority, DEC-0003-national-digital-platform, DEC-0007-condition-sequence

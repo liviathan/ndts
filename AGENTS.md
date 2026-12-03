@@ -30,6 +30,7 @@ An open-source National Digital Transformation Strategy for Madagascar. `src/` (
 Follow `compiler/README.md` exactly. In short:
 - `src/outline.yml` defines the reader's chapters and which source files feed each one;
 - write one AsciiDoc file per chapter in `build/<lang>/chapters/`;
+- follow `compiler/style-guide.md`, which is binding: explain, give reasons, use the chapter shape and the persona rules;
 - add no facts that are not in `src/`;
 - keep status markers and source references;
 - record the source commit in the chapter header comment.

@@ -7,7 +7,8 @@ An LLM "compiles" the Markdown sources into the AsciiDoc document readers see. T
 - `src/outline.yml`: chapters, their purpose and the source paths that feed each one.
 - The source files listed there (front matter + body).
 - `src/evidence/sources.yml`: for citations.
-- `compiler/style-guide.md`: voice and formatting.
+- `compiler/style-guide.md`: the writing style (audience, chapter shape, section pattern, persona rules, length). It is binding.
+- `src/narrative/`: the method primer, the storyline and the persona. They are included as sources for every chapter.
 - Only for `build/<lang>/` where `<lang>` is not `en`: the matching files under `i18n/<lang>/`.
 
 The compiler must not read `model/` or any file outside the inputs above.
@@ -31,7 +32,7 @@ Each generated file starts with a header comment:
 
 ## Rules
 
-1. **No new substance.** Every fact, number, date, target, owner and decision in the output comes from a source file. The compiler may connect, order and explain. It may not add facts.
+1. **No new substance, plenty of explanation.** Every fact, number, date, name, target, owner and decision in the output comes from a source file. The compiler is expected to connect, order and *explain*: define terms, give the reasons found in `src/`, draw out consequences, signpost and recap, and use the illustrative persona from `src/narrative/persona.md`. Section 2 of `style-guide.md` draws the line between the two.
 2. **Statuses stay visible.** Render a claim that is `assumed`, `unknown` or `decided` with its marker (see the style guide). `known` claims carry their citation.
 3. **Cite by key.** Write citations as `<<src-KEY>>` cross-references to the Sources annex, which is generated from `sources.yml`.
 4. **Trace.** Add each source id as an AsciiDoc anchor comment next to the paragraph it supports (`// src: CS-energy-access`), so reviewers can trace every paragraph back to its source.

@@ -8,7 +8,7 @@ verification: pending
 owner: CMIL with the Authority
 date: '2026-11-30'
 depends_on: []
-authoring: ai
+authoring: ai-assisted
 last_reviewed: '2026-12-03'
 ---
 
@@ -37,6 +37,12 @@ Specific safeguards:
 - **Algorithms and oversight:**
   - human review of algorithmic decisions that affect rights;
   - a mandatory Authority opinion and CMIL consultation on texts that affect these safeguards.
+
+## Why
+
+A platform that can identify every citizen, see every transaction and monitor every network is powerful. Power of this kind can be misused, by this government or a later one. General law has not been enough: the 2014 data-protection law exists but is rarely enforced. Building specific limits into the platform and its laws makes misuse harder and visible.
+
+The refusal to build a shutdown capability works on the same principle: what is not built cannot be switched on. Trust is also practical. People who fear the State will not enrol or use its services.
 
 ## Consequences
 
