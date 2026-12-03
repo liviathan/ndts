@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="400" viewBox="0 0 820 400">
+  <rect x="0" y="0" width="820" height="400" fill="#F8F3EC"/>
+  <rect x="20" y="44" width="780" height="40" rx="4" fill="#0F172A"/>
+  <text x="34" y="69" style="font-family:'Barlow Semi Condensed';font-weight:bold" font-size="13" fill="#FFFFFF">FRAME · What kind of challenge is this?</text>
+  <text x="786" y="69" style="font-family:'Barlow Semi Condensed'" font-size="11" fill="#E5D5BE" text-anchor="end">Chapter 4</text>
+  <g style="font-family:'Barlow Semi Condensed'">
+    <text x="20" y="108" font-size="12" font-weight="bold" fill="#0284C7">DIRECTION · where we are and where we are going</text>
+    <text x="20" y="208" font-size="12" font-weight="bold" fill="#15803D">MEANS · how we get there</text>
+    <text x="20" y="308" font-size="12" font-weight="bold" fill="#C2410C">PEOPLE AND DURABILITY · who makes it happen, and how it lasts</text>
+  </g>
+  <rect x="20" y="116" width="189" height="68" rx="4" fill="#E0F2FE" stroke="#0F4C81" stroke-width="1.2"/>
+  <text x="30" y="138" style="font-family:'Barlow Semi Condensed';font-weight:bold" font-size="12.5" fill="#0F4C81">1 Current state</text>
+  <text x="30" y="157" style="font-family:'Barlow Semi Condensed'" font-size="11" fill="#0F172A">Where do we stand?</text>
+  <text x="30" y="174" style="font-family:'Barlow Semi Condensed'" font-size="10" fill="#0F4C81">Ch. 5</text>
+  <rect x="217" y="116" width="189" height="68" rx="4" fill="#E0F2FE" stroke="#0F4C81" stroke-width="1.2"/>
+  <text x="227" y="138" style="font-family:'Barlow Semi Condensed';font-weight:bold" font-size="12.5" fill="#0F4C81">2 Target states</text>
+  <text x="227" y="157" style="font-family:'Barlow Semi Condensed'" font-size="11" fill="#0F172A">Where are we going?</text>
+  <text x="227" y="174" style="font-family:'Barlow Semi Condensed'" font-size="10" fill="#0F4C81">Ch. 7</text>
+  <rect x="414" y="116" width="189" height="68" rx="4" fill="#E0F2FE" stroke="#0F4C81" stroke-width="1.2"/>
+  <text x="424" y="138" style="font-family:'Barlow Semi Condensed';font-weight:bold" font-size="12.5" fill="#0F4C81">3 Value</text>
+  <text x="424" y="157" style="font-family:'Barlow Semi Condensed'" font-size="11" fill="#0F172A">Who gains, who pays?</text>
+  <text x="424" y="174" style="font-family:'Barlow Semi Condensed'" font-size="10" fill="#0F4C81">Ch. 7</text>
+  <rect x="611" y="116" width="189" height="68" rx="4" fill="#E0F2FE" stroke="#0F4C81" stroke-width="1.2"/>
+  <text x="621" y="138" style="font-family:'Barlow Semi Condensed';font-weight:bold" font-size="12.5" fill="#0F4C81">4 Metrics and triggers</text>
+  <text x="621" y="157" style="font-family:'Barlow Semi Condensed'" font-size="11" fill="#0F172A">How will we know?</text>
+  <text x="621" y="174" style="font-family:'Barlow Semi Condensed'" font-size="10" fill="#0F4C81">Ch. 12</text>
+  <rect x="20" y="216" width="189" height="68" rx="4" fill="#FFFFFF" stroke="#15803D" stroke-width="1.2"/>
+  <text x="30" y="238" style="font-family:'Barlow Semi Condensed';font-weight:bold" font-size="12.5" fill="#15803D">5 Constraints</text>
+  <text x="30" y="257" style="font-family:'Barlow Semi Condensed'" font-size="11" fill="#0F172A">What limits us?</text>
+  <text x="30" y="274" style="font-family:'Barlow Semi Condensed'" font-size="10" fill="#15803D">Ch. 8</text>
+  <rect x="217" y="216" width="189" height="68" rx="4" fill="#FFFFFF" stroke="#15803D" stroke-width="1.2"/>
+  <text x="227" y="238" style="font-family:'Barlow Semi Condensed';font-weight:bold" font-size="12.5" fill="#15803D">6 Resources</text>
+  <text x="227" y="257" style="font-family:'Barlow Semi Condensed'" font-size="11" fill="#0F172A">What can we draw on?</text>
+  <text x="227" y="274" style="font-family:'Barlow Semi Condensed'" font-size="10" fill="#15803D">Ch. 8</text>
+  <rect x="414" y="216" width="189" height="68" rx="4" fill="#FFFFFF" stroke="#15803D" stroke-width="1.2"/>
+  <text x="424" y="238" style="font-family:'Barlow Semi Condensed';font-weight:bold" font-size="12.5" fill="#15803D">7 Operations</text>
+  <text x="424" y="257" style="font-family:'Barlow Semi Condensed'" font-size="11" fill="#0F172A">What can be done?</text>
+  <text x="424" y="274" style="font-family:'Barlow Semi Condensed'" font-size="10" fill="#15803D">Ch. 9</text>
+  <rect x="611" y="216" width="189" height="68" rx="4" fill="#FFFFFF" stroke="#15803D" stroke-width="1.2"/>
+  <text x="621" y="238" style="font-family:'Barlow Semi Condensed';font-weight:bold" font-size="12.5" fill="#15803D">8 Pathways</text>
+  <text x="621" y="257" style="font-family:'Barlow Semi Condensed'" font-size="11" fill="#0F172A">In what order?</text>
+  <text x="621" y="274" style="font-family:'Barlow Semi Condensed'" font-size="10" fill="#15803D">Ch. 9</text>
+  <rect x="20" y="316" width="189" height="68" rx="4" fill="#FFFFFF" stroke="#B84724" stroke-width="1.2"/>
+  <text x="30" y="338" style="font-family:'Barlow Semi Condensed';font-weight:bold" font-size="12.5" fill="#B84724">9 Ownership</text>
+  <text x="30" y="357" style="font-family:'Barlow Semi Condensed'" font-size="11" fill="#0F172A">Who answers for what?</text>
+  <text x="30" y="374" style="font-family:'Barlow Semi Condensed'" font-size="10" fill="#B84724">Ch. 10</text>
+  <rect x="217" y="316" width="189" height="68" rx="4" fill="#FFFFFF" stroke="#B84724" stroke-width="1.2"/>
+  <text x="227" y="338" style="font-family:'Barlow Semi Condensed';font-weight:bold" font-size="12.5" fill="#B84724">10 People in transition</text>
+  <text x="227" y="357" style="font-family:'Barlow Semi Condensed'" font-size="11" fill="#0F172A">What must change?</text>
+  <text x="227" y="374" style="font-family:'Barlow Semi Condensed'" font-size="10" fill="#B84724">Ch. 10</text>
+  <rect x="414" y="316" width="189" height="68" rx="4" fill="#FFFFFF" stroke="#B84724" stroke-width="1.2"/>
+  <text x="424" y="338" style="font-family:'Barlow Semi Condensed';font-weight:bold" font-size="12.5" fill="#B84724">11 Assumptions and risks</text>
+  <text x="424" y="357" style="font-family:'Barlow Semi Condensed'" font-size="11" fill="#0F172A">What must be true?</text>
+  <text x="424" y="374" style="font-family:'Barlow Semi Condensed'" font-size="10" fill="#B84724">Ch. 11</text>
+  <rect x="611" y="316" width="189" height="68" rx="4" fill="#FFFFFF" stroke="#B84724" stroke-width="1.2"/>
+  <text x="621" y="338" style="font-family:'Barlow Semi Condensed';font-weight:bold" font-size="12.5" fill="#B84724">12 Sustainment</text>
+  <text x="621" y="357" style="font-family:'Barlow Semi Condensed'" font-size="11" fill="#0F172A">How does it last?</text>
+  <text x="621" y="374" style="font-family:'Barlow Semi Condensed'" font-size="10" fill="#B84724">Ch. 13</text>
+</svg>

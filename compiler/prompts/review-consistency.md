@@ -1,12 +1,19 @@
-# Prompt: review the compiled document for consistency
+# Prompt: review the compiled document
 
-Read all of `build/{{lang}}/` together with `src/`. Report, as a list with file and line:
+Read the whole of `build/<lang>/` against `src/` and `compiler/style-guide.md`. Report, with file and line:
 
-1. Facts in `build/` that do not come from any source file. This is the most serious finding.
-2. Status markers that were lost: an `assumed`, `unknown` or `decided` source rendered as plain fact.
-3. Numbers that differ between chapters, or between a chapter and its source.
-4. Targets without a floor or an owner, operations missing from every pathway, or groups named in stakeholders but absent from people transition.
-5. Chapters whose stated purpose is not met.
-6. Acronyms that are used but not in the glossary.
+**Substance**
+1. Any fact, number, date or name in `build/` that is not in `src/`.
+2. Any `assumed`, `unknown` or `decided` claim whose status marker was dropped.
+3. Any number that differs between chapters, or between a chapter and the annexes.
+4. Any persona scene that contains an event not listed in `src/narrative/persona.md`, or that is not labelled as illustrative.
 
-Do not fix anything in this pass. Report only.
+**Explanation**
+5. Any `decided` choice presented without its reason, or without the alternative set aside.
+6. Any section that is only a list or only a table, or where a bullet list carries an argument that should be prose.
+7. Any method term (canvas, block, status, stage, phase, gate, floor, kill criterion…) used in a chapter before it is explained in that chapter.
+8. Any confusion between *stages* (how the strategy learns) and *phases* (what the country does when).
+9. Any chapter without the journey strip, the question, or the *What this means* closing.
+10. Words from the style guide's avoid list.
+
+Fix faults in `src/` when the fault is in the sources, and in `build/` when it is in the compilation.

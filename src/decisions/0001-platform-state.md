@@ -8,7 +8,7 @@ verification: pending
 owner: Presidency
 date: '2026-11-30'
 depends_on: []
-authoring: ai
+authoring: ai-assisted
 last_reviewed: '2026-12-03'
 ---
 
@@ -34,6 +34,16 @@ Option 3. Seven principles bind it:
 5. **The State guarantees the floor** where the market will not serve.
 6. **Central foundations, local delivery.**
 7. **Ministries are the first users.**
+
+## Why
+
+The two causes of past failure point to the answer. Systems bought ministry by ministry could not talk to each other, so citizens carried paper between offices. No body had the power to hold ministries to one plan. Continuing ministry by ministry (option 1) repeats the first cause, however good the coordination: coordination without a shared base and without power over spending is what the earlier waves already tried.
+
+A single central system (option 2) solves fragmentation by concentration. But it creates one very large project, one point of failure and one supplier with great power over the State. It would also take away from ministries the services they know best.
+
+The Platform State keeps what each option gets right. The parts every service needs, such as identity, payment, record lookup, notification and signature, are built once and shared, so nothing is rebuilt in each ministry. Services stay with the ministries, businesses and partners that know their users. Because connection points are open on the same terms to everyone, a startup can build a service the State would never get round to, and no supplier owns the whole. The State keeps two duties that no market will take on: setting the rules, and guaranteeing a minimum service where nobody else will serve.
+
+Ministries are named as the first users for a practical reason: if the administration itself does not trust and use the platform, nobody else will.
 
 ## Consequences
 

@@ -8,7 +8,7 @@ verification: pending
 owner: Ministry of Finance
 date: '2026-11-30'
 depends_on: []
-authoring: ai
+authoring: ai-assisted
 last_reviewed: '2026-12-03'
 ---
 
@@ -30,6 +30,14 @@ Before every major commitment, from any lender: an independent debt-sustainabili
 - **pre-qualified alternative lenders and suppliers;**
 - a **sanctions-exposure review** before signature;
 - **technology transfer** in every contract.
+
+## Why
+
+Debt taken on to build infrastructure must be repaid, whoever the lender, and dependence on one lender can turn into pressure. The safeguards are the same for every source, so that the partnership preference cannot become a weakness:
+- an independent debt review and published terms make the cost visible;
+- staged contracts and termination rights let the country stop a bad deal;
+- pre-qualified alternatives mean a financing freeze leads to a substitute, not a restart;
+- the sanctions review checks, before signature, that a deal will not cut off the banks and mobile-money operators the platform depends on.
 
 ## Consequences
 

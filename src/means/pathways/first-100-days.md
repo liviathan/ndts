@@ -8,9 +8,15 @@ verification: pending
 owner: Director-General (proposed)
 phase: Q1–Q2 2027
 depends_on: [OP-authority-decree, OP-procurement-freeze, OP-consultation, OP-baseline-survey, OP-jirama-audit, OP-service-catalogue, OP-critical-site-inventory, OP-policy-review, OP-legal-reform-matrix, OP-standards, OP-platform-core, OP-flagship-services, OP-commune-tiering, OP-paper-elimination, OP-microgrid-pilots, OP-partner-negotiation, OP-foreign-components-assessment, OP-debt-sustainability, OP-stakeholder-mapping, OP-reference-class-check, OP-authority-split, OP-investment-gate]
-authoring: ai
+authoring: ai-assisted
 last_reviewed: '2026-12-03'
 ---
+
+## Why
+
+The first hundred days decide whether the Authority starts as a real institution or as one more plan. The starred actions come first because others depend on them. Without a Director-General nobody can sign. Without a freeze on new stand-alone systems, ministries will rush to buy before the gate opens. Without the baseline survey, targets cannot be checked. And Platform Core takes longest to build, so it must start at once. Partner talks begin early, but nothing is signed: signature waits for the costing, the debt review and the security assessment.
+
+## What
 
 Actions marked ★ come first, because others depend on them.
 

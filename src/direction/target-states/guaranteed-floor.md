@@ -23,4 +23,4 @@ This is the central promise of the Platform State and a **firm target** (CM-1 in
 
 Not every service must work on a basic phone, but every essential service must have at least one channel people can actually use. No legal instrument yet makes this binding; the draft calls it a target "to be backed by law" while listing the instrument as "none yet" (`AR-firm-targets-without-instruments`).
 
-The floor is a judgement proposed in v0.1, not taken from the draft: identity and payments are the precondition for the rest, so they are the minimum that still justifies the effort.
+The floor is a judgement proposed in v0.1, not taken from the draft: identity and payments are the precondition for the rest, so they are the lowest result that still makes the effort worthwhile.

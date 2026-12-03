@@ -8,9 +8,15 @@ verification: pending
 owner: Director-General (proposed)
 phase: 2033–2035
 depends_on: [OP-independent-evaluation]
-authoring: ai
+authoring: ai-assisted
 last_reviewed: '2026-12-03'
 ---
+
+## Why
+
+Phase 3 scales what has been proven: more services, more private products built on the platform, and large-scale AI in public services now that data, identity and power are in place. Skills built at home for climate-resilient infrastructure, needed because the country is highly exposed to cyclones, can begin to serve regional markets.
+
+## What
 
 - 100 services online.
 - 150 third-party products on the platform.

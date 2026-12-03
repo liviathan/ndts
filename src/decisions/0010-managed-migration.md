@@ -8,7 +8,7 @@ verification: pending
 owner: Digital Transformation Authority (proposed)
 date: '2026-11-30'
 depends_on: []
-authoring: ai
+authoring: ai-assisted
 last_reviewed: '2026-12-03'
 ---
 
@@ -28,6 +28,10 @@ Audit every system against the standards and publish the audit:
 - systems that meet the standards are **connected**;
 - systems that partly meet them are **upgraded**;
 - systems that cannot meet them are **retired**.
+
+## Why
+
+Real systems already work and serve people. Throwing them away would waste money and interrupt services. Leaving everything as it is would keep the fragmentation that caused the problem. An audit against published standards gives each system a fair, visible test and a clear outcome. The cost is an architecture that will never be perfectly clean. The benefit is that no working service is broken for the sake of tidiness.
 
 ## Consequences
 

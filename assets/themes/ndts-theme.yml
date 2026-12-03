@@ -60,7 +60,8 @@ font:
 # ---------------------------------------------------------------- page & base
 page:
   size: A4
-  margin: [2.2cm, 2.1cm, 2.4cm, 2.1cm]
+  # Side margins keep body lines near 90 characters, easier to read in a condensed face.
+  margin: [2.2cm, 2.6cm, 2.4cm, 2.6cm]
 base:
   font-family: Barlow Semi Condensed
   font-size: 11
@@ -144,9 +145,13 @@ sidebar:
   border-color: $palette-dune-beige-400
   title:
     font-color: $palette-terracotta-700
+# Example blocks carry the illustrative persona's scenes.
 example:
-  background-color: $palette-white
-  border-color: $palette-dune-beige-200
+  background-color: $palette-dune-beige-50
+  border-color: $palette-dune-beige-400
+  border-width: 0.6
+  border-radius: 3
+  padding: [10, 14, 10, 14]
 admonition:
   column-rule-color: $palette-dune-beige-400
   label:
@@ -204,6 +209,17 @@ toc:
 # ---------------------------------------------------------------- status badges
 # Used by the compiler: [.status-known]# … #, [.status-assumed]#Assumed#, etc.
 role:
+  # Journey strip at the top of each chapter: [.journey] paragraph.
+  journey:
+    font-family: Barlow Semi Condensed Medium
+    font-size: 9
+    font-color: $palette-terracotta-700
+    text-transform: uppercase
+  # The question a chapter answers: [.lead] paragraph.
+  lead:
+    font-family: Bricolage Grotesque
+    font-size: 13
+    font-color: $palette-lagoon-azure-800
   status-known:
     font-family: Barlow Semi Condensed Medium
     border-offset: 1.5

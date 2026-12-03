@@ -8,9 +8,21 @@ verification: pending
 owner: Ministry of Justice with the Presidency
 phase: 2027–2028
 depends_on: [OP-authority-decree, OP-decrees-2014-laws, OP-power-mandate, OP-id-pilot, OP-open-standards-decree, OP-paper-elimination, OP-id-law, OP-ai-charter, OP-english-pilot, OP-excise-phase-out, OP-smartphone-measures, OP-open-access-rules, OP-organic-law, OP-partner-negotiation, CO-legal-instrument-load]
-authoring: ai
+authoring: ai-assisted
 last_reviewed: '2026-12-03'
 ---
+
+## Why
+
+Almost every part of the strategy needs a legal text to become real. The 2014 laws on data protection, cybersecurity and electronic transactions never received the decrees that would make them work. This is one reason the second reform wave stalled. The order of the texts follows the order of the work:
+- the Authority decree first, because nothing else can start without it;
+- the decrees implementing the 2014 laws and the power mandate next, because the platform and the critical sites depend on them;
+- the ID pilot decree before the ID law, so the system is tested before mass enrolment;
+- the organic law last, because it must fit the new constitution.
+
+The load is heavy: twelve or thirteen texts by end-2027, in an election year.
+
+## What
 
 | Target date | Instrument | Owner |
 | --- | --- | --- |

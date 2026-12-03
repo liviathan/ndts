@@ -8,9 +8,15 @@ verification: pending
 owner: Director-General (proposed); oversight council at gates
 phase: 2027–2029
 depends_on: [OP-authority-decree, OP-standards, OP-systems-audit, OP-decrees-2014-laws, OP-power-mandate, OP-critical-site-inventory, OP-id-pilot, OP-open-standards-decree, OP-paper-elimination, OP-platform-core, OP-id-law, OP-ai-charter, OP-flagship-services, OP-digital-academy, OP-gesi-strategy, OP-organic-law, OP-payments-pilot, OP-security-operations-centre, OP-smartphone-measures, OP-platform-full, OP-open-access-rules, OP-id-mass-enrolment, OP-inclusion-pilots, OP-independent-evaluation, OP-public-dashboard, OP-disaster-recovery-site, OP-retire-project-list, OP-english-pilot, AR-platform-core-timing, CO-legal-instrument-load]
-authoring: ai
+authoring: ai-assisted
 last_reviewed: '2026-12-03'
 ---
+
+## Why
+
+Phase 1 builds what everything else stands on: the institution, the platform, power at critical sites, the identity pilot and its law, and the first rules on internet access. It deliberately ends with tests rather than a date alone. Each quarter has a gate, a go/no-go check of whether the conditions for the next step are met. The 2029 energy readiness gate decides whether services can expand into Phase 2. Gates make it possible to slow down or re-sequence openly instead of failing quietly.
+
+## What
 
 Dates are targets and can be reviewed.
 

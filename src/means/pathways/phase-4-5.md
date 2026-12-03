@@ -8,9 +8,15 @@ verification: pending
 owner: Director-General (proposed)
 phase: 2036–2040
 depends_on: [OP-independent-evaluation]
-authoring: ai
+authoring: ai-assisted
 last_reviewed: '2026-12-03'
 ---
+
+## Why
+
+The last two phases are about depth and permanence rather than new foundations. They aim at a State that uses its own data to decide, at links between digital and local industry, and above all at institutions and funding that no longer depend on any one government. They are directional on purpose: by 2035 the country, the technology and the strategy itself will have changed.
+
+## What
 
 - **Deepen (2036–2038):** data-driven government; links to local industry; 125 services; digital traceability for exports; green data-centre capacity.
 - **Consolidate (2039–2040):**

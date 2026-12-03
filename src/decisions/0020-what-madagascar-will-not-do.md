@@ -8,7 +8,7 @@ verification: pending
 owner: Oversight council
 date: '2026-11-30'
 depends_on: []
-authoring: ai
+authoring: ai-assisted
 last_reviewed: '2026-12-03'
 ---
 
@@ -41,6 +41,10 @@ Madagascar will not:
   - launch AI or smart-city showcases before the foundations exist;
   - buy robots or drones without maintenance, spare parts, training and safety rules;
   - adopt a conflicting law without the Authority's opinion and published reasons.
+
+## Why
+
+A strategy that never says no is a wish list. Writing the refusals down makes the trade-offs visible to everyone. It gives the Authority firm grounds to decline requests, including requests from powerful actors, and it lets citizens and Parliament check that the strategy is kept. Each refusal is the mirror of a choice made elsewhere in the strategy.
 
 ## Consequences
 

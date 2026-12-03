@@ -31,6 +31,7 @@ Cross-cutting folders:
 | `chain/` | The Canvas Chain: one record per stage, and what changed between stages |
 | `decisions/` | Records of `decided` claims: context, options, choice, consequences |
 | `evidence/` | `sources.yml` (every citable source) and `data/` (datasets) |
+| `narrative/` | Reader aids, not claims: the method primer, the book's storyline, and the illustrative persona. Every persona event links by `depends_on` to the claim that makes it true |
 | `glossary.md` | Terms and acronyms |
 | `outline.yml` | The reader's document: which source files feed which chapter |
 
