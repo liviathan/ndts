@@ -1,11 +1,22 @@
-// GENERATED from src/ at commit 067bb0c by claude-opus-5-5 on 2026-12-03.
-// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md
-// Sources: all MT-* files; ST-01-diagnose; SU-lasting-commitments
+// GENERATED from src/ at commit fa22026 by claude-opus-5-5 on 2026-12-03.
+// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md (style: compiler/style-guide.md)
+// Sources: all MT-* files; ST-01-diagnose; SU-lasting-commitments; NA-method
 
-[[ch-10-measuring-and-learning]]
+[[ch-11-measuring-and-learning]]
 == How we will know, and how the strategy adapts
 
+[.journey]
+Direction → metrics; the strategy's stages
+
+[.lead]
+How will progress be measured, and how will the strategy correct itself?
+
+The last chapter named the bets and the warnings that would show them failing. Warnings are useless if nobody is watching, or if the numbers can be dressed up. This chapter explains what will be measured and who answers for which numbers. It also covers how the numbers are protected from gaming, how often they are reported, and how the strategy is allowed to change. It ends with the first record of the strategy's own learning: what this edition found when it rebuilt the earlier draft.
+// src: NA-method
+
 === Who answers for which numbers
+
+A common failure of national strategies is to hold one body responsible for everything. It then has an excuse for every failure, since every result depends partly on others. It can also claim every success. This strategy splits its indicators into three categories by who controls them. The full list is in the <<annex-a-indicators,indicators annex>>.
 
 [cols="2,5,3,2",options="header"]
 |===
@@ -16,22 +27,20 @@
 |===
 // src: MT-indicator-set
 
-The Authority is held only to what it controls. That protects it from blame for results that depend on others, and stops it from claiming them. The full list is in the <<annex-a-indicators,indicators annex>>.
+The Authority is held only to Category A, which it controls. Category B results are shared, so the lead ministries answer for them. Category C is published so that the conditions are visible, but nobody is held to it. National electricity access, for example, is tracked as context and owned by the Energy ministry. It is not a target of this strategy, even though the strategy depends on it.
+// src: MT-indicator-set, MT-electricity-context
 
-Most indicators lag: they confirm outcomes after the fact. The early signals to watch every quarter are:
+Most of these indicators *lag*: they confirm results after the fact, often a year late. A strategy steered only by lagging numbers reacts too late. The early signals to watch every quarter are:
 
-* adoption per service;
-* the share of draft texts referred;
-* gate decision times;
-* the share of critical sites passing their island test.
+* the share of people who actually use each service once it is launched;
+* the share of draft texts referred to the Authority;
+* how long gate decisions take;
+* the share of critical sites that pass their test of running without the grid.
 // src: MT-indicator-set
 
-National electricity access is tracked as context, owned by the Energy ministry. It is not a target of this strategy.
-// src: MT-electricity-context
+=== Counter-metrics: protecting the numbers from gaming
 
-=== Counter-metrics
-
-Every headline count has a counter-metric, so that progress cannot be bought by inflating it:
+Any number that people are judged on can be pushed up without the reality behind it improving. A service can be counted as "online" because a form can be downloaded. Paper requirements can be "removed" by counting the same certificate many times. So every headline count is paired with a *counter-metric*, a second number that would expose the trick.
 
 [cols="3,6",options="header"]
 |===
@@ -46,15 +55,20 @@ Every headline count has a counter-metric, so that progress cannot be bought by 
 |===
 // src: MT-counter-metrics, MT-adoption-data
 
-Access to core services in each commune is assessed every year by the Authority and checked in person by an independent evaluator on a sample of communes. The evaluator also asks residents whether they actually completed a service.
+Some counter-metrics protect the people the averages hide. Adoption broken down by gender, age, disability and geography shows whether a national rise hides a group left behind. Uptime measured at rural service points shows whether a platform that is "99% available" in the capital is also available where Hanta lives.
+// src: MT-adoption-data, MT-counter-metrics, NA-persona
+
+The guaranteed floor gets its own check. Each year the Authority assesses access to core services in every commune. An independent evaluator then visits a sample of communes and asks residents whether they actually completed a service. That checks the promise against people's experience, not against a list of what has been switched on.
 // src: MT-communes-core-access
 
 === Triggers agreed in advance
 
-When a threshold is crossed, the named owner must give a documented response within one quarter. The oversight council then decides whether to continue, adjust, re-sequence or stop. Each assumption in <<ch-09-assumptions-and-risks>> carries its early warning. The thresholds range from no cross-party statements by Q4 2027 to data cost above 5% in 2030. Most were carried over from the earlier draft and will be re-read once the baseline is known.
+Each assumption in <<ch-10-assumptions-and-risks>> carries an early warning, from "no cross-party statements by the fourth quarter of 2027" to "data cost above 5% in 2030". When a threshold is crossed, the named owner must give a documented response within one quarter. The oversight council then decides whether to continue, adjust, re-sequence or stop. Most thresholds were carried over from the earlier draft. They will be reviewed once the baseline is known, because a threshold set without a baseline may be too strict or too loose.
 // src: MT-early-warnings
 
 === Reporting
+
+Numbers that are not published do not hold anyone to account. Earlier digital bodies failed quietly, and the reporting rhythm below is designed to make quiet failure impossible.
 
 [cols="2,5,3",options="header"]
 |===
@@ -68,16 +82,23 @@ When a threshold is crossed, the named owner must give a documented response wit
 |===
 // src: MT-reporting-cadence
 
-=== How the strategy changes
+The independent evaluations fall at the end of each phase. Each one checks the phase's results, and the 2029 evaluation includes the energy readiness gate. Each can also adjust targets and reset priorities, so the strategy has four planned points at which to change course on evidence.
+// src: MT-reporting-cadence, PW-phase-1-foundation
 
-The national ambition, the Platform State principles, institutional responsibilities, open standards, investment governance, and the security and sovereignty rules are *lasting*. They change only by the legal route that created them. Targets, dates, rollout order, technology choices and project priorities are *reviewable* at the evaluations and gates.
+=== What can change, and what cannot
+
+A strategy that can change anything at any time is not a strategy. One that can change nothing stops learning. So the strategy separates two kinds of commitment.
 // src: SU-lasting-commitments
 
-Every change is recorded, with its reason, in a stage record. A strategy that never changes while reality does has stopped learning.
+*Lasting commitments* change only by the same legal route that created them. They are the national ambition, the Platform State principles, institutional responsibilities, open standards, investment governance, and the security and sovereignty rules. *Reviewable details* can be adjusted at the evaluations and gates. They are numerical targets, dates, the order of rollout, technology choices and project priorities. The direction is meant to hold for fourteen years. The route can be adjusted when conditions change.
+// src: SU-lasting-commitments
 
-=== Stage record: Diagnose (version 0.1)
+Every change is recorded with its reason, in what the strategy calls a *stage record*. Readers can then see not only what the strategy says now, but what it used to say and why it changed.
+// src: NA-method, ST-01-diagnose
 
-Version 0.1 opens the Diagnose stage. It restructured the November 2026 draft, and in doing so found contradictions and gaps:
+=== Stage record: Diagnose
+
+This edition opens the strategy's first stage, *Diagnose*. Rebuilding the November 2026 draft claim by claim exposed contradictions that a single long document had hidden. They are recorded here openly, rather than smoothed over, because each needs a decision by the people who own the figures.
 
 [cols="3,5,4",options="header"]
 |===
@@ -91,18 +112,20 @@ Version 0.1 opens the Diagnose stage. It restructured the November 2026 draft, a
 |===
 // src: ST-01-diagnose
 
-The method also exposed gaps the earlier draft did not address:
+Rebuilding the draft around fixed questions also exposed *gaps*, questions it did not answer at all:
 
 * targets with a single level and no floor;
-* almost nothing to stop;
-* no record of stakeholder positions;
+* almost nothing that would stop;
+* no record of where stakeholders stand;
 * no analysis of what each group must do differently;
-* no comparison with similar programmes;
-* no measure of change load in 2027;
+* no comparison with similar programmes elsewhere;
+* no measure of the change load in 2027;
 * no end date for temporary structures.
+
+This edition proposes answers to several of these, each marked as an addition that needs a decision. Others remain open.
 // src: ST-01-diagnose
 
-*The Diagnose stage closes* when:
+*The Diagnose stage closes* when five conditions are met:
 
 . every fact is verified against its source, or downgraded;
 . the owners have resolved the contradictions above;
@@ -110,5 +133,10 @@ The method also exposed gaps the earlier draft did not address:
 . every unknown that a design decision depends on has an owner and a date;
 . people other than the maintainer have reviewed the description of the challenge.
 
-At version 0.1, none of the five is met.
+None of the five is met yet. That is the honest position of a first draft, and it is why this edition is published for review.
 // src: ST-01-diagnose
+
+=== What this means
+
+Measurement in this strategy is built to tell the truth, not to reassure. Each body answers only for what it controls, and every headline number has a counter-metric that would expose gaming. Early signals are watched every quarter and independent evaluations come at the end of each phase. Responses to bad news are agreed in advance. The strategy can change its route but not its direction without a legal act, and every change is recorded. The last chapter asks the question on which the earlier waves failed: once the change is made, what keeps it in place?
+// src: MT-indicator-set, MT-counter-metrics, SU-lasting-commitments

@@ -1,0 +1,122 @@
+// GENERATED from src/ at commit fa22026 by claude-opus-5-5 on 2026-12-03.
+// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md (style: compiler/style-guide.md)
+// Sources: NA-method, NA-storyline, NA-persona, DEC-0021-canvas-structure, ST-01-diagnose, PW-phase-1-foundation, PW-phase-2-connect, PW-phase-3-scale, PW-phase-4-5, CS-past-reform-waves
+
+[[ch-02-how-this-strategy-works]]
+== How this strategy works
+
+[.journey]
+The map for the journey
+
+[.lead]
+How is this strategy built, and how can I find my way through it?
+
+A national strategy is a long document about a long period. It is easy to get lost in it. Readers meet targets without knowing what they rest on, and decisions without knowing what was rejected. It is often unclear whether a date is a promise, a hope or a guess. This chapter gives you the map before the journey begins. It explains how the strategy is organised, how to tell a fact from a bet, and how the plan is meant to change as it learns. It ends by introducing Hanta, the illustrative character who walks through the book.
+// src: NA-method, NA-storyline
+
+=== Why a method at all
+
+A strategy has to answer many questions at once: where the country stands, where it wants to go, what stands in the way, who must act, and what happens if something goes wrong. Earlier plans answered some of these well and left others aside. The 2023–2028 plan, for instance, listed hundreds of projects in detail, but most were never financed, and fewer than 20 of its projects work today <<src-nds-2023-2028>>. A list of projects says *what* but not *who will carry it*, *what it assumes* or *what makes it last*.
+// src: NA-method, CS-past-reform-waves
+
+A fixed method guards against such gaps. If the same questions are asked every time, an empty answer stands out. That is the reason for the structure described below.
+// src: NA-method
+
+[.status-decided]#Decided# The earlier draft of November 2026 was a single document. Facts, proposals, targets and open questions were mixed together in its prose, and its numbers were hard to trace. This edition rebuilds the same content as a set of small, linked source files, one claim per file. The book you are reading is compiled from them. Reviewers can then challenge one claim at a time, and every change can be traced.
+// src: DEC-0021-canvas-structure
+
+=== The canvas: twelve questions on one page
+
+The strategy is organised around a *canvas*: a single page divided into twelve *blocks*, each asking one question. Before the blocks comes the *frame*, which asks what kind of challenge this is. That first question matters because the right method depends on it. A problem that experts can solve with money and time calls for different tools than one that depends on people changing how they work.
+// src: NA-method
+
+The twelve blocks fall into three bands. *Direction* asks where we are and where we are going. *Means* asks how we will get there. *People and durability* asks who will make it happen and how it will last. <<fig-canvas>> shows the canvas and the chapter of this book where each question is answered.
+// src: NA-method
+
+[[fig-canvas]]
+.The canvas: a frame and twelve questions, and the chapters that answer them
+image::diagrams/canvas.svg[Canvas of twelve blocks in three bands,width=100%]
+
+The blocks are linked to each other. A target should rest on a measured starting point, an action should serve a target, and an action should say which assumptions it depends on. In the source files these links are written down. Anyone can therefore follow the logic from a fact to the action it justifies, or from an action back to the bet it rests on.
+// src: NA-method, DEC-0021-canvas-structure
+
+The chapters of this book do not follow the canvas block by block, because a reader needs a story, not a form. Each chapter draws on the blocks it needs. The diagram above is your index.
+// src: NA-method, NA-storyline
+
+=== Four kinds of statement
+
+Every statement in the strategy carries one of four *statuses*, which tell you how far to trust it.
+
+*Known* statements are backed by evidence, with a source anyone can check. *Assumed* statements are bets: the strategy acts on them while the evidence is still thin, and each has an owner and a way to test it. *Decided* statements are deliberate choices made while some facts are still open; in this draft every decision is a proposal to the Government, not yet adopted. *Unknown* statements are things we do not yet know and do not rely on; each is given an owner and a deadline for an answer.
+// src: NA-method
+
+The statuses are the strategy's way of being honest. A plan that presents bets as facts invites false confidence. A plan that hides its choices behind "analysis" avoids accountability. When the evidence contradicts an assumption, the strategy is expected to change.
+// src: NA-method
+
+=== Two clocks: phases and stages
+
+Two kinds of time run through this book, and it helps to keep them apart from the start.
+
+*Phases* are the country's clock. They say what Madagascar does, and when, from 2027 to 2040: build the foundations, connect every commune, scale up, deepen, and consolidate. *Stages* are the strategy's own clock. They say how mature the plan itself is, and how it learns: first *diagnose* the situation, then *design* the plan, *mobilize* people, money and rules, *deliver*, and finally *embed* the results so that they last.
+// src: NA-method, PW-phase-1-foundation, PW-phase-2-connect, PW-phase-3-scale, PW-phase-4-5
+
+[[fig-roadmap]]
+.Two clocks: the country's phases and the strategy's stages
+image::diagrams/roadmap.svg[Roadmap of five phases from 2027 to 2040 and five stages of the strategy,width=100%]
+
+The two clocks do not tick together. This edition sits at the very start of the strategy's first stage, *Diagnose*, before the country's first phase has begun. That does not delay the country's calendar. It means the plan for that calendar is still being checked: its facts verified, its contradictions resolved, its owners consulted. Stages can also be revisited. If evidence during delivery shows that an assumption was wrong, the affected part goes back to design. The strategy as a whole does not start again.
+// src: NA-method, ST-01-diagnose
+
+The phases are summarised in the table below. Each later chapter returns to it, so you can always place a target or an action in time.
+
+[cols="2,1,5",options="header"]
+|===
+| Phase | Years | In one line
+| 1. Foundation | 2027–2029 | Build the institution, the platform, power at critical sites and the legal base
+| 2. Connect | 2030–2032 | Bring core services and cheaper internet to every commune
+| 3. Scale | 2033–2035 | Grow services and private products; begin large-scale AI in public services
+| 4. Deepen | 2036–2038 | Data-driven government; links to local industry
+| 5. Consolidate | 2039–2040 | Institutions and funding that outlast governments
+|===
+// src: NA-method
+
+=== Gates: deciding before moving on
+
+A *gate* is a planned check at which someone must decide, on evidence, whether to go on. Gates exist because long plans tend to keep moving after their assumptions have failed. The strategy uses three kinds of gate. *Milestone gates* fall every quarter of Phase 1, and each asks whether the conditions for the next step are met. The *investment gate* is passed by every new public digital system before it is funded, which ends the habit of ministries buying separate systems. The *energy readiness gate*, at the end of 2029, decides whether services can expand into Phase 2.
+// src: NA-method, PW-phase-1-foundation
+
+A missed gate is not a disaster. It is the point of the design: the strategy can slow down, re-order or stop openly instead of failing quietly.
+// src: NA-method, PW-phase-1-foundation
+
+=== Three levels for each target
+
+A single number hides how much room lies between success and failure. Where the sources allow, each target in this book is therefore given at up to three levels. The *full potential* is what could happen if things go well. The *committed* target is what the strategy answers for. The *floor* is the lowest result that still makes the effort worthwhile. Below the floor, the approach must change, not just the date.
+// src: NA-method
+
+Some targets are *firm*. They are rules that the strategy does not renegotiate when new data arrives. One example is that no essential service may be denied to someone who lacks a digital ID. Firm targets are decisions, and they are marked as such.
+// src: NA-method
+
+=== Early warnings and kill criteria
+
+Each important bet comes with an *early warning*, a sign that will show early if it is failing. Many also come with a *kill criterion*: the result that would stop or redirect the work that depends on the bet. Both are agreed now, while nobody's reputation is at stake, so that bad news later leads to a decision rather than an argument. <<ch-10-assumptions-and-risks>> lists them.
+// src: NA-method
+
+=== Hanta, our illustrative guide
+
+Strategies talk about communes, channels and platforms. To keep sight of what these words mean for a person, the book follows one character through the phases.
+
+.Hanta (illustrative): who she is
+====
+Hanta grows rice and keeps a few chickens in a rural commune, a long journey from the district town. She has two children. She owns a basic phone, not a smartphone, and uses it for calls, text messages and her mobile-money account. Her household has no grid electricity. Mobile data is expensive for her, so she rarely goes online. Her mother has no birth certificate.
+
+When she needs an official document, she travels to the district town, often more than once. She loses work days, pays for transport, and is sometimes asked for small informal payments. Offices ask her for papers that another office already holds.
+====
+// src: NA-persona, CS-rural-livelihoods, CS-mobile-money, CS-electricity-access, CS-smartphone-ownership, CS-mobile-data-cost, CS-birth-registration-gap, VB-rural-citizens, VB-citizen-time
+
+Hanta is a composite, not a real person, and she proves nothing on her own. Her profile was chosen because it matches what the evidence says about many Malagasy households: most people live in rural areas and work in farming, most have no electricity and no smartphone, and mobile money is the digital tool they already trust. The figures behind each of these statements, with their sources, are in <<ch-04-where-we-stand>>. Each time Hanta appears, she experiences only what the strategy's own sources say the phase would bring.
+// src: NA-persona
+
+=== What this means
+
+You now have the map. The strategy is built on twelve linked questions, and every statement in it says whether it is a fact, a bet, a choice or an open question. Two clocks run through it: the country's five phases from 2027 to 2040, and the strategy's own stages of learning, which have only just begun. Gates and early warnings let the plan change course openly. The next chapter starts the journey with the question asked before any other: what kind of challenge is this?
+// src: NA-method, NA-storyline

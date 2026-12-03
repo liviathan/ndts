@@ -1,4 +1,4 @@
-// GENERATED from src/ at commit 067bb0c by tools/build_annexes.py on 2026-12-03.
+// GENERATED from src/ at commit fa22026 by tools/build_annexes.py on 2026-12-03.
 // Edit src/, not this file.
 // Sources: src/portfolio/
 

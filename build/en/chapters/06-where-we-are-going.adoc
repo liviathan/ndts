@@ -1,34 +1,53 @@
-// GENERATED from src/ at commit 067bb0c by claude-opus-5-5 on 2026-12-03.
-// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md
-// Sources: all TS-* and VB-* files
+// GENERATED from src/ at commit fa22026 by claude-opus-5-5 on 2026-12-03.
+// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md (style: compiler/style-guide.md)
+// Sources: all TS-* and VB-* files; NA-method; NA-persona; DEC-0017; AR-platform-core-timing; AR-critical-sites-target-conflict; AR-affordability-arithmetic; CS-digital-spending-baseline
 
-[[ch-05-where-we-are-going]]
+[[ch-06-where-we-are-going]]
 == Where we are going and why it matters
 
-=== Three levels for every target
+[.journey]
+Direction → targets and value: 2027 to 2040
 
-Each target is stated at three levels:
+[.lead]
+What will be different, for whom, and by when?
 
-* the *full potential*: the best outcome if things go well;
-* the *committed* target: what the strategy answers for;
-* the *floor*: the minimum that still justifies the effort. Below it, the target has failed.
+The previous chapter set out the choices. Choices only matter for what they change, so this chapter turns them into targets: what should be true by 2030, 2035 and 2040, and how we will know. It then asks a question that targets alone do not answer. Who actually gains, who pays, and where can the value leak away between a target met on paper and a life improved in practice?
+// src: NA-storyline
 
-The earlier draft gave one number per target. Version 0.1 adds a floor and a full potential where the draft gives a range or an early-warning threshold. Elsewhere they will be set at the Design stage, once the baseline survey is done.
+=== How to read a target
 
-Most targets are [.status-assumed]#Assumed#: provisional until recalibrated against the baseline survey. The firm targets are [.status-decided]#Decided#.
+Most strategies give one number per target, such as "70% by 2040". A single number hides two things a reader needs to know: how much better things could go, and how much worse they can go before the effort is no longer worth it. Where the sources allow, each target here is given at up to three levels.
+
+* The *full potential* is the best realistic outcome if things go well.
+* The *committed* target is what the strategy answers for.
+* The *floor* is the lowest result that still makes the effort worthwhile. Below it, the target has failed and the approach, not just the date, must change.
+// src: NA-method
+
+The earlier draft gave one number per target. This edition adds a floor and a full potential where the draft gives a range or an early-warning threshold. Elsewhere they will be set during the design stage, once the baseline survey is done.
+
+[.status-assumed]#Assumed# Most targets are therefore provisional: they will be recalibrated against the baseline survey in the Authority's first year. The firm targets are [.status-decided]#Decided# and are not recalibrated.
 // src: TS-*
 
 === The guaranteed floor
 
-[.status-decided]#Decided# By 2032, in every commune, a resident can obtain identity documents, pay and receive public money, and reach core health, education and land services through at least one accessible channel. This is the central promise of the Platform State. It will be verified by an independent sample survey.
+The most important target is not a percentage. [.status-decided]#Decided# By 2032, in every commune, a resident should be able to obtain identity documents, pay and receive public money, and reach core health, education and land services through at least one accessible channel: a smartphone, a basic phone, an agent or a counter. This is the central promise of the Platform State. It will be checked by an independent survey of a sample of communes, which will also ask residents whether they actually completed a service.
+// src: TS-guaranteed-floor, MT-communes-core-access
 
-Version 0.1 proposes a floor: identity and payments reach every commune by 2032 even if other services lag, because they are the precondition for the rest.
+The promise is deliberately limited. It does not require every service to work on a basic phone, only that every essential service has at least one channel that people can actually use. This edition proposes a floor beneath the floor: identity and payments should reach every commune by 2032 even if other services lag, because they are the precondition for the rest. A person who can prove who they are and receive money can be reached by almost any other service later.
 // src: TS-guaranteed-floor
 
-Every public payment should support one digital channel (mobile money or bank) and one assisted cash channel (agent or counter) by 2030. No public digital service should require a bank account.
+A related firm target covers money. By 2030 every public payment should support one digital channel (mobile money or a bank) and one assisted cash channel (an agent or a counter). No public digital service should require a bank account. The reason is simple: many people have a mobile-money account but no bank account, and some prefer cash. The State should not choose for them.
 // src: TS-payment-channels
 
-=== Institution and platform
+.Hanta (illustrative): the promise of 2032
+====
+If the guaranteed floor is met, by 2032 Hanta could do the essentials from her own commune. She could prove who she is, receive public money in her mobile-money account or in cash from an agent, and reach core health, education and land services through at least one channel she can use. If a service fails her, or her data is wrong, she would have a complaint channel with deadlines and the right to have the data corrected.
+====
+// src: NA-persona, TS-guaranteed-floor, TS-payment-channels, DEC-0018-rights-safeguards
+
+=== The institution and the platform
+
+The first targets concern the foundations, which everything else depends on. The table gives the committed date and the floor for each.
 
 [cols="3,4,4",options="header"]
 |===
@@ -39,7 +58,10 @@ Every public payment should support one digital channel (mobile money or bank) a
 |===
 // src: TS-authority-in-law, TS-platform-core, TS-platform-full
 
-Platform Core is accepted only when it passes ten tests:
+The floor for the Authority shows how the levels work in practice. If the founding law cannot pass before the elections, written support from the main political forces is the minimum that gives the Authority a chance to survive the transition. Without even that, the strategy's first bet is in serious trouble (<<ch-10-assumptions-and-risks>>).
+// src: TS-authority-in-law, AR-authority-survives-transition
+
+Platform Core is defined by tests, not by a launch event. A platform is "live" only when it can prove that it works, survives failure and does not depend on the company that built it. It is accepted only when it passes all ten:
 
 * data exchange across two sites, surviving a failure drill;
 * secure login for three flagship services;
@@ -51,13 +73,16 @@ Platform Core is accepted only when it passes ten tests:
 * a tested disaster-recovery plan;
 * handover to at least three Authority staff per component;
 * a public log of changes and access.
+// src: TS-platform-core
 
-The Q4 2027 date is very tight [.status-assumed]#Assumed#, as <<ch-09-assumptions-and-risks>> explains.
+[.status-assumed]#Assumed# The fourth quarter of 2027 is a very tight date. The Authority would only be created in the first quarter, and the flagship services are selected in the third. <<ch-10-assumptions-and-risks>> explains how the date will be tested, and says it should be reset openly rather than redefined if it is not credible.
 // src: TS-platform-core, AR-platform-core-timing
 
-=== Authority performance (Category A)
+=== What the Authority answers for
 
-[.status-assumed]#Assumed# Provisional until recalibrated against the baseline survey.
+The Authority is held only to results it controls. That protects it from blame for results that depend on others, and stops it from claiming them. Its own targets, called *Category A*, are reported every quarter.
+
+[.status-assumed]#Assumed# All are provisional until recalibrated against the baseline survey.
 
 [cols="4,2,2,2",options="header"]
 |===
@@ -70,11 +95,14 @@ The Q4 2027 date is very tight [.status-assumed]#Assumed#, as <<ch-09-assumption
 |===
 // src: TS-online-services, TS-paper-requirements, TS-third-party-products, TS-architecture-approval, TS-platform-uptime
 
-A service counts only if it passes the three tests and has active users. A paper requirement counts as removed only when the administration stops asking for it. Putting the form online does not count. Several definitions, for uptime and architecture approval, are still to be set.
+The definitions behind these numbers matter as much as the numbers. A service counts only if it passes the three tests set out in <<ch-05-the-platform-state>> (purpose, fact and once-only) and has active users. A paper requirement counts as removed only when offices stop asking for it, not when the form goes online. Removals are also reported as a share of the full inventory, so that the count cannot be inflated. The count of private products shows whether the platform is truly open: if nobody outside the State builds on it, it has not become a platform. Several definitions, including uptime and architecture approval, are still to be set.
+// src: TS-online-services, TS-paper-requirements, TS-third-party-products, DEC-0017-what-counts-as-a-service
 
-=== National outcomes (Category B)
+=== National outcomes
 
-[.status-assumed]#Assumed# Provisional until recalibrated against the baseline survey. The Authority contributes to these outcomes but is not solely accountable.
+The second group, *Category B*, describes results in people's lives that no single institution controls. The Authority contributes, but the lead ministries answer for them, and they are reported every year.
+
+[.status-assumed]#Assumed# All are provisional until recalibrated against the baseline survey.
 
 [cols="4,2,2,2,2",options="header"]
 |===
@@ -89,24 +117,26 @@ A service counts only if it passes the three tests and has active users. A paper
 |===
 // src: TS-digital-id, TS-internet-use, TS-data-cost, TS-smartphone-ownership, TS-critical-sites-power, TS-digital-jobs, TS-digital-exports
 
-Where floors exist, they come from the draft's own thresholds:
+These targets are linked, and they move together or not at all. Internet use cannot reach 50% while data stays expensive and most people lack smartphones and electricity. The data-cost target is the hardest. Even after income growth and full removal of the excise duty, real prices per gigabyte must still fall by about 15% by 2030, about 40% by 2035 and about 55–60% by 2040. Most of that fall has to come from open access and competition, which is why <<ch-08-what-we-will-do>> puts open access first.
+// src: TS-data-cost, AR-affordability-arithmetic
+
+Floors exist for some of these, taken from the draft's own thresholds:
 
 * data cost: 5% by 2030 and 3.5% by 2035;
 * smartphones: 40% by 2030;
-* power: 80% of critical sites by end-2029, the energy readiness gate.
+* power: 80% of critical sites by the end of 2029, the energy readiness gate.
 
-The full potential for data cost is 1.5% by 2040. For digital ID, version 0.1 proposes a floor of 6 million adults by 2029 and 70% by 2035.
-// src: TS-data-cost, TS-smartphone-ownership, TS-critical-sites-power, TS-digital-id
+The full potential for data cost is 1.5% by 2040. For digital identity, this edition proposes a floor of 6 million adults by 2029 and 70% by 2035. Digital identity grows more slowly at first on purpose, because mass enrolment waits for the law.
+// src: TS-data-cost, TS-smartphone-ownership, TS-critical-sites-power, TS-digital-id, DEC-0012-legal-basis-before-mass-enrolment
 
-[.status-unknown]#Unknown# The earlier draft gives two different trajectories for powering critical sites: 55% by 2035 and 70% by 2040 in its summary, against 80% by 2030 and 100% by 2035 in its annex. This version uses the annex figures until the owners confirm.
-// src: AR-critical-sites-target-conflict
-
-Cybersecurity capability is also targeted (5.5 in 2030, 7 in 2035, 8 in 2040 on the reported scale). It will be redefined once the baseline score and its scale are confirmed.
-// src: TS-cybersecurity
+[.status-unknown]#Unknown# The earlier draft gives two different trajectories for powering critical sites. Its summary gives 55% by 2035 and 70% by 2040; its annex gives 80% by 2030 and 100% by 2035. This edition uses the annex figures until the owners confirm. Cybersecurity capability is also targeted (5.5 in 2030, 7 in 2035, 8 in 2040 on the reported scale), but it will be redefined once the baseline score and its scale are confirmed.
+// src: AR-critical-sites-target-conflict, TS-cybersecurity
 
 === Who gains, who pays, and where value can leak
 
-[.status-assumed]#Assumed# A target says what state the country reaches. Value is what people gain from it. The two can come apart.
+A target says what state the country reaches. *Value* is what people actually gain from it, and the two can come apart. A service can be "online" and unused. A paper requirement can be "removed" in Antananarivo and still demanded in a district office. For each main kind of value, the table below names who bears the cost and where the value can leak away.
+
+[.status-assumed]#Assumed# These are reasoned expectations, not measured results.
 
 [cols="3,4,4",options="header"]
 |===
@@ -117,9 +147,17 @@ Cybersecurity capability is also targeted (5.5 in 2030, 7 in 2035, 8 in 2040 on 
 | *Businesses and developers build on public foundations* | The Authority; builders pay published fees | Unreliable connection points; terms changed without notice; informal priority for incumbents
 | *Jobs in work that AI complements*: data labelling in Malagasy, French and African languages, AI testing, software, cybersecurity, analytics | The State and learners | Routine outsourced work automated faster than new work appears
 | *State data stays under Malagasy control* | Higher procurement and audit costs; slower contracting | Keys or administrator rights held in practice by a supplier; financing that creates lasting dependency
-| *Rights protected as the State becomes more capable* | CMIL, CIRT and the Authority | Safeguards that stay proposals, or a CMIL too weak to enforce them
+| *Rights protected as the State becomes more capable* | CMIL, the national incident response team (CIRT) and the Authority | Safeguards that stay proposals, or a CMIL too weak to enforce them
 |===
 // src: VB-rural-citizens, VB-citizen-time, VB-administration, VB-builders, VB-digital-workers, VB-sovereignty, VB-rights-and-trust
 
-None of these values is yet quantified. Measuring what citizens spend today to obtain core documents, and what the State spends on digital across ministries, would allow it [.status-unknown]#Unknown#.
+Two lessons stand out. First, almost every gain has someone who pays for it, and some who pay are the very people who must carry out the change. A clerk who loses the power to demand a certificate may also lose informal income, and the strategy has to plan for that (<<ch-09-institutions-and-people>>). Second, most leaks happen at the last step, where the service meets the citizen: no power, no agent, no trust. That is why the measures in <<ch-11-measuring-and-learning>> count use and satisfaction, not just availability.
+// src: VB-citizen-time, VB-rural-citizens, PT-front-line-civil-servants
+
+[.status-unknown]#Unknown# None of these values is yet quantified. Two measurements would make it possible: what citizens spend today to obtain core documents, and what the State spends on digital across ministries.
 // src: VB-rural-citizens, CS-digital-spending-baseline
+
+=== What this means
+
+The strategy's ambition can be read on three levels. At its heart is a promise for every commune by 2032: identity, money and core services within reach. Around it are the Authority's own commitments, which it controls and reports every quarter, and national outcomes that it shares with others. Each target says how much room there is between success and failure, and each value says who pays and where it can leak. The next chapter tests this ambition against reality: what stands in the way, and what the country can draw on.
+// src: TS-guaranteed-floor, NA-storyline

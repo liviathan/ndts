@@ -1,19 +1,30 @@
-// GENERATED from src/ at commit 067bb0c by claude-opus-5-5 on 2026-12-03.
-// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md
-// Sources: all CO-* and RC-* files
+// GENERATED from src/ at commit fa22026 by claude-opus-5-5 on 2026-12-03.
+// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md (style: compiler/style-guide.md)
+// Sources: all CO-* and RC-* files; PW-affordability; NA-storyline
 
-[[ch-06-constraints-and-resources]]
+[[ch-07-constraints-and-resources]]
 == What limits us and what we can draw on
 
-Constraints are sorted by how firm they are:
+[.journey]
+Means → constraints and resources
 
-* *rigid*: cannot change within the horizon;
-* *elastic*: can be moved with effort;
-* *perceived*: believed but not yet tested.
+[.lead]
+What stands in the way, and what can the country draw on?
 
-They are also sorted by role. Some *block* change. Others *enable* it, and are safeguards to keep in place.
+The last chapter set out where the strategy aims to go. An ambition is only credible once it has been tested against what stands in the way, and against what is already available to help. This chapter does both. It sorts the obstacles by how firm they really are and shows the response to each. It then takes stock of the assets, partners, money and people the strategy can call on, and is plain about what it does not know.
+// src: NA-storyline
+
+=== Not all obstacles are equal
+
+It is tempting to list obstacles as if they were all alike. They are not, and treating them alike wastes effort. Some obstacles are *rigid*: they cannot be changed within the strategy's horizon, so the plan must work around them. Others are *elastic*: they can be moved, with effort and time. A third kind is merely *perceived*: widely believed, but never tested, and sometimes wrong.
+// src: CO-electricity
+
+Obstacles also differ in role. Most *block* change. A few *enable* it: they slow things down on purpose because they protect something important. These are safeguards to keep, not barriers to remove.
+// src: CO-no-exclusive-deals
 
 === What blocks movement
+
+The table below lists the obstacles, how firm each one is, and the strategy's response. Read the third column for the main idea: rigid obstacles are worked around, and elastic ones are moved step by step.
 
 [cols="3,1,6",options="header"]
 |===
@@ -33,36 +44,52 @@ They are also sorted by role. Some *block* change. Others *enable* it, and are s
 |===
 // src: CO-electricity, CO-political-transition, CO-infrastructure-concentration, CO-data-cost, CO-device-affordability, CO-legal-instrument-load, CO-institutional-fragility, CO-ministry-silos, CO-weak-regulators, CO-funding, CO-talent, CO-birth-registration
 
-Two constraints are only [.status-assumed]#Assumed# and come with a test:
+Electricity is the clearest example of a rigid obstacle, and the strategy's answer shows how to work around one. National electricity access depends on reforming JIRAMA, the national utility, and on expanding the grid. That is the Energy ministry's job, and it will take longer than this strategy can wait. So the strategy separates two problems. Keeping the *platform* running whatever the grid does is within its control, and it can be solved with solar panels, batteries and backup generators at each critical site. Bringing electricity to *households* is not within its control; the strategy supports that work but does not claim its results.
+// src: CO-electricity, MT-electricity-context
 
-* *That legal drafting capacity will be the 2027 bottleneck.* Count the drafters and the instruments they already carry, and compare with recent annual output.
-* *That ministries will resist the shared platform.* Interview ministry digital units and finance directors before the gate opens.
+The political transition is rigid in a different way. Nobody can move the election date, but its risk can be reduced. Written support across parties before the vote, a founding law drafted in 2027 and services that citizens can see early all make the Authority harder to dismantle. Institutions that deliver something people use are harder to close.
+// src: CO-political-transition
+
+Two of these constraints are only [.status-assumed]#Assumed#, and each comes with a test:
+
+* *That legal drafting capacity will be the 2027 bottleneck.* Test: count the drafters and the instruments they already carry, and compare with recent annual output.
+* *That ministries will resist the shared platform.* Test: interview ministry digital units and finance directors before the gate opens.
 // src: CO-legal-instrument-load, CO-ministry-silos
 
-One constraint is merely perceived: *that citizens will not trust government digital services*. Over 10 million people trust mobile money, which suggests the problem lies with the design and reliability of services, not with digital as such. The pilots in rural and remote communes will test this directly, against targets set before they start.
-// src: CO-low-trust-in-government-services
+=== A belief worth testing
+
+One obstacle is often cited but has never been tested: *that citizens will not trust government digital services*. The evidence points the other way. Over 10 million people trust mobile money, which suggests the problem lies in the design and reliability of government services, not in digital as such. If that reading is right, the answer is better services, not public-awareness campaigns. The pilots in rural and remote communes will test it directly, against targets set before they start.
+// src: CO-low-trust-in-government-services, CS-mobile-money
 
 === Safeguards to keep in place
 
-Three constraints are deliberate and enabling. They slow things down on purpose:
+Three constraints are deliberate. They slow things down because they protect something more valuable than speed:
 
-* *competition and no exclusive deals*, which keep every supplier replaceable;
-* *an independent debt review before any financing*, from any lender;
-* *rights that bind the State*, from no denial for lack of an ID to no shutdown capability.
+* *Competition and no exclusive deals* keep every supplier replaceable, so the State cannot be held hostage.
+* *An independent debt review before any financing*, from any lender, keeps the country from borrowing more than it can repay.
+* *Rights that bind the State*, from no denial for lack of an ID to no shutdown capability, keep a more capable State from becoming a more dangerous one.
+// src: CO-no-exclusive-deals, CO-debt-safeguards, CO-rights-safeguards
+
+Under pressure to deliver, there will be calls to relax these safeguards "just this once". The strategy names them as constraints so that relaxing one becomes a visible decision with a reason, not a quiet shortcut.
 // src: CO-no-exclusive-deals, CO-debt-safeguards, CO-rights-safeguards
 
 === What we can draw on
 
-* *Existing assets:* Rahaka, the ID register, two data centres under construction, a partial fibre network, four submarine cables, interoperable mobile money, tax and customs systems.
-* *Mobile money and agent networks:* over 10 million accounts and agents that reach far beyond State offices.
-* *Local proofs of independent power* at the Ivato industrial park and a graphite mine.
-* *Continuing partnerships:* PRODIGY, Rahaka support and the USD 100 million JIRAMA programme, all of which continue.
-* [.status-assumed]#Assumed# *A young workforce.* The pool with the right skills and languages is not measured.
+The country does not face these obstacles empty-handed. It can draw on five kinds of resource:
+
+* *Existing assets.* Rahaka, the ID register, two data centres under construction, a partial fibre network, four submarine cables, interoperable mobile money, and tax and customs systems.
+* *Mobile money and agent networks.* Over 10 million accounts, and agents who reach far beyond any State office. They form a ready-made channel for public payments and assisted services.
+* *Local proof that independent power works,* at the Ivato industrial park and a graphite mine. Solar-plus-storage is not an experiment in Madagascar's conditions.
+* *Continuing partnerships:* PRODIGY, the support for Rahaka and the USD 100 million JIRAMA programme all continue.
+* [.status-assumed]#Assumed# *A young workforce.* The number of people with the right skills and languages has not been measured.
 // src: RC-existing-assets, RC-mobile-money-network, RC-energy-proofs, RC-continuing-partnerships, RC-young-workforce
+
+These resources shape the plan. Because mobile money and agents already exist, the strategy can reach people without building a new network of offices. Because solar-plus-storage has been proven locally, power at critical sites is a procurement task, not a research project.
+// src: RC-mobile-money-network, RC-energy-proofs
 
 ==== Partners: interest, not commitment
 
-[.status-assumed]#Assumed# Areas of interest named in the earlier draft:
+The earlier draft names, for each first-choice partner, the areas where it could help with the two most binding constraints, energy and connectivity. [.status-assumed]#Assumed# These are areas of interest, not agreements.
 
 [cols="2,4,5",options="header"]
 |===
@@ -74,26 +101,36 @@ Three constraints are deliberate and enabling. They slow things down on purpose:
 |===
 // src: RC-first-choice-partners
 
-None of this is committed. The reported claim that Chinese solar equipment costs 20–30% less must be verified in competitive procurement. African and regional partners can contribute shared standards, regional markets and design experience; India, Brazil and South Africa can advise on identity, payments and governance. Specific partners are still to be identified.
+None of this is committed. The reported claim that Chinese solar equipment costs 20–30% less must be verified in competitive procurement before anyone relies on it. African and regional partners can contribute shared standards, regional markets and design experience, and India, Brazil and South Africa can advise on identity, payments and governance. Specific partners are still to be identified.
 // src: RC-first-choice-partners, RC-regional-partners
 
 ==== Money
 
-The strategy does not allocate funds. The Investment Plan will examine:
+The strategy does not allocate funds; that is the job of the Investment Plan. The Plan will examine several sources:
 
-* a dedicated Authority budget line;
-* platform and connection fees;
+* a dedicated budget line for the Authority;
+* fees for using the platform and its connection points;
 * the universal service fund;
-* loans and credit from the New Development Bank, bilateral BRI agreements, Russian export credit, African and regional institutions, multilateral lenders and commercial finance, all subject to debt review;
-* public-private partnerships approved case by case.
+* loans and credit from the New Development Bank, bilateral Belt and Road agreements, Russian export credit, African and regional institutions, multilateral lenders and commercial finance, all subject to the debt review;
+* public-private partnerships, approved case by case through the investment gate.
 // src: RC-financing-sources
 
-[.status-unknown]#Unknown# *The cost of Phase 1 is not known.* The earlier draft shows an indicative, unvalidated envelope of USD 350–638 million. It leaves out recurring running and maintenance costs, resilience costs, the regulators' running costs and debt service, and the draft itself says elsewhere that this estimate is not published. The costed Investment Plan will replace it with a base case and a range.
-// src: RC-h1-cost-envelope
+[.status-unknown]#Unknown# *The cost of Phase 1 is not known.* The earlier draft shows an indicative, unvalidated range of USD 350–638 million. That range leaves out recurring running and maintenance costs, resilience costs, the regulators' running costs and debt service, and the draft itself says elsewhere that this estimate is not published. A range that wide is not a basis for decisions. The costed Investment Plan will replace it with a base case and a narrower range, which is why decisions that depend on cost wait for the Plan.
+// src: RC-h1-cost-envelope, DEC-0016-strategy-and-investment-plan
+
+The Investment Plan is therefore more than a budget. It must set out programmes, capital and running costs, funding sources, annual budgets, procurement, staffing, milestones and long-term sustainability. It must also include the costs the early estimate left out. Its estimates come as a base case with a range, to be narrowed to about ±25% once baselines exist. And it must test how much a new Authority can actually spend well. A plan that assumes a new institution can absorb hundreds of millions in its first years, without asking whether it can, sets itself up to fail.
+// src: OP-investment-plan, RC-absorptive-capacity
 
 ==== Capacity to absorb change
 
-[.status-unknown]#Unknown# How much a newly created Authority can contract, supervise and spend well in its first three years is not known. New national agencies elsewhere have usually ramped up more slowly than planned, so a comparison with similar agencies is needed before the Phase 1 plan is fixed.
+Money and assets are not the only limits. People and institutions can only absorb so much change at once, and new institutions take time to learn to spend well.
 
-[.status-unknown]#Unknown# Nor has anyone measured how much change the administration can absorb in 2027. Until it is measured, the strategy assumes the capacity is low: no more than about four major changes per group per quarter, with the rest sequenced.
+[.status-unknown]#Unknown# How much a newly created Authority can contract, supervise and spend well in its first three years is not known. New national agencies elsewhere have usually ramped up more slowly than planned. A comparison with similar agencies is needed before the Phase 1 plan is fixed.
+
+[.status-unknown]#Unknown# Nobody has measured how much change the administration can absorb in 2027 either. Until it is measured, the strategy assumes the capacity is low: no more than about four major changes per group per quarter, with the rest sequenced.
 // src: RC-absorptive-capacity, RC-change-capacity
+
+=== What this means
+
+The strategy works around what cannot be changed and moves what can. Power at critical sites is solved locally, whatever happens to utility reform. The political transition is met with cross-party support and early, visible services. Data costs, devices, laws and institutions are moved step by step. Three safeguards stay in place even when they slow things down. The country has real assets to build on, but the cost of the first phase and the capacity to absorb change are still unknown, and both must be measured before the plan is fixed. The next chapter sets out that plan: what happens first, what comes next, and what stops.
+// src: CO-electricity, CO-political-transition, RC-h1-cost-envelope, RC-change-capacity

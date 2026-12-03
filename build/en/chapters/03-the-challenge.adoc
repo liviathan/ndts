@@ -1,45 +1,84 @@
-// GENERATED from src/ at commit 067bb0c by claude-opus-5-5 on 2026-12-03.
-// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md
-// Sources: FR-national, CO-legal-instrument-load, CS-political-transition, CS-root-causes
+// GENERATED from src/ at commit fa22026 by claude-opus-5-5 on 2026-12-03.
+// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md (style: compiler/style-guide.md)
+// Sources: FR-national, CO-legal-instrument-load, CS-political-transition, CS-root-causes, CS-past-reform-waves, RC-change-capacity, NA-method
 
-[[ch-02-the-challenge]]
+[[ch-03-the-challenge]]
 == The nature of the challenge
 
-Before deciding what to do, the strategy asks what kind of problem this is. The same goal can call for very different methods depending on the answer. The reading below is a first pass [.status-assumed]#Assumed#. It will be checked again at the start of every stage.
+[.journey]
+Frame: the kind of challenge
+
+[.lead]
+What kind of problem is this, and what does that mean for how we tackle it?
+
+Before choosing what to do, it is worth asking what kind of problem we face. The question sounds academic, but it decides almost everything that follows. Some problems are like building a bridge: the solution is known, and what is needed is engineers, money and time. Others are like changing how a whole administration works, where the solution cannot be bought and depends on people accepting losses. Treating the second kind as if it were the first is one of the most common reasons why public reforms fail. This chapter applies the question to Madagascar's digital transformation. Its answer shapes the method of the whole strategy.
+// src: FR-national, NA-method
+
+[.status-assumed]#Assumed# The reading in this chapter is a first pass. It is called the *frame*, and it will be checked again at the start of every stage of the strategy.
 // src: FR-national
 
 === Mostly technical to build, mostly adaptive to make it work
 
-Some parts of the challenge are *technical*. A known solution exists, and what is missing is skill, money and time. Others are *adaptive*: they depend on people and institutions changing how they work and accepting losses.
+A problem is *technical* when a known solution exists and the gap is skill, money and time. It is *adaptive* when the solution requires people and institutions to change their habits, give up power or accept losses, and when nobody can simply order the change to happen.
+
+The digital transformation contains both kinds, and the table below sorts its main parts. Read it with one question in mind: where does the real difficulty lie?
 
 [cols="4,1,5",options="header"]
 |===
 | Part of the challenge | Type | Why
-| Building the shared platform | Technical | Proven designs exist, and parts already run (Rahaka, the ID register).
+| Building the shared platform | Technical | Proven designs exist, and parts already run (Rahaka, the ID register). What is missing is skill, money and time.
 | Powering critical digital sites | Technical | Solar plus storage at site level is a known solution, with local proofs of concept.
 | Ministries giving up their own systems and budgets | Adaptive | Ministries lose control, status and budget lines. Earlier waves stalled here.
-| Making a new Authority survive changes of government | Adaptive | Political actors must accept a body that constrains them.
-| Removing paper requirements instead of digitising them | Adaptive | Staff and registry owners give up proof they control.
+| Making a new Authority survive changes of government | Adaptive | Political actors must accept a body that constrains them. Two earlier bodies disappeared.
+| Removing paper requirements instead of digitising them | Adaptive | Front-line staff and registry owners must give up proof they control and trust data held by others.
 | Citizen adoption | Mixed | Power, data cost and devices are technical; trust, habit and literacy are adaptive.
-| Internet affordability | Mixed | Open access is a rule change that incumbents may resist; tax changes cost revenue.
+| Internet affordability | Mixed | Open access is a rule change that incumbents may resist; tax changes cost the Treasury revenue.
 |===
 // src: FR-national, CS-root-causes
 
-Because the decisive parts are adaptive, expertise and procurement alone will not deliver this strategy.
+The pattern is clear. The parts that cost the most money, such as the platform and the power systems, are technical, and the country knows how to build them. The parts that decide whether the money is well spent are adaptive. A ministry has to accept that it will no longer buy its own system. A political class has to accept a body that limits its discretion. A clerk has to stop asking for a certificate and look up a registry instead.
+// src: FR-national
 
-=== Uncertain, with a risk of crisis in 2027
+This has a direct consequence for method. *Expertise and procurement alone will not deliver this strategy.* A good tender produces a good platform, but it does not make ministries use it. The strategy therefore spends as much effort on institutions, incentives and people as on technology. Later chapters show this in practice: the protected Authority (<<ch-05-the-platform-state>>), the investment gate, the plan for what each group must do differently (<<ch-09-institutions-and-people>>), and the mechanisms that keep the change in place (<<ch-12-making-it-last>>).
+// src: FR-national
 
-No one can predict with confidence what most actions will achieve here. Comparable programmes elsewhere have produced very different results, and Madagascar's own three earlier waves each stalled for institutional reasons. The situation will also move while the strategy runs. A political transition, a new constitution and elections planned for late 2027 all fall inside the first phase <<src-refoundation-roadmap-2026>>. Cyclones and grid failures recur.
+=== Uncertain, with a risk of crisis around 2027
 
-The strategy will therefore find out by trying, measuring and adjusting. The platform build is closer to something that can be analysed and planned in detail once the baseline is known. The institutional parts remain uncertain, and the period around the 2027 elections could become a crisis for the Authority if support is withdrawn.
-// src: FR-national, CS-political-transition
+The second question is how predictable the situation is. In some situations careful analysis tells you what an action will achieve. In others nobody can know in advance, and the only way to find out is to try something small, watch what happens and adjust.
+// src: FR-national
+
+Madagascar's digital transformation sits largely in the second kind. Comparable national programmes in Africa have produced very different results, and the country's own three earlier waves each stalled for institutional reasons. No one can predict with confidence what most actions will achieve here. The situation will also move while the strategy runs. A political transition, a new constitution and elections planned for late 2027 all fall inside the first phase <<src-refoundation-roadmap-2026>>. Cyclones and grid failures recur.
+// src: FR-national, CS-political-transition, CS-past-reform-waves
+
+The strategy treats the parts differently. The platform build is closer to something that can be analysed. Once the baseline survey is done, it can be planned in detail like any large engineering project. The institutional parts remain uncertain, so they are approached by trying, measuring and adjusting: pilots before national rollout, gates before each new step, and early warnings agreed in advance. The period around the 2027 elections could become a *crisis* for the Authority if political support is withdrawn. That is why the strategy seeks written support across parties before the elections (<<ch-08-what-we-will-do>>).
+// src: FR-national, NA-method
 
 === Too much change at once
 
-In 2027 the same small group of senior civil servants, legal drafters and ministry IT staff would face a new Authority, 12 to 13 legal instruments, a baseline survey, a systems audit, a digital ID pilot and law, and the national consultations, constitution and elections. Their capacity to absorb this has not been measured [.status-unknown]#Unknown#. It is very likely exceeded for legal drafters and the ministry in charge of digital.
-// src: FR-national, CO-legal-instrument-load, RC-change-capacity
+The third question is how much change the people who must carry it can absorb. A plan can be right in every detail and still fail because it asks too much of too few people at the same time.
+// src: FR-national, RC-change-capacity
 
-=== Horizon and the cost of being wrong
+In 2027 the same small group of senior civil servants, legal drafters and ministry IT staff would face, all at once:
 
-The horizon is 2027 to 2040, with a first cycle to 2032. Most moves are costly to reverse: decrees, platform components and procurement frameworks. A few are close to irreversible: collecting biometric data, long-term debt-financed agreements, and sovereign partnership commitments. These need the strongest evidence before commitment.
+* the creation of a new Authority;
+* 12 to 13 legal instruments due by the end of the year;
+* a baseline survey and an audit of existing systems;
+* a digital ID pilot and a digital ID law;
+* national consultations, a new constitution and elections.
+// src: FR-national, CO-legal-instrument-load
+
+[.status-unknown]#Unknown# Nobody has measured how much this group can absorb. It is very likely to be exceeded for legal drafters and for the ministry in charge of digital. The strategy draws two conclusions. It sequences the work rather than launching everything at once, and it names in advance a *protected core*: the few things that go ahead even if everything else must wait (<<ch-08-what-we-will-do>>).
+// src: FR-national, CO-legal-instrument-load, RC-change-capacity, PW-capacity-priority
+
+=== How long, and how hard to undo
+
+The strategy runs from 2027 to 2040, with a first cycle to 2032. Over such a horizon, the most important question about any decision is how hard it is to undo. Most of the moves in this strategy are costly to reverse but can be reversed: a decree can be amended, a platform component replaced, a procurement framework re-tendered.
+// src: FR-national
+
+A few moves are close to irreversible, and they deserve special care. Biometric data, such as fingerprints and faces, cannot be changed once it has been collected and shared. Long-term debt must be repaid whatever happens. Sovereign partnership commitments bind future governments. The strategy asks for the strongest evidence before these commitments are made. That is why mass enrolment waits for the digital ID law (<<ch-05-the-platform-state>>), and why the cooperation agreement waits for the costing, the debt review and the security assessment.
+// src: FR-national, DEC-0012-legal-basis-before-mass-enrolment, PW-government-decisions
+
+=== What this means
+
+Madagascar's digital transformation is technically feasible and institutionally hard. The money will mostly buy technology, but success will mostly depend on people and institutions changing how they work, at a time of political transition and with a small group of people already overloaded. The strategy responds with sequencing, small tests before large commitments, protection for its institution, and extra caution for the few decisions that cannot be undone. The next chapter looks at the starting point in measured terms: where Madagascar stands today, and why its earlier efforts stalled.
 // src: FR-national
