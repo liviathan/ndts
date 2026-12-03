@@ -1,0 +1,32 @@
+// GENERATED from src/ at commit 067bb0c by tools/build_annexes.py on 2026-12-03.
+// Edit src/, not this file.
+// Sources: src/portfolio/
+
+
+[[annex-c-pillars]]
+[appendix]
+== The eight pillars
+
+Pillars say what Madagascar wants by 2040. Each will get its own lighter Canvas during the Design stage.
+
+[cols="3,5,5",options="header"]
+|===
+| Pillar | Ambition for 2040 | Why
+
+| 8. AI and smart cities | AI in public services, farming, health and resource management under an enforced ethics charter. | AI multiplies the value of data and infrastructure only if the foundations exist.
+
+| 5. Data governance and cybersecurity | State control of State data, enforced data protection, incident response. | Trust is the precondition for use and investment.
+
+| 4. Digital economy | Open connection points, a safe testing space for new financial services, e-commerce, digital residency. | Open public infrastructure lets private builders reach customers without negotiating each service.
+
+| 1. Government and public services | One identity, one data-exchange layer, citizen-first services, evidence-based administration. | If identity and data exchange exist, services can be built once and reused.
+
+| 6. Hardware, robotics and automation | Affordable devices, repair, e-waste recycling, automation where it pays. | Software alone cannot sense or act.
+
+| 3. Human capability | Digital skills in every region; developers, data and AI specialists; a civil service that stays. | Technology without skills is abandoned.
+
+| 7. Inclusion and society | No one excluded by cost, literacy, language, disability or geography. | A digital State serving only the connected few is not a digital State.
+
+| 2. Infrastructure and energy | A strong national network, sovereign cloud, and reliable power at critical sites. | No digital service works without continuous power and affordable data.
+
+|===

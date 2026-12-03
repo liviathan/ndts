@@ -17,6 +17,7 @@
 | `make specimen` | Renders the style specimen to `dist/specimen.pdf` |
 | `make fonts` | Downloads the fonts again (needs `pip install fonttools`) |
 | `make clean` | Removes `dist/` |
+| `make annexes` | Regenerates the data annexes (indicators, decisions, pillars, glossary, sources) |
 | `make compile` | Prints the compile procedure (the LLM step is run by an agent following `compiler/README.md`) |
 
 ## Theme and fonts

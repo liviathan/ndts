@@ -1,17 +1,48 @@
-// GENERATED placeholder. Replace by compiling src/ (see compiler/README.md).
-// Sources: (none yet)
+// GENERATED from src/ at commit 067bb0c by claude-opus-5-5 on 2026-12-03.
+// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md
+// Sources: src/README.md, ST-01-diagnose, SH-maintainer
 
 [[ch-00-reading-guide]]
 == How to read this strategy
 
-[NOTE]
-This is a placeholder chapter. It shows that the build pipeline works. The strategy has not been compiled from `src/` yet.
+[IMPORTANT]
+====
+*This is version 0.1, a draft for review.* Every statement in it was drafted with the help of AI from an earlier, unpublished draft of the strategy (November 2026). None of it has yet been checked by a person against its sources. Read every figure as provisional until it is marked as verified.
+====
+// src: ST-01-diagnose
 
-Every statement in this strategy is one of four kinds:
+=== Four kinds of statement
 
-* a fact, with its source;
-* [.status-assumed]#Assumed# something we act on while the evidence is still thin;
-* [.status-decided]#Decided# a choice made on purpose while some facts are still open;
-* [.status-unknown]#Unknown# something we do not know yet, with an owner and a date.
+Every statement in this strategy is one of four kinds, and says which:
 
-Typography check: Antananarivo, Toamasina, Fianarantsoa, Mahajanga — « Fanjakana », sécurité, très, à, ô, ñ, ç.
+[cols="1,4",options="header"]
+|===
+| Status | What it means
+| fact, with a source | Backed by evidence. The source is cited and listed in the Sources annex.
+| [.status-assumed]#Assumed# | Something we act on while the evidence is still thin. It has an owner, and a test that would confirm or refute it.
+| [.status-decided]#Decided# | A choice made on purpose while some facts are still open. In this draft, decisions are *proposals of the strategy*: none has yet been adopted by the Government.
+| [.status-unknown]#Unknown# | Something we do not yet know and do not rely on. It has an owner and a date by which it should be answered.
+|===
+// src: src/README.md
+
+When the evidence goes against an assumption, the strategy changes. It does not defend its earlier text.
+
+=== How the strategy is built
+
+The strategy is written as a *transformation canvas*. After this guide and the executive summary, it opens with a description of the kind of challenge Madagascar faces (<<ch-02-the-challenge>>). Twelve building blocks follow, grouped in three bands:
+
+* *Direction:* where Madagascar stands, where it is going, who gains, and how we will know (<<ch-03-where-we-stand>> to <<ch-05-where-we-are-going>>).
+* *Means:* what limits us, what we can draw on, what we will do and in what order (<<ch-06-constraints-and-resources>> and <<ch-07-what-we-will-do>>).
+* *People and durability:* who owns what, who must change, what must be true, and how the change will last (<<ch-08-institutions-and-people>> to <<ch-11-making-it-last>>).
+
+The strategy also keeps a record of how it changes from one stage to the next. Version 0.1 opens the first stage, *Diagnose*: understanding the current situation before committing to a design.
+// src: src/README.md, ST-01-diagnose
+
+=== An open strategy
+
+This document is compiled from small source files kept in a public repository, https://github.com/liviathan/ndts[github.com/liviathan/ndts]. Anyone can propose evidence, challenge an assumption or correct a fact there, claim by claim. The text is published under the Creative Commons Attribution 4.0 licence.
+
+=== Contact
+
+The maintainer of this open edition is *Liva Ramarolahy* (mailto:liva.ramarolahy@gmail.com[liva.ramarolahy@gmail.com]). Any institution or person reviewing the strategy can contact the maintainer. The maintainer holds no official mandate. Adopting the strategy is a decision for the Government of Madagascar.
+// src: SH-maintainer

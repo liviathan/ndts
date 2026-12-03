@@ -1,0 +1,29 @@
+// GENERATED from src/ at commit 067bb0c by claude-opus-5-5 on 2026-12-03.
+// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md
+// Sources: all SU-* files
+
+[[ch-11-making-it-last]]
+== Making it last
+
+The earlier reforms did not fail for lack of systems. They failed because nothing held the change in place when governments and people changed. Each mechanism below has an owner and a sign that the change is slipping back. Informing people is not enough to make a change last: something structural must hold it in place.
+
+[cols="3,5,4",options="header"]
+|===
+| Mechanism | What holds it in place | Sign it is slipping back
+| *The Authority in law* | An organic law, or a statute needing a supermajority to dissolve it, and a law transferring assets to a successor so the platform keeps running | Founding law delayed; budget cut in-year; Director-General removed outside the protected grounds
+| *Protected budget, then self-funding* | A multi-year budget line, then platform and connection fees, so that by 2039–2040 the Authority is largely self-funded; a cap on overhead | In-year cuts; fee revenue diverted
+| *People who stay* | Pay bands with a legal basis; the academy; operating records handed to at least three Authority staff per component | Turnover above 15%; critical knowledge held by one person or one supplier
+| *Visible results* | Quarterly reports, a mobile-friendly dashboard, a public log of changes and access, an annual independent report | Reports delayed or reduced; indicators silently redefined
+| *Maintenance* | Maintenance contracts and spare parts in the power mandate; running costs in the Investment Plan; whole-life costing | Island tests failing; sites back on diesel only; maintenance budgets cut
+| *Integrity* | Open publication of tenders, awards and changes; conflict-of-interest rules; whistleblower protection; audit trails; supplier share limits; exclusion of suppliers who commit fraud | Contracts changed without publication; concentration rising
+|===
+// src: SU-organic-law, SU-protected-budget, SU-talent, SU-public-reporting, SU-maintenance, SU-integrity
+
+A system the State cannot afford to run is not an investment.
+// src: SU-maintenance
+
+[.status-assumed]#Assumed# *Temporary structures need an end date.* The transition team, the energy and connectivity task forces and the pilots are all temporary. Each needs a date and a handover to a permanent owner. Without one, temporary bodies become permanent and duplicate the Authority. This was added in version 0.1.
+// src: SU-retire-temporary-structures
+
+The end of this strategy is also a beginning. The state it reaches becomes the starting point of whatever comes next. That is why the record of what was believed, tried and learned at each stage is kept alongside the strategy itself.
+// src: SU-lasting-commitments, src/chain/README.md

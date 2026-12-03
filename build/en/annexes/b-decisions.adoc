@@ -1,0 +1,58 @@
+// GENERATED from src/ at commit 067bb0c by tools/build_annexes.py on 2026-12-03.
+// Edit src/, not this file.
+// Sources: src/decisions/
+
+
+[[annex-b-decisions]]
+[appendix]
+== Decision register
+
+Each decision is a deliberate choice made while some facts are still open. Unless stated otherwise, decisions are proposals of this strategy and are not yet adopted by the Government. The full record (context, options, consequences) is in `src/decisions/`.
+
+[cols="2,6,4",options="header"]
+|===
+| Id | Decision | Owner
+
+| [[dec-dec-0001-platform-state]]0001 | *The Platform State doctrine.* Option 3. Seven principles bind it: | Presidency
+
+| [[dec-dec-0002-digital-transformation-authority]]0002 | *Create a Digital Transformation Authority.* Option 3: | Presidency
+
+| [[dec-dec-0003-national-digital-platform]]0003 | *Five shared building blocks (the Malagasy Stack).* Five shared building blocks, owned by the State, run by the Authority and governed by law: | Digital Transformation Authority (proposed)
+
+| [[dec-dec-0004-partnership-order]]0004 | *Partnership order for new digital cooperation.* Option 3, as proposed in the 2026 draft. Partners may be chosen by country; suppliers are always chosen by competition (DEC-0005-supplier-competition). | Presidency with Foreign Affairs and Finance
+
+| [[dec-dec-0005-supplier-competition]]0005 | *Suppliers are chosen by competition; no exclusive deals.* Five rules for every major layer: | Architecture Board (proposed)
+
+| [[dec-dec-0006-protection-levels]]0006 | *Three levels of protection and a definition of sovereign cloud.* Graded protection: | Digital Transformation Authority (proposed)
+
+| [[dec-dec-0007-condition-sequence]]0007 | *Fix power first, internet cost second, smartphones third.* Sequence them: | Oversight council
+
+| [[dec-dec-0008-foundations-before-showcases]]0008 | *Foundations before showcases, including AI.* A firm sequence: | Digital Transformation Authority (proposed)
+
+| [[dec-dec-0009-mobile-money-first]]0009 | *Design for mobile money and basic phones first.* Design services first for the mobile-money user, through USSD, text messages, agents and light apps. Richer smartphone experiences are added on top. Every essential service has at least one usable channel. Not every service must work on a basic phone. Five deployment tiers set the channels by area. | Digital Transformation Authority (proposed)
+
+| [[dec-dec-0010-managed-migration]]0010 | *Managed migration of existing systems, not rip-and-replace.* Audit every system against the standards and publish the audit: | Digital Transformation Authority (proposed)
+
+| [[dec-dec-0011-no-denial-for-lack-of-id]]0011 | *No essential service denied for lack of a digital ID.* No essential service is denied for lack of a digital ID. Other proof is always accepted. An ID is never required for emergency relief. Enrolment does not require a birth certificate where other evidence exists. (Firm target CM-4.) | Ministry of the Interior with CMIL
+
+| [[dec-dec-0012-legal-basis-before-mass-enrolment]]0012 | *Legal basis before mass enrolment.* Mass enrolment beyond a capped pilot starts only after the digital ID law is in force, and CMIL is resourced. (Firm target CM-5.) | Ministry of the Interior
+
+| [[dec-dec-0013-power-before-expansion]]0013 | *Power before expansion.* No service is scaled to a site before the site meets the minimum power standard. Sites hosting Platform Core and the flagship services reach it first. (Firm target CM-6.) | Ministry of Energy and the Authority
+
+| [[dec-dec-0014-investment-gate]]0014 | *No new public digital system funded without architecture approval.* A gate tied to funding, with twelve checks, pre-approved reference designs as a fast route, 30-day decisions and an independent appeal panel. (Firm target CM-7.) | Digital Transformation Authority (proposed) with Finance
+
+| [[dec-dec-0015-policy-referral]]0015 | *Mandatory referral of draft texts to the Authority.* Every in-scope draft is referred. A published opinion follows within 30 days; silence counts as no objection. In serious conflicts, a suspensive referral to the President, who decides within 15 days. Independent regulators, tax and security measures are consulted but cannot be suspended. Emergencies proceed, with the opinion issued afterwards. Parliament's own process is never suspended. (Firm target CM-8.) | Presidency
+
+| [[dec-dec-0016-strategy-and-investment-plan]]0016 | *Keep the strategy separate from the costed Investment Plan.* Two documents. The strategy sets direction, rules and responsibilities. A Digital Transformation Investment and Implementation Plan, prepared within 120 days of approval and updated periodically, sets costs, schedules and funding. Nothing in the strategy is a spending commitment. | Ministry of Finance
+
+| [[dec-dec-0017-what-counts-as-a-service]]0017 | *What counts as a service: three tests.* Three categories: | Digital Transformation Authority (proposed)
+
+| [[dec-dec-0018-rights-safeguards]]0018 | *Rights and safeguards that bind the State.* Specific safeguards: | CMIL with the Authority
+
+| [[dec-dec-0019-financing-safeguards]]0019 | *Financing safeguards.* Before every major commitment, from any lender: an independent debt-sustainability review, published terms and a value-for-money assessment. In addition: | Ministry of Finance
+
+| [[dec-dec-0020-what-madagascar-will-not-do]]0020 | *What Madagascar will not do.* Madagascar will not: | Oversight council
+
+| [[dec-dec-0021-canvas-structure]]0021 | *Restructure the strategy as an open transformation Canvas.* Option 2, for v0.1. Every claim carries a status (known, assumed, decided, unknown) and is marked AI-drafted and pending verification until a person checks it. | NDTS maintainer
+
+|===

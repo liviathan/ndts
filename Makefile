@@ -8,11 +8,12 @@ FONTSDIR  := assets/fonts;GEM_FONTS_DIR
 VERSION   ?= $(shell git describe --tags --always --dirty 2>/dev/null || echo dev)
 ADOC      := tools/docker-asciidoctor.sh
 
-.PHONY: help validate compile pdf html specimen fonts all clean
+.PHONY: help validate compile annexes pdf html specimen fonts all clean
 
 help:
 	@echo "make validate   check src/ front matter and cross-links"
-	@echo "make compile    show the LLM compile procedure (src/ -> build/)"
+	@echo "make annexes    regenerate the data annexes in build/ from src/"
+	@echo "make compile    validate, regenerate annexes, and show the LLM chapter procedure"
 	@echo "make pdf        build $(DIST)/ndts.pdf  (DOC_LANG=$(DOC_LANG))"
 	@echo "make html       build $(DIST)/ndts.html"
 	@echo "make specimen   render the style specimen to dist/specimen.pdf"
@@ -22,8 +23,11 @@ help:
 validate:
 	python3 tools/validate.py
 
-compile:
-	@echo "The src/ -> build/ step is run by an LLM agent. Follow compiler/README.md."
+annexes:
+	python3 tools/build_annexes.py --lang $(DOC_LANG)
+
+compile: validate annexes
+	@echo "Annexes regenerated. Chapters are compiled by an LLM agent: follow compiler/README.md."
 	@echo "Inputs: src/outline.yml, src/**, src/evidence/sources.yml. Output: $(BUILD)/"
 
 pdf: $(MASTER)

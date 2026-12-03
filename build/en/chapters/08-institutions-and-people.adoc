@@ -1,0 +1,84 @@
+// GENERATED from src/ at commit 067bb0c by claude-opus-5-5 on 2026-12-03.
+// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md
+// Sources: all SH-* and PT-* files
+
+[[ch-08-institutions-and-people]]
+== Institutions, ownership and people
+
+=== Who owns what
+
+The Authority is held only to the results it controls. Other institutions keep their mandates.
+
+[cols="3,6",options="header"]
+|===
+| Institution | Role
+| Presidency and Prime Minister | Political sponsors; chair the quarterly oversight council; arbitrate referrals. They do not direct individual standards, gate or opinion decisions.
+| Digital Transformation Authority (proposed) | Standards, investment gate, platform, policy opinions. Answers for services online, paper removed, private products, approvals, uptime, Platform Core and Full, and the guaranteed floor.
+| Ministry in charge of digital | Sets digital policy; the Authority delivers.
+| Ministry of Finance | Budget, debt review, tax reductions, negotiations with lenders; co-owns payment channels and data cost.
+| Ministry of the Interior | Civil and population registries, the national ID programme, the fokontany; owns the digital ID target.
+| Ministry of Foreign Affairs | Leads all sovereign agreements; confirms BRICS and BRI status.
+| Ministry of Energy and JIRAMA | Utility reform, power mandate, microgrids; owns national electricity access.
+| Ministries of Education, Economy, Trade and Labour | English transition, skills, jobs, exports, sector development.
+| Line ministries | Own the ten families of citizen services, which stay with them.
+| General Secretariat of the Government | Refers every in-scope draft; circulates no text without the opinion attached.
+| Central Bank | Regulates payments and mobile money; co-owns payment standards.
+| ARTEC | Independent telecom regulator; a joint protocol settles overlaps with the Authority.
+| CMIL | Independent data-protection commission; the Authority complies with its decisions.
+| CIRT | National incident response; co-owns cybersecurity targets.
+| Communes, regions and fokontany | Delivery partners in rural and remote areas; own local outreach.
+|===
+// src: SH-presidency, SH-authority, SH-ministry-digital, SH-finance, SH-interior, SH-foreign-affairs, SH-energy, SH-education, SH-economy-trade, SH-line-ministries, SH-general-secretariat, SH-central-bank, SH-artec, SH-cmil, SH-cirt, SH-communes-regions
+
+Others matter as much:
+
+* Parliament and political parties, whose support before the 2027 elections decides whether the Authority survives;
+* mobile operators and cable owners, who gain users but lose control over wholesale access;
+* mobile-money providers, banks and agents, who become a channel of public service;
+* startups and developers;
+* civil society, media and universities;
+* partners old and new;
+* an independent evaluator, not yet appointed;
+* citizens themselves.
+// src: SH-parliament-parties, SH-operators, SH-mobile-money-banks, SH-builders, SH-civil-society-media, SH-first-choice-partners, SH-existing-partners, SH-independent-evaluator, SH-citizens
+
+[.status-unknown]#Unknown# *Where each of them stands today has not been assessed.* The earlier draft records no positions. Mapping each stakeholder's current position, and the position needed, is one of the first actions proposed.
+// src: OP-stakeholder-mapping
+
+=== What people must do differently
+
+Technology does not change behaviour by itself. For each group, the strategy asks five questions:
+
+* Do they know what is changing?
+* Are they able to do it?
+* Are they permitted to?
+* Are they willing?
+* Will the change last?
+
+The answers below are [.status-assumed]#Assumed# first readings.
+// src: src/people/people-transition/
+
+[cols="3,3,3,5",options="header"]
+|===
+| Group | Must start | Stands in the way | Support
+| *Ministry digital units and IT directors* | Build on shared blocks; submit to the gate; connect registries | Not permitted until the gate exists; willingness unclear, since they lose control; turnover | Reference designs, a seat on the Architecture Board, secondments, the academy
+| *Front-line civil servants and registry clerks* | Look up registries instead of asking for documents | Low awareness and skills; not permitted until the decree; may lose informal income | The elimination decree, training, simple look-up tools, spot checks
+| *Legal drafters* | Draft 16 instruments, most in 2027 | Capacity | Sequencing, drafting help
+| *Political leaders and the next government* | Accept a body that constrains discretionary spending | Willingness unclear; the change may not survive the elections | Cross-party endorsement, early results, an organic law
+| *ARTEC and CMIL staff* | Enforce open access; oversee ID, audit logs, enforce the AI charter | Resources and independence | Budget lines, decrees, independence protections
+| *Finance officials* | Give up excise revenue step by step; run debt reviews | Revenue loss | Revenue effect published before each step and reviewed after
+| *Rural citizens* | Use phone menus, text, agents or counters; enrol for ID | Awareness, literacy, devices, power | Ambassadors, the TIC Bus, radio, agents, Malagasy by default, free essential services
+| *Women* | Own phones, enrol for ID | Cost, social norms, safety | Targets, women agents, safe reporting, adoption data by gender
+| *People with disabilities* | Use accessible services | Inaccessible design | Accessibility standards and audits, assistive technology, assisted channels
+| *Elderly and low-literacy people* | Use simple channels | Literacy | USSD, voice, picture-based screens, in-person help
+| *Agents and digital ambassadors* | Serve as an assisted public channel | Training; power at service points | Training, powered service points, fair pay per transaction
+| *Teachers* | Teach English from Grade 1, pilot first | Few English-capable teachers; number unknown | A pilot evaluated in 2029 before any rollout
+| *Authority staff* | Own and run the platform, not the contractor | Recruitment and retention | Pay bands, the academy, handover of operating records
+|===
+// src: PT-ministry-digital-units, PT-front-line-civil-servants, PT-legal-drafters, PT-political-leaders, PT-regulators, PT-finance-officials, PT-rural-citizens, PT-women, PT-people-with-disabilities, PT-elderly-low-literacy, PT-agents-ambassadors, PT-teachers, PT-authority-staff
+
+The hardest changes are for ministry digital units, front-line staff and political leaders. In each case, someone must give something up, and expertise alone will not make them do it.
+// src: FR-national, PT-ministry-digital-units, PT-front-line-civil-servants, PT-political-leaders
+
+English is added as a school subject and second language, not as the language of instruction. Malagasy remains the language of citizen services and French an administrative language. Because teachers trained in the 2030s serve students who reach the job market in the 2040s, the jobs pipeline of the 2030s relies on technical, vocational and tertiary routes, where English is prioritised now.
+// src: OP-english-pilot, PT-teachers

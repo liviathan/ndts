@@ -1,0 +1,37 @@
+// GENERATED from src/ at commit 067bb0c by tools/build_annexes.py on 2026-12-03.
+// Edit src/, not this file.
+// Sources: src/evidence/sources.yml
+
+
+[[annex-e-sources]]
+[appendix]
+== Sources
+
+In version 0.1, every source below was carried over from the 2026 draft strategy and has *not yet been verified* against the original.
+
+* [[src-brics-digital-economy-wg,BRICS n.d.]]BRICS (n.d.). _BRICS Digital Economy Working Group documents_. _(not yet verified)_
+* [[src-china-digital-cooperation-2025,China 2025]]Government of the People's Republic of China (2025). _Official publications on China's digital-economy cooperation memorandums and Digital Silk Road e-commerce partnerships_. _(not yet verified)_
+* [[src-datareportal-2025-madagascar,DataReportal / Kepios 2025]]DataReportal / Kepios (2025). _Digital 2025: Madagascar_. https://datareportal.com/reports/digital-2025-madagascar[https://datareportal.com/reports/digital-2025-madagascar] _(not yet verified)_
+* [[src-ncsi-2025,e-Governance Academy Foundation 2025]]e-Governance Academy Foundation (2025). _National Cyber Security Index_. https://ncsi.ega.ee/[https://ncsi.ega.ee/] _(not yet verified)_
+* [[src-ega-rahaka,e-Governance Academy n.d.]]e-Governance Academy (Estonia) (n.d.). _e-Governance Academy support to the Rahaka data-exchange system (audit and training)_. https://ega.ee/[https://ega.ee/] _(not yet verified)_
+* [[src-gsma-2024,GSMA 2024]]GSMA (2024). _GSMA consumer and mobile connectivity data for Madagascar (smartphone ownership)_. https://www.gsma.com/[https://www.gsma.com/] _(not yet verified)_
+* [[src-gsma-intelligence-2025,GSMA Intelligence 2025]]GSMA Intelligence (2025). _GSMA Intelligence: Madagascar market data (connections, network coverage)_. https://www.gsmaintelligence.com/[https://www.gsmaintelligence.com/] _(not yet verified)_
+* [[src-gsma-tax,GSMA n.d.]]GSMA (n.d.). _GSMA analysis of taxation of mobile services in Madagascar_. _(not yet verified)_
+* [[src-ifc-mobile-money-2025,IFC 2025]]International Finance Corporation; industry sources (2025). _IFC and industry data on mobile money accounts in Madagascar_. _(not yet verified)_
+* [[src-instat-national-statistics,INSTAT n.d.]]INSTAT (Institut National de la Statistique de Madagascar) (n.d.). _National statistics on rural population, employment and poverty_. https://www.instat.mg/[https://www.instat.mg/] _(not yet verified)_
+* [[src-isoc-pulse-2025,Internet Society Pulse 2025]]Internet Society Pulse (2025). _Internet Resilience Index: Madagascar_. https://pulse.internetsociety.org/[https://pulse.internetsociety.org/] _(not yet verified)_
+* [[src-itu-ict-prices-2023,ITU 2023]]International Telecommunication Union (2023). _ICT price baskets: mobile data cost as a share of GNI per capita_. https://www.itu.int/en/ITU-D/Statistics/[https://www.itu.int/en/ITU-D/Statistics/] _(not yet verified)_
+* [[src-itu-gci,ITU 2024]]International Telecommunication Union (2024). _Global Cybersecurity Index_. https://www.itu.int/en/ITU-D/Cybersecurity/Pages/global-cybersecurity-index.aspx[https://www.itu.int/en/ITU-D/Cybersecurity/Pages/global-cybersecurity-index.aspx] _(not yet verified)_
+* [[src-law-2014-data-protection,Madagascar 2014]]Republic of Madagascar (2014). _Law on the protection of personal data (2014)_. _(not yet verified)_
+* [[src-nds-2023-2028,Madagascar 2023]]Republic of Madagascar, ministry in charge of digital (2023). _National Digital Strategy 2023–2028_. _(not yet verified)_
+* [[src-law-2026-birth-registration,Madagascar 2026]]Republic of Madagascar (2026). _Law on mass birth registration (May 2026)_. _(not yet verified)_
+* [[src-laws-2014-cyber-etransactions,Madagascar n.d.a]]Republic of Madagascar (n.d.). _Laws on cybersecurity/cybercrime and on electronic transactions (2014–2018 wave)_. _(not yet verified)_
+* [[src-madagascar-tax-code,Madagascar n.d.b]]Republic of Madagascar, Ministry of Economy and Finance (n.d.). _Code général des impôts (Madagascar): VAT and excise on mobile services_. _(not yet verified)_
+* [[src-refoundation-roadmap-2026,Presidency 2026]]Presidency of the Republic of Madagascar (2026). _Refoundation roadmap (political transition)_. _(not yet verified)_
+* [[src-energy-pilots-industry,Project developers and operators n.d.]]Project developers and operators (n.d.). _Industry reports on solar-plus-storage projects in Madagascar (Ivato industrial park; graphite mine)_. _(not yet verified)_
+* [[src-un-egov-2024,UN 2024a]]United Nations, Department of Economic and Social Affairs (2024). _United Nations E-Government Survey 2024_. https://publicadministration.desa.un.org/[https://publicadministration.desa.un.org/] _(not yet verified)_
+* [[src-un-wpp-2024,UN 2024b]]United Nations, Department of Economic and Social Affairs, Population Division (2024). _World Population Prospects 2024_. https://population.un.org/wpp/[https://population.un.org/wpp/] _(not yet verified)_
+* [[src-undp-dra-2025,UNDP 2025]]United Nations Development Programme (2025). _Digital Readiness Assessment: Madagascar_. https://www.undp.org/digital[https://www.undp.org/digital] _(not yet verified)_
+* [[src-wb-jirama-2025,World Bank 2025a]]World Bank (2025). _World Bank financing for JIRAMA governance and financial sustainability (USD 100 million)_. https://projects.worldbank.org/[https://projects.worldbank.org/] _(not yet verified)_
+* [[src-wb-wdi-electricity,World Bank 2025b]]World Bank (2025). _World Development Indicators: Access to electricity (% of population), Madagascar_. https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MG[https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=MG] _(not yet verified)_
+* [[src-wb-prodigy,World Bank 2026]]World Bank (2026). _Madagascar Digital Governance and Identification Management System Project (PRODIGY)_. https://projects.worldbank.org/[https://projects.worldbank.org/] _(not yet verified)_

@@ -1,0 +1,125 @@
+// GENERATED from src/ at commit 067bb0c by claude-opus-5-5 on 2026-12-03.
+// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md
+// Sources: all TS-* and VB-* files
+
+[[ch-05-where-we-are-going]]
+== Where we are going and why it matters
+
+=== Three levels for every target
+
+Each target is stated at three levels:
+
+* the *full potential*: the best outcome if things go well;
+* the *committed* target: what the strategy answers for;
+* the *floor*: the minimum that still justifies the effort. Below it, the target has failed.
+
+The earlier draft gave one number per target. Version 0.1 adds a floor and a full potential where the draft gives a range or an early-warning threshold. Elsewhere they will be set at the Design stage, once the baseline survey is done.
+
+Most targets are [.status-assumed]#Assumed#: provisional until recalibrated against the baseline survey. The firm targets are [.status-decided]#Decided#.
+// src: TS-*
+
+=== The guaranteed floor
+
+[.status-decided]#Decided# By 2032, in every commune, a resident can obtain identity documents, pay and receive public money, and reach core health, education and land services through at least one accessible channel. This is the central promise of the Platform State. It will be verified by an independent sample survey.
+
+Version 0.1 proposes a floor: identity and payments reach every commune by 2032 even if other services lag, because they are the precondition for the rest.
+// src: TS-guaranteed-floor
+
+Every public payment should support one digital channel (mobile money or bank) and one assisted cash channel (agent or counter) by 2030. No public digital service should require a bank account.
+// src: TS-payment-channels
+
+=== Institution and platform
+
+[cols="3,4,4",options="header"]
+|===
+| Target | Committed | Floor
+| The Authority in law | Decree by Q1 2027; founding law submitted by Q1 2028 and passed | Decree, budget line, and written cross-party support before the 2027 elections
+| Platform Core | Ten acceptance tests passed by Q4 2027 | Data exchange, identity, security and handover tests passed by Q2 2028
+| Platform Full | All five building blocks in production by Q4 2028 | Same, by Q2 2029
+|===
+// src: TS-authority-in-law, TS-platform-core, TS-platform-full
+
+Platform Core is accepted only when it passes ten tests:
+
+* data exchange across two sites, surviving a failure drill;
+* secure login for three flagship services;
+* a catalogue of at least 20 connection points;
+* a national trust root for digital signatures;
+* a live monitoring centre and public dashboard;
+* an independent attack test with no open critical weakness;
+* a microgrid passing a four-hour test without the grid;
+* a tested disaster-recovery plan;
+* handover to at least three Authority staff per component;
+* a public log of changes and access.
+
+The Q4 2027 date is very tight [.status-assumed]#Assumed#, as <<ch-09-assumptions-and-risks>> explains.
+// src: TS-platform-core, AR-platform-core-timing
+
+=== Authority performance (Category A)
+
+[.status-assumed]#Assumed# Provisional until recalibrated against the baseline survey.
+
+[cols="4,2,2,2",options="header"]
+|===
+| Target | 2030 | 2035 | 2040
+| Public services fully online (baseline: fewer than 10) | 15 (40 by 2032) | 100 | 150 or more
+| Paper requirements removed | 80 by 2032 | 300 | 500 or more
+| Private products built on the platform (baseline: 0) | 30 | 150 | 300
+| Public systems with architecture approval | 100% of new and upgraded | 100% | 100%
+| Uptime of critical platform services | 99% | 99.5% | 99.9%
+|===
+// src: TS-online-services, TS-paper-requirements, TS-third-party-products, TS-architecture-approval, TS-platform-uptime
+
+A service counts only if it passes the three tests and has active users. A paper requirement counts as removed only when the administration stops asking for it. Putting the form online does not count. Several definitions, for uptime and architecture approval, are still to be set.
+
+=== National outcomes (Category B)
+
+[.status-assumed]#Assumed# Provisional until recalibrated against the baseline survey. The Authority contributes to these outcomes but is not solely accountable.
+
+[cols="4,2,2,2,2",options="header"]
+|===
+| Target | Baseline | 2030 | 2035 | 2040
+| Adults with a digital identity | over 3.25 million | 50% (8 million by 2029) | 80% | 95%
+| People using the internet | about 20% | 30% | 50% | 70%
+| Mobile data cost (share of monthly income per GB) | about 6.3% | 5% or less | about 3% | 2% or less
+| Smartphone ownership | about 35% | 45% | 55% | 70%
+| Critical digital sites on independent power | 0% | 80% (end-2029) | 100% | 100%
+| Direct digital-sector jobs | about 23,000 | 40,000 | 65,000 | 90,000
+| Digital services exports, growth per year | not measured | 8% | 10% | 12%
+|===
+// src: TS-digital-id, TS-internet-use, TS-data-cost, TS-smartphone-ownership, TS-critical-sites-power, TS-digital-jobs, TS-digital-exports
+
+Where floors exist, they come from the draft's own thresholds:
+
+* data cost: 5% by 2030 and 3.5% by 2035;
+* smartphones: 40% by 2030;
+* power: 80% of critical sites by end-2029, the energy readiness gate.
+
+The full potential for data cost is 1.5% by 2040. For digital ID, version 0.1 proposes a floor of 6 million adults by 2029 and 70% by 2035.
+// src: TS-data-cost, TS-smartphone-ownership, TS-critical-sites-power, TS-digital-id
+
+[.status-unknown]#Unknown# The earlier draft gives two different trajectories for powering critical sites: 55% by 2035 and 70% by 2040 in its summary, against 80% by 2030 and 100% by 2035 in its annex. This version uses the annex figures until the owners confirm.
+// src: AR-critical-sites-target-conflict
+
+Cybersecurity capability is also targeted (5.5 in 2030, 7 in 2035, 8 in 2040 on the reported scale). It will be redefined once the baseline score and its scale are confirmed.
+// src: TS-cybersecurity
+
+=== Who gains, who pays, and where value can leak
+
+[.status-assumed]#Assumed# A target says what state the country reaches. Value is what people gain from it. The two can come apart.
+
+[cols="3,4,4",options="header"]
+|===
+| Value | Who bears the cost | Where it can leak
+| *Rural citizens reach the State without leaving their village*, saving travel, lost work days and informal payments | The State, agents and communes; citizens pay for data unless essential services are free | No power or agent nearby; data too expensive; services reached but not trusted; new informal fees
+| *Citizens stop carrying paper the State already holds* | Registry owners; front-line staff who lose discretion and sometimes informal income | Requirements digitised instead of removed, or reintroduced locally
+| *The State builds once and reuses*, with less duplicated spending and data | Ministries lose autonomy; the Authority carries running costs | Parallel systems kept "for safety"; the gate bypassed; running costs exceeding savings
+| *Businesses and developers build on public foundations* | The Authority; builders pay published fees | Unreliable connection points; terms changed without notice; informal priority for incumbents
+| *Jobs in work that AI complements*: data labelling in Malagasy, French and African languages, AI testing, software, cybersecurity, analytics | The State and learners | Routine outsourced work automated faster than new work appears
+| *State data stays under Malagasy control* | Higher procurement and audit costs; slower contracting | Keys or administrator rights held in practice by a supplier; financing that creates lasting dependency
+| *Rights protected as the State becomes more capable* | CMIL, CIRT and the Authority | Safeguards that stay proposals, or a CMIL too weak to enforce them
+|===
+// src: VB-rural-citizens, VB-citizen-time, VB-administration, VB-builders, VB-digital-workers, VB-sovereignty, VB-rights-and-trust
+
+None of these values is yet quantified. Measuring what citizens spend today to obtain core documents, and what the State spends on digital across ministries, would allow it [.status-unknown]#Unknown#.
+// src: VB-rural-citizens, CS-digital-spending-baseline

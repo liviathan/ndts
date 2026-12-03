@@ -1,6 +1,7 @@
-// GENERATED master file. Regenerate from src/outline.yml (see compiler/README.md).
-= National Digital Transformation Strategy: Madagascar 2027–2040
-:author: The NDTS Madagascar contributors
+// GENERATED master file from src/outline.yml (see compiler/README.md).
+// Source commit: 067bb0c. Compiled by claude-opus-5-5 on 2026-12-03.
+= National Digital Transformation Strategy: A Platform State for Madagascar, 2027–2040
+Liva Ramarolahy (maintainer); the NDTS Madagascar contributors
 :revnumber: 0.1 (draft for review)
 :revdate: {docdate}
 :doctype: book
@@ -12,11 +13,46 @@
 :partnums!:
 :icons: font
 :table-stripes: even
+:xrefstyle: short
+:appendix-caption: Annex
 :imagesdir: ../../assets
 :title-page:
-:source-highlighter: rouge
 
 [.text-center]
-This document is published under the Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+Draft for review. Every statement was drafted with AI assistance from an earlier, unpublished draft and has not yet been verified. +
+Published under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). +
+https://github.com/liviathan/ndts
 
-include::chapters/00-reading-guide.adoc[leveloffset=0]
+include::chapters/00-reading-guide.adoc[]
+
+include::chapters/01-executive-summary.adoc[]
+
+include::chapters/02-the-challenge.adoc[]
+
+include::chapters/03-where-we-stand.adoc[]
+
+include::chapters/04-the-platform-state.adoc[]
+
+include::chapters/05-where-we-are-going.adoc[]
+
+include::chapters/06-constraints-and-resources.adoc[]
+
+include::chapters/07-what-we-will-do.adoc[]
+
+include::chapters/08-institutions-and-people.adoc[]
+
+include::chapters/09-assumptions-and-risks.adoc[]
+
+include::chapters/10-measuring-and-learning.adoc[]
+
+include::chapters/11-making-it-last.adoc[]
+
+include::annexes/a-indicators.adoc[]
+
+include::annexes/b-decisions.adoc[]
+
+include::annexes/c-pillars.adoc[]
+
+include::annexes/d-glossary.adoc[]
+
+include::annexes/e-sources.adoc[]

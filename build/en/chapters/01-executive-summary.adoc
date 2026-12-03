@@ -1,0 +1,82 @@
+// GENERATED from src/ at commit 067bb0c by claude-opus-5-5 on 2026-12-03.
+// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md
+// Sources: DEC-0001, DEC-0002, DEC-0003, DEC-0004, DEC-0007, TS-*, PW-government-decisions, PW-phase-*, AR-authority-survives-transition, AR-affordability-arithmetic, CS-root-causes, CS-electricity-access, CS-internet-use, CS-mobile-data-cost
+
+[[ch-01-executive-summary]]
+== Executive summary
+
+=== The ambition
+
+By 2040, a citizen in any commune of Madagascar should be able to prove who they are, receive and pay public money, and reach core health, education and land services through at least one channel they can actually use: a smartphone, a basic phone, an agent or a counter. Businesses and young developers would build on public digital foundations. The State would stop asking citizens for paper it already holds. State data would stay under Malagasy control.
+// src: TS-guaranteed-floor, VB-rural-citizens, VB-citizen-time, VB-builders, VB-sovereignty
+
+=== The problem
+
+Madagascar has tried three times since 2005 to bring the State online. Each attempt left something real, and each stalled. Two reasons stand out [.status-assumed]#Assumed#:
+
+* each ministry bought its own systems and kept its own data, so systems could not work together;
+* no institution had the power to hold everyone to one plan across changes of government.
+// src: CS-past-reform-waves, CS-root-causes
+
+Three conditions limit everything else: only about one person in three has electricity <<src-wb-wdi-electricity>>, only about one in five uses the internet <<src-datareportal-2025-madagascar>>, and mobile data costs about three times the international affordability threshold <<src-itu-ict-prices-2023>>.
+// src: CS-electricity-access, CS-internet-use, CS-mobile-data-cost
+
+=== Three answers
+
+[.status-decided]#Decided# The strategy proposes:
+
+. *A doctrine: the Platform State.* The State builds a few shared foundations and sets the rules. Ministries, businesses and partners build services on top. The State guarantees that every citizen can reach core services through at least one channel.
+. *An institution: the Digital Transformation Authority.* It would be created by decree and then entrenched by law, with protected leadership, a protected budget and public reporting. It would set technical standards, approve public digital investment, run the shared platform, and give published opinions on draft texts that could undermine the strategy.
+. *Infrastructure: the National Digital Platform.* Five shared building blocks would be built once and reused by every service: digital identity, data exchange, payment links, an open catalogue of connection points, and a monitoring centre.
+// src: DEC-0001-platform-state, DEC-0002-digital-transformation-authority, DEC-0003-national-digital-platform
+
+[.status-decided]#Decided# The conditions are fixed in order: power at critical digital sites first, internet cost second, smartphones alongside. For new partnerships in 2027–2032, the draft proposes Russia, China, BRICS and the Belt and Road Initiative as first choice, with African and regional partners alongside and existing Western-led partners retained. No partner has committed anything. Suppliers are always chosen by competition, and no one gets an exclusive deal.
+// src: DEC-0007-condition-sequence, DEC-0004-partnership-order, DEC-0005-supplier-competition
+
+=== Five phases
+
+[cols="2,1,5",options="header"]
+|===
+| Phase | Years | Focus
+| Foundation | 2027–2029 | The Authority in law; Platform Core and Full; digital ID pilot and law; power at critical sites; open-access rules
+| Connect | 2030–2032 | Excise phase-out; core services reachable in every commune by 2032
+| Scale | 2033–2035 | 100 services; large-scale AI in public services begins
+| Deepen | 2036–2038 | Data-driven government; links to local industry
+| Consolidate | 2039–2040 | Durable institutions; a largely self-funded Authority
+|===
+// src: PW-phase-1-foundation, PW-phase-2-connect, PW-phase-3-scale, PW-phase-4-5
+
+=== Headline targets
+
+[.status-assumed]#Assumed# All targets are provisional until a baseline survey is complete, except the firm targets, which are decisions.
+
+[cols="4,2,2,2",options="header"]
+|===
+| Indicator | Today | 2035 | 2040
+| Adults with a digital identity | over 3.25 million enrolled | 80% | 95%
+| Public services fully online | fewer than 10 | 100 | 150 or more
+| Paper requirements removed | not yet inventoried | 300 | 500 or more
+| People using the internet | about 20% | 50% | 70%
+| Mobile data cost (share of monthly income per GB) | about 6.3% | about 3% | 2% or less
+| Smartphone ownership | about 35% | 55% | 70%
+| Critical digital sites on independent power | 0% | 100% | 100%
+|===
+// src: TS-digital-id, TS-online-services, TS-paper-requirements, TS-internet-use, TS-data-cost, TS-smartphone-ownership, TS-critical-sites-power
+
+=== Two bets
+
+The strategy rests on two bets, and neither is certain:
+
+* [.status-assumed]#Assumed# that the Authority survives the 2027 transition and later changes of government. Two earlier bodies did not.
+* [.status-assumed]#Assumed# that the affordability targets rest on measures that can deliver them. Even after income growth and full removal of the excise, real data prices must still fall by about 40% by 2035, mostly through competition and open access.
+// src: AR-authority-survives-transition, AR-affordability-arithmetic
+
+=== Decisions asked of the Government
+
+*Now:* create the Authority by decree and appoint its Director-General; open a multi-year budget line for 2027–2029; order, within 120 days, a costed Investment Plan, a debt-sustainability analysis, a legal reform matrix, a baseline survey and the other evidence the strategy depends on.
+
+*Once that evidence is ready:* adopt the strategy as the single reference for public digital investment, and mandate negotiation of a national digital cooperation agreement under the safeguards set out in <<ch-04-the-platform-state>>.
+// src: PW-government-decisions
+
+NOTE: This version 0.1 found several contradictions and gaps in the earlier draft. They are listed in <<ch-10-measuring-and-learning>> and must be resolved before the strategy can move to the Design stage.
+// src: ST-01-diagnose

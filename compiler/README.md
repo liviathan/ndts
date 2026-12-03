@@ -42,7 +42,7 @@ Each generated file starts with a header comment:
 
 1. Run `make validate`. Do not compile from invalid sources.
 2. For each chapter: run `prompts/compile-chapter.md` with the chapter entry and its sources.
-3. For each annex: run `prompts/compile-annex.md`.
+3. Generate the annexes with `make annexes` (`tools/build_annexes.py`). They are pure transformations of data, so no LLM is involved. Use `prompts/compile-annex.md` only for an annex the script does not cover.
 4. Regenerate `ndts.adoc` from the outline.
 5. Run `prompts/review-consistency.md` over the whole build and fix what it reports, in `src/` where the fault is in the sources.
 6. Run `make pdf` and check the result.

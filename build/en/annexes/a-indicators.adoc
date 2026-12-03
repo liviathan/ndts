@@ -1,0 +1,98 @@
+// GENERATED from src/ at commit 067bb0c by tools/build_annexes.py on 2026-12-03.
+// Edit src/, not this file.
+// Sources: src/evidence/data/indicators.csv
+
+
+[[annex-a-indicators]]
+[appendix]
+== Indicators and targets
+
+All values are provisional and unverified in version 0.1. They will be recalibrated after the baseline survey, except the firm targets. "TBD" means the baseline has not been measured.
+
+=== Category A: Authority performance (reported quarterly)
+
+[cols="1,5,2,2,2,2,3",options="header"]
+|===
+| Ref | Indicator | Baseline | 2030 | 2035 | 2040 | Owner
+
+| A1 | Fully online services passing the three tests _125 in 2038_ | fewer than 10 (2025) | 15 (40 by 2032) | 100 | 150+ | Authority
+
+| A2 | Third-party products in production using platform connection points with active users | 0 (2025) | 30 | 150 | 300 | Authority
+
+| A3 | Paper requirements eliminated _also reported as a share of the full inventory_ | TBD | 80 | 300 | 500+ | Authority
+
+| A4 | Public systems with Authority architecture approval _definition to be set_ | 0 (2025) | 100% | 100% | 100% | Authority
+
+| A5 | Platform uptime for critical services _definition to be set_ | TBD | 99% | 99.5% | 99.9% | Authority
+
+| A6 | Policy opinions issued within 30 days and published | 0 (2025) | 95%+ | 95%+ | 95%+ | Authority
+
+|===
+
+=== Category B: national outcomes (reported annually)
+
+[cols="1,5,2,2,2,2,3",options="header"]
+|===
+| Ref | Indicator | Baseline | 2030 | 2035 | 2040 | Owner
+
+| B1 | People using the internet | 20% (2025) | 30% | 50% | 70% | Ministry in charge of digital
+
+| B2 | Mobile data cost (share of monthly income per GB) | 6.3% (2023) | 5% or less | about 3% (2.5–3.5%) | 2% or less (stretch 1.5%) | Finance / ARTEC / Authority
+
+| B3 | Electricity access _context indicator; to be replaced by national energy plan_ | 36% (2025) | 50% | 65% | 80% | Ministry of Energy
+
+| B4 | Critical digital sites on solar plus storage _conflicts with executive-summary figures (55% 2035; 70% 2040)_ | 0% (2025) | 80% (end-2029 gate) | 100% | 100% | Energy / Authority
+
+| B5 | Digital ID (share of adults) _head count until adult population confirmed_ | 3.25 million enrolled (2026) | 50% (8 million by 2029) | 80% | 95% | Interior / Authority
+
+| B6 | Smartphone ownership _early warning below 40% in 2030_ | 35% (2024) | 45% | 55% | 70% | Digital / Finance / ARTEC
+
+| B7 | Direct digital-sector jobs _baseline source not identified_ | about 23000 | 40000 | 65000 | 90000 | Economy / Labour
+
+| B8 | Growth in digital services exports per year _definition to be set_ | TBD | 8% | 10% | 12% | Economy
+
+|===
+
+=== Category C: enabling conditions (for transparency only)
+
+[cols="1,5,2,2,2,2,3",options="header"]
+|===
+| Ref | Indicator | Baseline | 2030 | 2035 | 2040 | Owner
+
+| C1 | ITU Global Cybersecurity Index score | 3.4/10 (scale to check) (2025) | 5.5 | 7 | 8 | CIRT / Authority
+
+| C2 | Schools using English as a second language _confirmed after the 2029 pilot evaluation_ | TBD | pilots only | 30% | 60% | Education
+
+| C3 | English-capable teachers _withdrawn until checked against the teaching workforce_ | TBD | withdrawn | withdrawn | withdrawn | Education
+
+| C4 | Policy opinions followed _definition to be set_ | TBD | TBD | TBD | TBD | Authority (transparency only)
+
+|===
+
+=== Additional benchmark indicators
+
+[cols="1,5,2,2,2,2,3",options="header"]
+|===
+| Ref | Indicator | Baseline | 2030 | 2035 | 2040 | Owner
+
+| BM1 | Public-sector AI uses deployed | 0 (2025) | 10 | 30 | 60 | Authority
+
+| BM2 | Green data-centre capacity (MW) | TBD | 5 | 20 | 35 | Authority
+
+| BM3 | Certified mechatronics technicians | TBD | 3000 | 10000 | 15000 | Education / Labour
+
+| BM4 | Agricultural drones deployed | TBD | 300 | 1500 | 3000 | Agriculture
+
+| BM5 | Local assembly and repair share | TBD | 10% | 20% | 30% | Economy
+
+| BM6 | Public e-waste recycling rate | TBD | 25% | 40% | 60% | Environment
+
+| BM7 | Regions with a digital-literacy programme | TBD | 23 of 23 | 23 of 23 | 23 of 23 | Education / Authority
+
+| BM8 | JIRAMA losses (reduction) | TBD | -30% | -50% | -70% | Ministry of Energy
+
+| BM9 | Mobile services excise duty _complete by 2032_ | 8% (2025) | phase-out begins | 0% | 0% | Ministry of Finance
+
+| BM10 | Communes with access to core services through at least one channel _firm target 100% by 2032_ | TBD | in progress | 100% | 100% | Authority / communes
+
+|===

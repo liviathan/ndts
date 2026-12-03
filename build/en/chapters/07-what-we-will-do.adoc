@@ -1,0 +1,158 @@
+// GENERATED from src/ at commit 067bb0c by claude-opus-5-5 on 2026-12-03.
+// Edit src/, not this file. Prompt: compiler/prompts/compile-chapter.md
+// Sources: all PW-* and OP-* files; src/portfolio/
+
+[[ch-07-what-we-will-do]]
+== What we will do, and in what order
+
+The strategy is carried out through about fifty operations: concrete actions, each with an owner, a duration and a judgement of how easily it can be undone. They are grouped into pathways with decision points. Dates are targets and can be reviewed. Costs are not estimated here; they belong to the Investment Plan.
+
+=== The first decisions
+
+[.status-decided]#Decided# The Government is asked to act in two stages, so that large commitments follow the costing, the debt analysis and the legal review:
+
+. *Now:* create the Authority by decree, with the referral duty and the arbitration route, and appoint its Director-General. Open a multi-year budget line for 2027–2029. Within 120 days, order:
+** a costed Investment Plan and a debt-sustainability analysis;
+** a legal reform matrix and a baseline survey;
+** a critical-site inventory and a service catalogue;
+** an inclusion strategy and a security assessment of foreign components;
+** terms for an audit of JIRAMA and an English transition plan.
+. *Once those are ready:* adopt the strategy as the single reference for public digital investment, and mandate negotiation of a national digital cooperation agreement under the safeguards.
+// src: PW-government-decisions
+
+=== The first 100 days
+
+The actions marked ★ come first, because others depend on them.
+
+[cols="1,5",options="header"]
+|===
+| Area | Actions
+| Set up | ★ Appoint the Director-General and the oversight council. ★ Freeze new stand-alone systems. ★ Open consultation on the mandate. Appoint leads for inclusion, climate and energy, data protection, and Education. Map stakeholder positions and the change load.
+| Evidence | ★ Launch the baseline survey, the JIRAMA audit and the fiscal estimate of the excise phase-out. Audit existing systems. Publish service catalogue v0.1. Define critical sites. Check the Phase 1 calendar against comparable programmes.
+| Rules and platform | ★ Agree the referral route with the Presidency and the General Secretariat. Publish the referral procedure, standards v0.1 and the legal reform plan. ★ Start Platform Core.
+| Services | Select 3–5 flagship services. Classify communes by tier. Launch the paper-elimination programme.
+| Energy | Run a competitive evaluation of solar-plus-storage providers. Hold first talks on a JIRAMA recovery package.
+| Partners | Hold technical discussions with first-choice, regional and existing partners, with no signature. Commission the security assessment and the debt analysis.
+|===
+// src: PW-first-100-days, OP-stakeholder-mapping, OP-reference-class-check
+
+Two of these actions were added in version 0.1 and need a decision before they are kept [.status-assumed]#Assumed#: mapping stakeholder positions, and checking the calendar against comparable programmes.
+// src: OP-stakeholder-mapping, OP-reference-class-check
+
+=== Phase 1, Foundation (2027–2029)
+
+[cols="1,5,3",options="header"]
+|===
+| Period | Milestones | Gate (go / no-go)
+| Q1 2027 | Authority decree; Director-General; oversight council; budget line; referral procedure | Legal basis and budget line in place
+| Q2 2027 | Baseline survey; standards v0.1; systems audit; JIRAMA audit; power mandate; decrees for the 2014 laws | Standards and baseline on track
+| Q3 2027 | Critical-site inventory; ID pilot; 3 flagship services selected; paper-elimination programme; open-standards decree | Architecture review
+| Q4 2027 | Platform Core; first microgrid tested; digital ID law; AI charter; legal reform matrix | Platform Core and first microgrid
+| Q1 2028 | First flagship services public; digital academy; inclusion strategy; founding law submitted | Adoption above a threshold set before launch; at least 3 critical sites powered
+| Q2 2028 | Payments pilot; security operations centre; tax framework; smartphone decree | Security and payments tested
+| Q3 2028 | Mid-phase review; decisions on legacy systems; first National Digital Benchmark | Independent review passes
+| Q4 2028 | Platform Full; testing area for outside builders; open-access rules; 3–5 services at scale | Platform Full; outcomes on track
+| 2029 | Independent evaluation; targets reset; at least 8 million adults enrolled | *Energy readiness gate:* at least 80% of critical sites powered
+|===
+// src: PW-phase-1-foundation
+
+*If a gate is missed:*
+
+* *The energy gate:* Phase 2 timelines for the affected sites move.
+* *Any other gate* [.status-assumed]#Assumed#: the oversight council decides, on the independent evaluator's advice, whether to proceed, re-sequence or pause.
+
+Q4 2027 carries Platform Core, a law, a charter and a microgrid, all during the election period. The calendar should be tested before it is fixed.
+// src: PW-phase-1-foundation, AR-platform-core-timing
+
+=== Later phases
+
+[.status-assumed]#Assumed# Provisional targets for later phases:
+
+* *Connect (2030–2032):*
+** 40 services online and 80 or more paper requirements removed;
+** excise phase-out complete and open access operating;
+** core services reachable in every commune by 2032;
+** digital literacy programmes in all 23 regions.
+* *Scale (2033–2035):*
+** 100 services, 150 private products on the platform, 300 requirements removed;
+** AI in 30 public uses under the charter;
+** data cost about 3%, all critical sites powered, digital ID for 80% of adults.
+* *Deepen and Consolidate (2036–2040):*
+** data-driven government, links to local industry, 125 then 150 or more services;
+** 95% digital ID and data cost at 2% or less;
+** a largely self-funded Authority and a regional role.
+
+These phases are directional and will be re-planned at the 2035 evaluation.
+// src: PW-phase-2-connect, PW-phase-3-scale, PW-phase-4-5
+
+=== Parallel pathways
+
+*Legal.* Sixteen instruments are planned: twelve or thirteen by end-2027, and the rest in 2028, ending with the organic law. They include:
+
+* the Authority decree;
+* decrees implementing the 2014 laws on data protection, cybersecurity and electronic transactions;
+* the power mandate;
+* the ID pilot decree and the digital ID law;
+* open-standards and paper-elimination decrees;
+* an AI charter and an English-in-education decree;
+* the mobile tax schedule, a smartphone decree and open-access rules;
+* the cooperation framework and the Authority's organic law.
+// src: PW-legal-reform
+
+*Energy.* Define and list the critical sites, adopt the power mandate, pilot microgrids, equip powered service points in communes, pass the energy gate at end-2029, and power every critical site by 2035. Support utility reform without depending on it.
+// src: PW-energy, OP-critical-site-inventory, OP-power-mandate, OP-microgrid-pilots, OP-powered-service-points
+
+*Affordability.* Open access first (rules adopted Q4 2028, in force 2029), the excise phase-out second (2030–2032, tied to operator commitments on coverage and price), and smartphone measures alongside. Decision points: open-access rules missing at end-2028; data cost above 5% or smartphone ownership below 40% in 2030.
+// src: PW-affordability
+
+*Identity.* A capped pilot under data-protection oversight (Q3 2027), then the digital ID law (Q4 2027), and only then mass enrolment, because collecting biometric data cannot be undone.
+// src: OP-id-pilot, OP-id-law, OP-id-mass-enrolment
+
+*Inclusion.* Classify communes into five deployment tiers, from the metropolitan core to remote areas. Pilot digital ambassadors and the TIC Bus, a mobile outreach vehicle, in at least one commune in each of tiers 3, 4 and 5. Roll out nationally only if the pilots meet targets set before they begin. Publish an inclusion strategy with mandatory measures for women, people with disabilities, rural, elderly and low-literacy people, language and cost.
+// src: OP-commune-tiering, OP-inclusion-pilots, OP-gesi-strategy
+
+=== What stops
+
+A strategy that stops nothing usually overloads the people who must carry it out. The strategy stops:
+
+* new stand-alone ministry systems, frozen until the architecture review runs;
+* systems that cannot meet the standards, retired after the audit;
+* [.status-assumed]#Assumed# the 353-project list of the 2023–2028 strategy, retired as a planning instrument, with live projects re-admitted only through the investment gate. This was added in version 0.1 and needs a decision.
+// src: OP-procurement-freeze, OP-retire-legacy-systems, OP-retire-project-list
+
+=== If a partnership route changes
+
+The architecture, standards and service commitments stay the same whatever happens:
+
+* *If BRICS partner status is delayed or denied:* continue bilaterally and turn to multilateral, regional and domestic financing.
+* *If New Development Bank financing does not come:* prioritise domestic and private financing for energy and connectivity, and continue solar-plus-storage more slowly.
+* *If a partner withdraws, changes terms or is sanctioned:* activate fallback suppliers and pre-qualified lenders, and cut scope back to protect the core.
+// src: PW-partnership-fallback
+
+=== The protected core
+
+If capacity or money is short in Phase 1, this order holds:
+
+. the Authority's legal basis (decree, cross-party support, founding law) and Platform Core;
+. power at the sites that host them;
+. the digital ID pilot;
+. flagship services.
+
+Everything else can be re-sequenced.
+// src: PW-capacity-priority
+
+=== Eight pillars
+
+The work is also organised in eight pillars, each saying what Madagascar wants by 2040:
+
+. Government and public services
+. Infrastructure and energy
+. Human capability
+. Digital economy
+. Data governance and cybersecurity
+. Hardware, robotics and automation
+. Inclusion and society
+. AI and smart cities
+
+Each pillar will get its own lighter plan during the Design stage. The pillars are listed in the <<annex-c-pillars,pillars annex>>.
+// src: src/portfolio/
